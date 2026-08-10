@@ -1,0 +1,161 @@
+<html>
+  <head><title>Bulletins and Shared Membership Groups</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Bulletins and Shared Membership Groups</h2>
+                    <p><b>Overview</b><br><br>
+	If you want several sites to share a membership group, you still want each site to have a separate list of bulletins subscribers.<br><br>
+	But the way membership prefs for bulletins are stored, this won't work -- all the sites that share a group get the same list of bulletins subscribers.<br><br>
+	A change made 07/16/00 fixes this for new sites.<br><br>
+<b>Who this page is for</b><br><br>
+	This page is for people interested in Manila internals. For other people, the important thing to know is we're working on making it easy for multiple sites to share a membership group. The second important thing to know is that there's nothing you need to do, other than keeping up with <a href="http://manila.userland.com/howTos/updates">updates</a>.<br><br>
+	There are major benefits to membership group sharing. The big one is: login once, and you're logged in to all the sites that share that membership group. This is an often requested feature, of particular use to people hosting related sites -- schools, intranets, corporations, and similar.<br><br>
+	The Bulletins change described below is important because it allows sites that share a membership group to have separate subscriber lists for Bulletins.<br><br>
+<b>Sub-table</b><br><br>
+	In the past, the bulletins prefs were always at [memberTable].bulletins. Now, for new sites, they will be at [memberTable].bulletins.[siteName].<br><br>
+	This way if many sites share a membership group, each site gets its own space for storing bulletins prefs in each membership table.<br><br>
+	It's automatic for new sites. New sites now always get a sub-table in the bulletins table.<br><br>
+<b>Backwards compatibility</b><br><br>
+	Existing sites don't use a sub-table. New sites do. How does the Bulletins system know where to look?<br><br>
+	Inside a site that uses a sub-table is a new string in the #newsSite table: bulletinsPrefName. This is the name of the sub-table. By default, it's also the name of the site when you created the site.<br><br>
+	If that string doesn't exist, then the Bulletins system uses the old way of looking at [memberTable].bulletins.<br><br>
+	If the string does exist, then the Bulletins system looks for a sub-table whose name is the value of that string.<br><br>
+<b>Under-the-hood fix</b><br><br>
+	At the same time we added this change, we fixed an error in the Bulletins system. There were two pieces of code which built the subscriber list. Now there is one: manilaSuite.bulletins.getSubscribersTable. You can see how the subscriber list is built by looking at that script.<br><br>
+<b>Other Bulletins Bugs</b><br><br>
+	At the time of this writing, there are two other Bulletins bugs to fix. One is the "multiplying tags" bug, where links get doubled under some circumstances. The other is a character conversion glitch, that so far appears to be a problem with high ASCII characters on Mac servers. These will both be fixed.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$4868"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, July 16, 2000 at 6:14:27 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

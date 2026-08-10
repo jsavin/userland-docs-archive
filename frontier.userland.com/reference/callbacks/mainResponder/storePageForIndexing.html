@@ -1,0 +1,222 @@
+<html>
+  <head><title>config.mainResponder.callbacks.storePageForIndexing</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="serveFromCache.html" title="config.mainResponder.callbacks.serveFromCache">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponder</a></font></td></tr></table></p>
+                    <h2>config.mainResponder.callbacks.storePageForIndexing</h2>
+                    <p><b>Overview</b><p>
+
+When a search engine server receives, through XML-RPC, a request to index a page, it stores the page in a queue for later indexing.<p>
+
+The script that stores the page in the queue is mainResponder.search.server.storePageForIndexing.<p>
+
+For each page that's received by the search engine, any callbacks at config.mainResponder.callbacks.storePageForIndexing are called.<p>
+
+<b>New callback in Frontier 6.1</b><p>
+
+This callback allows you to exercise greater control over how pages get indexed on your search engine server.<p>
+
+Like other mainResponder callbacks, you can create a table in config.mainResponder.callbacks which contains multiple scripts that get called.<p>
+
+This table of callbacks goes at config.mainResponder.callbacks.storePageForIndexing.<p>
+
+This table isn't created for you automatically: if you have no need of this callback, then you don't need the table.<p>
+
+<b>What you can do with this callback</b><p>
+
+The original purpose behind this callback was to support multiple index guest databases. But you can do other things, too: you can filter the page and info about the page before it's indexed. You can also tell mainResponder not to index certain pages.<p>
+
+<b>Specifying an alternate index</b><p>
+
+The callback has access to the indexName item. The default is Index.root, but you can specify a different indexName.<p>
+
+(And if you do specify an alternate index, the index database will be created for you: you don't have to figure out how to set up an index database manually.)<p>
+
+Here's a simple callback that would make all pages from the server "discuss.myserver.com" get indexed in an alternate index:<p>
+
+<pre>
+if string.lower (url) beginsWith "http://discuss.myserver.com/"
+	indexName = "discussIndex.root"
+</pre><p>
+
+<b>Telling the search engine not to index a page</b><p>
+
+The flIndex item can be set to false by a callback. If it's false, then the page will not be stored for indexing.<p>
+
+Here's a variation of the above callback. This time, all pages from that server don't get stored for indexing.<p>
+
+<pre>
+if string.lower (url) beginsWith "http://discuss.myserver.com/"
+	flIndex = false
+</pre><p>
+
+<b>Filtering the contents of the page</b><p>
+
+Perhaps, for whatever reason, pages that come in with URLs starting with http://foo.com/ should be indexed as being from http://www.foo.com/. Here's how you'd handle that:<p>
+
+<pre>
+if string.lower (url) beginsWith "http://foo.com/"
+	url = string.delete (url, 1, sizeOf ("http://foo.com/")
+	url = "http://www.foo.com/" + url
+</pre><p>
+
+<b>List of attributes</b><p>
+
+Here are all the page attributes the callback has access to and can alter:<p>
+
+<ul>
+<li>bodyText -- the text of the page<p>
+
+<li>client -- the ip address of the machine that sent the page to the server for indexing.<p>
+
+<li>createdDate -- the date this page was created.<p>
+
+<li>flIndex -- a boolean, whether or not to store this page for later indexing.<p>
+
+<li>flShowText -- a boolean, usually false. If true, then the page is indexed item by item, rather than as a single page, the way Scripting News items are indexed.<p>
+
+<li>indexName -- usually Index.root, this is the name of the index database this page should be indexed in.<p>
+
+<li>lastModDate -- the date at which this page was last modified.<p>
+
+<li>siteName -- the name of the site containing this page.<p>
+
+<li>siteUrl -- the URL of the home page of the site containing this page.<p>
+
+<li>title -- the title of this page.<p>
+
+<li>url -- the URL of this page.
+</ul>
+<p><a href="http://frontier.userland.com/discuss/msgReader$1629"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="serveFromCache.html" title="config.mainResponder.callbacks.serveFromCache">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponder</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Saturday, October 9, 1999 at 6:48:29 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

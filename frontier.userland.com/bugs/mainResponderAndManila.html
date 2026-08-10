@@ -1,0 +1,335 @@
+<html>
+  <head><title>mainResponder and Manila Bugs</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="http://frontier.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="http://frontier.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="http://frontier.userland.com/news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="http://frontier.userland.com/weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="http://frontier.userland.com/weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="http://frontier.userland.com/news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="http://frontier.userland.com/directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="http://frontier.userland.com/directory/7708.html" class="navigatorLink">Directory</a><p><a href="http://frontier.userland.com/searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="http://frontier.userland.com/bugs/Frontier.html" title="Frontier Bugs">Next</a> | <a href="http://frontier.userland.com/bugs/index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Bugs</a></font></td></tr></table></p>
+                    <h2>mainResponder and Manila Bugs</h2>
+                    <p>This page lists bugs in mainResponder and Manila.<p>
+
+<b>Both OPML and outline objects are stored in message tables<a name="bothOpmlAndOutlineObjectsAreStoredInMessageTables">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#bothOpmlAndOutlineObjectsAreStoredInMessageTables" title="Permanent link to 'Both OPML and outline objects are stored in message tables' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Only OPML should be stored in the message table -- outline objects should not. Code which is dependent on outlines existing in message tables should be modified to work from the OPML instead.<br><br>
+	Date: 01/03/00 JES<br><br>
+	Owner: Jake/Brent<br><br>
+	Status: valid<br><br>
+<b>Static rendering nav links not lower-cased<a name="staticRenderingNavLinksNotLowercased">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#staticRenderingNavLinksNotLowercased" title="Permanent link to 'Static rendering nav links not lower-cased' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5755">http://frontier.userland.com/discuss/msgReader$5755</a><br><br>
+	Owner: Jake<br><br>
+	Date: 03/12/01<br><br>
+	Status: partially fixed<br><br>
+	Note from Jake: I've fixed the bug described in the message linked above, but there are still problems with static rendering when there are shortcuts in the sites navigation. Notably, if full URLs are specified by the shortcut, they are incorrectly converted. Also, storyReader urls need to be converted to paths to stories.<br><br>
+<b>Subscriptions and deleted objects<a name="subscriptionsAndDeletedObjects">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#subscriptionsAndDeletedObjects" title="Permanent link to 'Subscriptions and deleted objects' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	If an item in the #changes table of a subscribable database points to an object that's been deleted, then getting updates from that database will fail.<br><br>
+	RFC: <a href="http://frontier.userland.com/discuss/msgReader$1740">http://frontier.userland.com/discuss/msgReader$1740</a><br><br>
+	Owner: Jake<br><br>
+	Date: 03/13/01<br><br>
+	Status: reproduced<br><br>
+<b>Last Update Times<a name="lastUpdateTimes">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#lastUpdateTimes" title="Permanent link to 'Last Update Times' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Many generated pages have odd last update times.<br><br>
+	Date: 09/22/00<br><br>
+	Status: reproduced<br><br>
+<b>Macros not processed in membership boxes<a name="macrosNotProcessedInMembershipBoxes">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#macrosNotProcessedInMembershipBoxes" title="Permanent link to 'Macros not processed in membership boxes' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Thomas A. Creedon: "I found the Members Box Sign Out bundle and worked my way down the script to the else /\/update section. This is the area where the html.neuterMacros is being called. All looks good here as macroTable is being initialized with config.mainResponder.prefs.legalMacros. My guess is that there isn't a problem with manilaSuite.admin.advancedPage."<br><br>
+	"Next I turned my attention to manilaSuite.html.drawMembershipBox. Ah ha? There is no macro processing going on in this script. I added a line to the script to call html.processMacros near the end. Viola! The relativeLink macro is processed!"<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$8134">http://frontier.userland.com/discuss/msgReader$8134</a><br><br>
+	Date: 06/30/01<br><br>
+	Status: not checked yet<br><br>
+<b>No way to tell indexer not to strip trailing s<a name="noWayToTellIndexerNotToStripTrailingS">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#noWayToTellIndexerNotToStripTrailingS" title="Permanent link to 'No way to tell indexer not to strip trailing s' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Default search engine indexer behavior is to strip final s from words, at both index time and search time. There's no way to over-ride this behavior with a pref.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5537">http://frontier.userland.com/discuss/msgReader$5537</a><br><br>
+	Date: 09/22/00<br><br>
+	Status: reproduced<br><br>
+<b>Difficult to create search engine page<a name="difficultToCreateSearchEnginePage">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#difficultToCreateSearchEnginePage" title="Permanent link to 'Difficult to create search engine page' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	There's no built-in macro or other facility for creating a search page for a search engine.<br><br>
+	Date: 09/22/00<br><br>
+	Status: reproduced; temp fix is on <a href="http://samples.userland.com/stories/storyReader$100">Samples site</a><br><br>
+<b>Global #security script not called<a name="globalSecurityScriptNotCalled">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#globalSecurityScriptNotCalled" title="Permanent link to 'Global #security script not called' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	"A #security script in a globals sub-table of the siteTree is gathered very nicely into the page table, into the responderAttributes sub-table, but it is never called."<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5490">http://frontier.userland.com/discuss/msgReader$5490</a><br><br>
+	Date: 09/22/00<br><br>
+	Status: not checked yet<br><br>
+<b>PNG<a name="png">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#png" title="Permanent link to 'PNG' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The Pictures feature doesn't allow uploading of PNG files.<br><br>
+	Date: 10/14/00<br><br>
+	Status: midway between a bug and a feature request<br><br>
+<b>Form items don't have names<a name="formItemsDontHaveNames">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#formItemsDontHaveNames" title="Permanent link to 'Form items don't have names' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The Metadata plug-in has a use for form item names -- probably other plug-ins do too.<br><br>
+	Date: 09/22/00<br><br>
+	Status: reproduced<br><br>
+<b>WAP doesn't show News Items<a name="wapDoesntShowNewsItems">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#wapDoesntShowNewsItems" title="Permanent link to 'WAP doesn't show News Items' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The WAP rendering of a site doesn't respect News Items.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$4276">http://frontier.userland.com/discuss/msgReader$4276</a><br><br>
+	Date: 10/12/00<br><br>
+	Status: not checked yet<br><br>
+<b>Empty home pages in calendar<a name="emptyHomePagesInCalendar">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#emptyHomePagesInCalendar" title="Permanent link to 'Empty home pages in calendar' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	John Simms:<br><br>
+	>Hi, the manila site we've set up is more of a conventional website. It isn't a weblog. As such, the homepage isn't edited that often, but much of the other site is. This appears created a bunch of empty days in the siteroot/2000/09/day table. manilaSuite.renderNewsPage attempts to be smart, and ignore entries in this date table if they aren't homepages. From the code, Brent added this check:<br><br>
+	>if defined (adrDay^.msgNum) <a href="http://pbs/">//PBS</a> 12/13/99: make sure it exists, because on at least one site there was a day without a msgNum<br><br>
+	>Manila begins to look at the next oldest day by repeating the for loop this bit of code is in. The for loop controls how many pages are added to the homepage, set by #newSite.numNewsdaysToRender. Each trip through the for loop is counted as on page added to the homepage. Unfortunately, not every trip through the for loop results in a page getting added to the homepage, as is the case with a empty day.<br><br>
+	>So, if the 8 most recent entries in my siteroot/year/month/day table are blank, only the two most recent (and valid) items items will appear on the homepage (assuming I have 10 days set to show on the homepage).<br><br>
+	>I don't know how I'm getting empty days in siteroot/year/month/day, as we're not doing anything funny. We just don't update the homepage very often.<br><br>
+	>It looks like this for loop needs to be re-implimented as a plain loop, so that the actual number of messages added to the homepage can be kept track of.<br><br>
+	Date: 10/11/00<br><br>
+	Status: not checked yet<br><br>
+<b>Members can upload pictures<a name="membersCanUploadPictures">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#membersCanUploadPictures" title="Permanent link to 'Members can upload pictures' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Members can upload pictures -- it's not necessary to be a CE or ME.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5315">http://frontier.userland.com/discuss/msgReader$5315</a><br><br>
+	Date: 09/22/00<br><br>
+	Status: reproduced<br><br>
+<b>Signup form doesn't make sure email address is valid<a name="signupFormDoesntMakeSureEmailAddressIsValid">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#signupFormDoesntMakeSureEmailAddressIsValid" title="Permanent link to 'Signup form doesn't make sure email address is valid' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The form handler should verify that the email address is in the form <a href="mailto:user@server.com">user@server.com</a>.<br><br>
+	Date: 1/3/01<br><br>
+	Owner: <br><br>
+	Status: valid<br><br>
+<b>mainResponder Caching if-modified-since bug<a name="mainresponderCachingIfmodifiedsinceBug">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#mainresponderCachingIfmodifiedsinceBug" title="Permanent link to 'mainResponder Caching if-modified-since bug' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When mainResponder checks to see if it can avoid serving a static file, the check fails because the call to addDebugLog fails.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5171">http://frontier.userland.com/discuss/msgReader$5171</a><br><br>
+	Date: 09/22/00<br><br>
+	Status: not checked yet<br><br>
+<b>Feature request: Reassign authorship<a name="featureRequestReassignAuthorship">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#featureRequestReassignAuthorship" title="Permanent link to 'Feature request: Reassign authorship' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	There's no way to reassign authorship of a message.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5999?mode=day">http://frontier.userland.com/discuss/msgReader$5999?mode=day</a><br><br>
+	Date: 10/28/00<br><br>
+	Status: feature request<br><br>
+<b>Feature request: Avantgo rendering for Manila<a name="featureRequestAvantgoRenderingForManila">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#featureRequestAvantgoRenderingForManila" title="Permanent link to 'Feature request: Avantgo rendering for Manila' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	<a href="http://manilanewbies.userland.com/discuss/msgReader$4056">http://manilanewbies.userland.com/discuss/msgReader$4056</a><br><br>
+	Date: 05/03/2001 JES<br><br>
+	Owner: <br><br>
+<b><a name="">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#" title="Permanent link to '' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+<b>Resolved<a name="resolved">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#resolved" title="Permanent link to 'Resolved' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The below bugs have been fixed or resolved in some way.<br><br>
+<b>Static rendering bogus error message<a name="staticRenderingBogusErrorMessage">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#staticRenderingBogusErrorMessage" title="Permanent link to 'Static rendering bogus error message' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When doing static rendering, if there's an error writing to the static server, the error message is usually something like "can't find a subtable named pt," which is not a good error message.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5231">http://frontier.userland.com/discuss/msgReader$5231</a><br><br>
+	Date: 09/22/00<br><br>
+	Status: can't reproduce<br><br>
+<b>Site structure and pathname attribute<a name="siteStructureAndPathnameAttribute">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#siteStructureAndPathnameAttribute" title="Permanent link to 'Site structure and pathname attribute' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Quotes after the pathname, as in pathname="\"Text\"", cause sites to be inaccessible.<br><br>
+	May have different behavior depending on attribute order.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$6409">http://frontier.userland.com/discuss/msgReader$6409</a><br><br>
+	Date: 01/03/00<br><br>
+	Owner: Jake<br><br>
+	Status: can't reproduce<br><br>
+<b>mainResponder.parseMultiPart and int.'l characters<a name="mainresponderparsemultipartAndIntlCharacters">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#mainresponderparsemultipartAndIntlCharacters" title="Permanent link to 'mainResponder.parseMultiPart and int.'l characters' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	If a field name contains international characters, on a Mac the field name is not converted to Mac text.<br><br>
+	Note: consult the HTTP spec on this one.<br><br>
+	Date: 03/13/01<br><br>
+	Status: can't be fixed due to potential breakage<br><br>
+<b>The viewRssBox macro doesn't respect a Manila site's time zone setting<a name="theViewrssboxMacroDoesntRespectAManilaSitesTimeZoneSetting">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#theViewrssboxMacroDoesntRespectAManilaSitesTimeZoneSetting" title="Permanent link to 'The viewRssBox macro doesn't respect a Manila site's time zone setting' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	<a href="http://radiodiscuss.userland.com/discuss/msgReader$5472">http://radiodiscuss.userland.com/discuss/msgReader$5472</a><br><br>
+	Date: 03/11/2001 JES<br><br>
+	Status: 05/08/2001 JES: fixed<br><br>
+<b>News Items previews<a name="newsItemsPreviews">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#newsItemsPreviews" title="Permanent link to 'News Items previews' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	In some cases, what you see in a News Items preview is not the same as what you get on the home page. Problems with active URLs, etc.<br><br>
+	10/31/00 JES: Most of the problems have been fixed. The one remaining one I know about is that escaped quotes are not escaped when editing a news item after it's been created. This can cause problems with macro evaluation and link tags.<br><br>
+	Owner: Jake<br><br>
+	Date: 09/22/00<br><br>
+	Status: fixed<br><br>
+<b>Static rendering unable to write file<a name="staticRenderingUnableToWriteFile">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#staticRenderingUnableToWriteFile" title="Permanent link to 'Static rendering unable to write file' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	We don't have a good error message when a file is being written to disk. You get an error about pt not being defined, which doesn't help at all.<br><br>
+	Owner: Jake<br><br>
+	Date: 05/03/2001<br><br>
+	Status: Can't reproduce<br><br>
+<b>manilaSuite.rpcUtils.urlToSiteName and 3rd level sites<a name="manilasuiterpcutilsurltositenameAnd3rdLevelSites">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#manilasuiterpcutilsurltositenameAnd3rdLevelSites" title="Permanent link to 'manilaSuite.rpcUtils.urlToSiteName and 3rd level sites' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	It returns the canonical sitename of the 2nd level site.<br><br>
+	(Bob has done some work on this.)<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5764">http://frontier.userland.com/discuss/msgReader$5764</a><br><br>
+	Owner: Jake<br><br>
+	Date: 03/12/01<br><br>
+	Status: fixed<br><br>
+<b>News Items and search engine<a name="newsItemsAndSearchEngine">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#newsItemsAndSearchEngine" title="Permanent link to 'News Items and search engine' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	News Items don't get sent to a search engine for indexing.<br><br>
+	Date: 10/13/00<br><br>
+	Status: 10/29/00 JES: fixed, sent changes to Brent, awaiting release.<br><br>
+<b>Email character set incorrect<a name="emailCharacterSetIncorrect">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#emailCharacterSetIncorrect" title="Permanent link to 'Email character set incorrect' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Email sent from Manila sites claims to be US-ASCII -- but it's not, or not always, true.<br><br>
+	Date: 09/22/00<br><br>
+	Status: Fixed<br><br>
+<b>Email notification not sent when updating home page with Radio (via RPC)<a name="emailNotificationNotSentWhenUpdatingHomePageWithRadioViaRpc">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#emailNotificationNotSentWhenUpdatingHomePageWithRadioViaRpc" title="Permanent link to 'Email notification not sent when updating home page with Radio (via RPC)' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	We need to check manilaSuite.rpcHandlers.homepage.flip, -.setMsgNum and -.setMultiple, as well as manilaSuite.rpcHandlers.message.set to make sure email is sent properly.<br><br>
+	<a href="http://manilanewbies.userland.com/discuss/msgReader$5249">http://manilanewbies.userland.com/discuss/msgReader$5249</a><br><br>
+	Owner:<br><br>
+	Date: 03/15/2001 JES<br><br>
+	Status: Fixed<br><br>
+<b>Tags editor and IE6<a name="tagsEditorAndIe6">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#tagsEditorAndIe6" title="Permanent link to 'Tags editor and IE6' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When editing in IE6, the HTML tags editor is not included, as it is when editing using IE5.<br><br>
+	<a href="http://radio.userland.com/discuss/msgReader$5801">http://radio.userland.com/discuss/msgReader$5801</a><br><br>
+	Owner: Jake<br><br>
+	Date: 03/28/2001 JES<br><br>
+	Status: Fixed<br><br>
+<b>RPC and auto shortcuts<a name="rpcAndAutoShortcuts">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#rpcAndAutoShortcuts" title="Permanent link to 'RPC and auto shortcuts' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When creating a picture via RPC, a shortcut is not created automatically.<br><br>
+	Date: 12/14/00<br><br>
+	Status: fixed (you must call manila.message.addToPicturesList for the shortcut to be created.)<br><br>
+<b>internalLinks don't render correctly in static pages<a name="internallinksDontRenderCorrectlyInStaticPages">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#internallinksDontRenderCorrectlyInStaticPages" title="Permanent link to 'internalLinks don't render correctly in static pages' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Date: 01/03/01 JES<br><br>
+	Status: fixed 03/21/01 PBS<br><br>
+<b>Directory title missing<a name="directoryTitleMissing">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#directoryTitleMissing" title="Permanent link to 'Directory title missing' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	On the top level page of a directory, the title is "". It should get the title from the subject of the discussion group message.<br><br>
+	Date: 03/13/01<br><br>
+	Status: fixed 03/20/01<br><br>
+<b>Skipping months in the calendar<a name="skippingMonthsInTheCalendar">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#skippingMonthsInTheCalendar" title="Permanent link to 'Skipping months in the calendar' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	If a calendar structure has an empty month, you're blocked from navigating further back in time.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5324">http://frontier.userland.com/discuss/msgReader$5324</a><br><br>
+	Date: 03/13/01<br><br>
+	Status: fixed 03/20/01 PBS<br><br>
+<b>mainResponder.calendar.getLinks assignment bug<a name="mainrespondercalendargetlinksAssignmentBug">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#mainrespondercalendargetlinksAssignmentBug" title="Permanent link to 'mainResponder.calendar.getLinks assignment bug' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	A comparison is done when an assignment is what it should be.<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$4115">http://frontier.userland.com/discuss/msgReader$4115</a><br><br>
+	Date: 03/13/01<br><br>
+	Status: fixed 03/20/01 PBS<br><br>
+<b>Static rendering relative links are broken<a name="staticRenderingRelativeLinksAreBroken">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#staticRenderingRelativeLinksAreBroken" title="Permanent link to 'Static rendering relative links are broken' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Links like &lt;a href="aPage"> are incorrectly converted to &lta href="apage/apage.html><br><br>
+	Mark Rickman posted a sample hierarchy which causes this problem:<br><br>
+		<table><tr><td width="30">&nbsp;</td><td>&lt;hierarchy><br></td></tr></table>
+			<table><tr><td width="45">&nbsp;</td><td>&lt;category name="pages" pathname="pages"><br></td></tr></table>
+			<table><tr><td width="45">&nbsp;</td><td>&lt;story msgNum="4" name="Page 1" pathname="page1"/><br></td></tr></table>
+			<table><tr><td width="45">&nbsp;</td><td>&lt;story msgNum="5" name="Page 2" pathname="page2"/><br></td></tr></table>
+			<table><tr><td width="45">&nbsp;</td><td>&lt;/category><br></td></tr></table>
+			<table><tr><td width="45">&nbsp;</td><td>&lt;/hierarchy><br></td></tr></table>
+			<table><tr><td width="45">&nbsp;</td><td><br></td></tr></table>
+	Owner:<br><br>
+	Date: 03/15/2001 JES<br><br>
+	Status: fixed 03/16/01 PBS<br><br>
+<b>Static rendering to IIS server<a name="staticRenderingToIisServer">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#staticRenderingToIisServer" title="Permanent link to 'Static rendering to IIS server' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	"File is busy" errors are common as IIS locks the files.<br><br>
+	Date: 09/22/00<br><br>
+	Status: there's a simple workaround -- see <a href="http://frontier.userland.com/discuss/msgReader$3568">http://frontier.userland.com/discuss/msgReader$3568</a><br><br>
+<b>News Items auto-posting to home page<a name="newsItemsAutopostingToHomePage">&nbsp;</a><a href="http://frontier.userland.com/bugs/mainResponderAndManila.html#newsItemsAutopostingToHomePage" title="Permanent link to 'News Items auto-posting to home page' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	"I create a news item, but do not post it to the home page. I edit this article at a later time. Manila autoposts it to my home page, though I am still not ready to post it to my home page."<br><br>
+	<a href="http://frontier.userland.com/discuss/msgReader$5494">http://frontier.userland.com/discuss/msgReader$5494</a><br><br>
+	Date: 09/22/00<br><br>
+	Status: 10/29/00 JES: can't reproduce<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$5810"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="http://frontier.userland.com/bugs/Frontier.html" title="Frontier Bugs">Next</a> | <a href="http://frontier.userland.com/bugs/index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Bugs</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="http://frontier.userland.com/weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="http://frontier.userland.com/weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Saturday, June 30, 2001 at 10:38:48 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

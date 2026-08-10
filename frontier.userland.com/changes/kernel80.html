@@ -1,0 +1,226 @@
+<html>
+  <head><title>Kernel Changes in 8.0</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="Manila71.html" title="Manila Changes in 7.1">Prev</a> | <a href="80.html" title="Frontier 8.0">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table></p>
+                    <h2>Kernel Changes in 8.0</h2>
+                    <p>This page lists the changes to the kernel so far in Frontier 8.0. It's still in beta, so we'll keep this page up-to-date as more changes are made.<p>
+
+<b>Simple Cross-Network Scripting (SCNS)<a name="simpleCrossnetworkScriptingScns">&nbsp;</a><a href="kernel80.html#simpleCrossnetworkScriptingScns" title="Permanent link to 'Simple Cross-Network Scripting (SCNS)' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You can call Web services with a line like this:<br><br>
+	<code>["xmlrpc://betty.userland.com/RPC2"].examples.getStateName (40)</code><br><br>
+	This sends an XML-RPC request to the specified machine and path, with the method name as "examples.getStateName" and with the parameter list as &#123;40&#125;.<br><br>
+	It's an open architecture -- you can add new schemes (xmlrpc is the scheme in the example above) by adding scripts to user.protocols. UserLand-supplied schemes go in Frontier.protocols. The name of the script should be the name of the scheme. For an example, see Frontier.protocols.xmlrpc.<br><br>
+<b>OS X Services menu<a name="osXServicesMenu">&nbsp;</a><a href="kernel80.html#osXServicesMenu" title="Permanent link to 'OS X Services menu' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Text-based services now work with Frontier via the Services menu.<br><br>
+<b>Windows system tray<a name="windowsSystemTray">&nbsp;</a><a href="kernel80.html#windowsSystemTray" title="Permanent link to 'Windows system tray' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When Frontier launches, its icon appears in the system tray. The MDI window does not appear.<br><br>
+	You can open the MDI window by double-clicking the icon in the system tray or by right-clicking the icon and choosing Open Frontier from the menu.<br><br>
+<b>Menus<a name="menus">&nbsp;</a><a href="kernel80.html#menus" title="Permanent link to 'Menus' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Right-click menus in outlines, scripts, menubar objects, and tables can now be hierarchical menus.<br><br>
+	When right-clicking in the Dock on Frontier's icon (OS X) or on its system tray icon (Windows), a script-defined menu appears. It's built by calling system.callbacks.systemTrayIconRightClick. These menus also may be hierarchical and may have checked and disabled items.<br><br>
+	A crashing bug when right-clicking in a menubar object has been fixed.<br><br>
+	If an outliner right-click menu callback returned the address of a menu that hasn't been read into memory, the app would crash. Fixed.<br><br>
+<b>Mouse scroll wheel<a name="mouseScrollWheel">&nbsp;</a><a href="kernel80.html#mouseScrollWheel" title="Permanent link to 'Mouse scroll wheel' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Support for mouse scroll wheels has been added to the Windows and OS X versions.<br><br>
+<b>Clipboard bug fixes<a name="clipboardBugFixes">&nbsp;</a><a href="kernel80.html#clipboardBugFixes" title="Permanent link to 'Clipboard bug fixes' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	On OS X, the clipboard was deaf almost all the time. Fixed.<br><br>
+	On Windows, when running Radio and Frontier at the same time, sometimes the clipboard of one or the other would "go deaf" and you wouldn't be able to paste from external applications. Fixed.<br><br>
+	On Windows, sometimes text pasted into Frontier from another application would include extra garbage text. An example of this was pasting from WordPad when editing an RTF document into Frontier. Fixed: no more garbage text.<br><br>
+<b>Buttons in outlines<a name="buttonsInOutlines">&nbsp;</a><a href="kernel80.html#buttonsInOutlines" title="Permanent link to 'Buttons in outlines' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The edit and window.open verbs now takes an optional parameter, adrButtonTable. If you're opening an outline, and you supply this parameter, then the outline window will have buttons at the top like a script window.<br><br>
+	The names of the buttons are the names of the items in the button table. When a button is clicked, the corresponding script in the button table runs.<br><br>
+	(DocServer page to come later.)<br><br>
+<b>string.multipleReplaceAll<a name="stringmultiplereplaceall">&nbsp;</a><a href="kernel80.html#stringmultiplereplaceall" title="Permanent link to 'string.multipleReplaceAll' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	This new verb makes doing many string replacements faster.<br><br>
+	string.multipleReplaceAll (s, adrTable, flCaseSensitive=true, startCharacters="", endCharacters="")<br><br>
+	s is the string containing text to be replaced. adrTable points to a table -- the names of the items in the table will be replaced, in s, by the contents of the items in the table.<br><br>
+	startCharacters and endCharacters allow you specify that each item in the table is, in s, surrounding by some markup.<br><br>
+	For instance, if s contains "[[foo]]," and you want to replace that with something else, then you'd create a table item named foo, and set startCharacters and endCharacters to [[ and ]].<br><br>
+	This new verb is used in Frontier.getString, a central part of Manila's localization feature.<br><br>
+<b>Thread deadlock bug fixed<a name="threadDeadlockBugFixed">&nbsp;</a><a href="kernel80.html#threadDeadlockBugFixed" title="Permanent link to 'Thread deadlock bug fixed' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When more than one thread is sleeping, it was possible that one of the threads would not wake up when it was time to wake up.<br><br>
+	You could reproduce this bug this way: create a script with a loop that calls thread.sleepTicks. Call it from the QuickScript window. Then open another script and try to debug. After one or two button clicks, the debugger would not wake up.<br><br>
+<b>New macro processor features<a name="newMacroProcessorFeatures">&nbsp;</a><a href="kernel80.html#newMacroProcessorFeatures" title="Permanent link to 'New macro processor features' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	html.processMacros has new features.<br><br>
+	Variable macro characters allow you to use characters other than curly braces &#123; and &#125; to delimit macros.<br><br>
+	Set macroStartCharacters and macroEndCharacters in your #prefs table or in the page table.<br><br>
+	Important security note: don't do this with Manila or mainResponder, as the results may not be what you expect. In particular, html.neuterMacros does not (yet) know about anything other than curly braces.<br><br>
+	The default remains curly braces when not specified. (No breakage.)<br><br>
+	Another new feature is processing macros in HTML tags. Again, by default this is off (no breakage). You can turn it on by setting processMacrosInHtmlTags in your #prefs table or page table to true.<br><br>
+<b>opInsert callback<a name="opinsertCallback">&nbsp;</a><a href="kernel80.html#opinsertCallback" title="Permanent link to 'opInsert callback' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	A script at system.callbacks.opInsert is called when a new line is created in an outline. (This script will be supplied soon.)<br><br>
+<b>Pasting from tables into an outline<a name="pastingFromTablesIntoAnOutline">&nbsp;</a><a href="kernel80.html#pastingFromTablesIntoAnOutline" title="Permanent link to 'Pasting from tables into an outline' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When pasting a table selection into an outline, one would get "can't unpack this type of binary" errors. Fixed.<br><br>
+<b>Typing in outlines faster<a name="typingInOutlinesFaster">&nbsp;</a><a href="kernel80.html#typingInOutlinesFaster" title="Permanent link to 'Typing in outlines faster' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Typing in large outlines and scripts, particularly on OS X, should be faster in most situations.<br><br>
+<b>xml.compile more friendly to other threads<a name="xmlcompileMoreFriendlyToOtherThreads">&nbsp;</a><a href="kernel80.html#xmlcompileMoreFriendlyToOtherThreads" title="Permanent link to 'xml.compile more friendly to other threads' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	In the past, xml.compile pretty much hogged the processor. It's now friendlier to other threads.<br><br>
+<b>Web browser comes to front<a name="webBrowserComesToFront">&nbsp;</a><a href="kernel80.html#webBrowserComesToFront" title="Permanent link to 'Web browser comes to front' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When clicking the URL in the About window, the Web browser now comes to the front. (On some systems it didn't.)<br><br>
+<b>New bit verbs<a name="newBitVerbs">&nbsp;</a><a href="kernel80.html#newBitVerbs" title="Permanent link to 'New bit verbs' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	<a href="http://docserver.userland.com/bit/shiftRight">bit.shiftRight</a>, <a href="http://docserver.userland.com/bit/shiftLeft">bit.shiftLeft</a>, <a href="http://docserver.userland.com/bit/logicalXOr">bit.logicalXOr</a>, <a href="http://docserver.userland.com/bit/logicalOr">bit.logicalOr</a>, and <a href="http://docserver.userland.com/bit/logicalAnd">bit.logicalAnd</a>.<br><br>
+<b>callScript and code objects<a name="callscriptAndCodeObjects">&nbsp;</a><a href="kernel80.html#callscriptAndCodeObjects" title="Permanent link to 'callScript and code objects' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	callScript and thread.callScript can now call code objects as well as scripts. (Code objects can be created by choosing Remove Source Code from the Script menu.)<br><br>
+<b>Windows large font display glitch fixed<a name="windowsLargeFontDisplayGlitchFixed">&nbsp;</a><a href="kernel80.html#windowsLargeFontDisplayGlitchFixed" title="Permanent link to 'Windows large font display glitch fixed' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	If your system is set to use large fonts, text now draws correctly, respecting your font settings and not randomly changing size. <br><br>
+<b>Mac Classic long startup time<a name="macClassicLongStartupTime">&nbsp;</a><a href="kernel80.html#macClassicLongStartupTime" title="Permanent link to 'Mac Classic long startup time' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	On Mac Classic, when lots of memory (100 MB or more) was allotted to Frontier, startup would take a long time. Fixed.<br><br>
+<b>OS X TCP fix<a name="osXTcpFix">&nbsp;</a><a href="kernel80.html#osXTcpFix" title="Permanent link to 'OS X TCP fix' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When opening outbound TCP connections a new stream is always used, which fixes some timeout issues, particularly with large requests and machines running on the same LAN.<br><br>
+<b>OS X objspec-to-string coercion<a name="osXObjspectostringCoercion">&nbsp;</a><a href="kernel80.html#osXObjspectostringCoercion" title="Permanent link to 'OS X objspec-to-string coercion' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	A crashing bug when coercing an objspec to a string was fixed.<br><br>
+<b>OS X launch.application and launch.appWithDocument<a name="osXLaunchapplicationAndLaunchappwithdocument">&nbsp;</a><a href="kernel80.html#osXLaunchapplicationAndLaunchappwithdocument" title="Permanent link to 'OS X launch.application and launch.appWithDocument' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	On OS X, applications sometimes have a .app extension. The Finder hides this from you.<br><br>
+	Though these verbs both worked if you supplied the .app extension, it could still be considered a bug that Frontier didn't deal with this for you.<br><br>
+	Since the Finder hides the extension from you, you wouldn't know when you need it or not.<br><br>
+	What the kernel does is first check if the app exists. If not, it adds .app to the name. If it exists, then it launches it.<br><br>
+	Also, when selecting an application via the open-file dialog box, the .app extension is handled.<br><br>
+<b>OS X Find dialog<a name="osXFindDialog">&nbsp;</a><a href="kernel80.html#osXFindDialog" title="Permanent link to 'OS X Find dialog' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	It would crash when you typed an option-character. Fixed.<br><br>
+<b>OS X fileloop crash<a name="osXFileloopCrash">&nbsp;</a><a href="kernel80.html#osXFileloopCrash" title="Permanent link to 'OS X fileloop crash' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	An occasional crashing bug in fileloop on OS X was fixed.<br><br>
+<b>OS X ScrollRect crash<a name="osXScrollrectCrash">&nbsp;</a><a href="kernel80.html#osXScrollrectCrash" title="Permanent link to 'OS X ScrollRect crash' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	A possible fix for a usually rare crash in ScrollRect on OS X has been implemented.<br><br>
+<b>OS X Font menu<a name="osXFontMenu">&nbsp;</a><a href="kernel80.html#osXFontMenu" title="Permanent link to 'OS X Font menu' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	It's no longer WYSIWYG, since the WYSIWYG version was too slow to open and there was a crash report associated with it.<br><br>
+<b>OS X disappearing scrollbars<a name="osXDisappearingScrollbars">&nbsp;</a><a href="kernel80.html#osXDisappearingScrollbars" title="Permanent link to 'OS X disappearing scrollbars' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Scrollbars in table windows no longer disappear after a save.<br><br>
+<b>OS X check marks in menus<a name="osXCheckMarksInMenus">&nbsp;</a><a href="kernel80.html#osXCheckMarksInMenus" title="Permanent link to 'OS X check marks in menus' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The check mark in popup menus (agents, table Kind, table Sort, etc.) is now the correct check mark instead of a weird square root symbol. <br><br>
+<b>OS X mainWindow.showServerStats fix<a name="osXMainwindowshowserverstatsFix">&nbsp;</a><a href="kernel80.html#osXMainwindowshowserverstatsFix" title="Permanent link to 'OS X mainWindow.showServerStats fix' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When displaying TCP status information, the OS X version of Frontier would write text to whatever window was in front rather than the About window. Fixed.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$9104"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="Manila71.html" title="Manila Changes in 7.1">Prev</a> | <a href="80.html" title="Frontier 8.0">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Friday, February 8, 2002 at 11:33:39 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

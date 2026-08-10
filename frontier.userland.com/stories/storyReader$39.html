@@ -1,0 +1,342 @@
+<html>
+  <head><title>Frontier 5.0 Change Notes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Frontier 5.0 Change Notes</h2>
+                    <p><p><b>These are the changes in the Frontier application from 4.2.3 to Frontier 5.0.</b>
+<p><b>Frontier is now cross-platform, with Windows and Mac versions.</b>
+<p>There are two applications:
+<p>"Frontier.exe" is the Windows application.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It runs in Windows NT and Windows 95.
+<p>The Mac application is named "UserLand Frontier."
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It's a fat binary, which runs in PowerPC and 68K Macs.
+<p><b>Frontier's object database is now an outline.</b>
+<p>You can expand and collapse tables in their own windows.
+<p>Dragging move works within a single window, between tables.
+<p>Navigation is the same as using other Frontier outlines.
+<p>The same table can appear in its own window while expanded in another window.
+<p><b>Fat pages are the new cross-platform file format.</b>
+<p>Fat pages, because they are plain-text and do not contain resource forks,
+<p>are the new cross-platform file format.
+<p><b>The internal structure of the odb has changed.</b>
+<p>The result: Frontier 5 for Macintosh can open Frontier 4 objects,
+<p>but Frontier 4 cannot reliably open Frontier 5 objects,
+<p>even when exported as 2CLK files.
+<p>(This is independent of and not related to the switch
+<p>to fat pages as the new file format.)
+<p><b>Frontier now supports file-based objects.</b>
+<p>Window-based objects can now live in the file system instead of the odb.
+<p>The File menu now includes a New submenu:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The New submenu has an item for each window-based type.
+<p>When the front window contains a file object:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Save a Copy item changes to Save As. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Save Database command changes to Save.
+<p>Scripts can be saved as Runnable, which is equivalent to Frontier 4's desktop scripts.
+<p><b>Frontier supports "Guest" databases.</b>
+<p>If you open a second root, and that root doesn't have a system table, it is opened as a "guest" root.
+<p>The original, "host" root retains control of the environment
+<p>It can access data and scripts in the host root as if it were a file-based table. But it's disk-based.
+<p>The File / New / Database command now creates an empty, guest database
+<p><b>The main window has been replaced by the About window.</b>
+<p>Frontier's About window is where messages go.
+<p>It has a popup for agents.
+<p>It's title is "About Frontier."
+<p>It's a modeless window.
+<p>Zoom box toggles to message-only state, similar to the old Main Window display
+<p>New verb for opening the About window:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;window.about ()
+<p><b>New pointer: "this" is a local variable in all scripts running in normal threads</b>
+<p>The "this" pointer points to the current script.
+<p><b>Frontier recognizes several new file types.</b>
+<p>Whether odb objects or file-based objects, objects on disk can be one of several types.
+<p>.fatp ('FATP' on Macintosh) is a generic fat page.
+<p>.ftop ('FTop') is a Frontier outline.
+<p>.ftwp ('FTwp') is a Frontier word-processing document.
+<p>.fttb ('FTtb') is a Frontier table.
+<p>.ftsc ('FTsc') is a Frontier script.
+<p>.ftmb ('FTmb') is a Frontier menu.
+<p>.ftds ('FTds') is a Frontier desktop script.
+<p><b>The object database automatically saves when closed or Frontier is quit.</b>
+<p>No more "Save Changes to Frontier.root?" dialog boxes.
+<p>To close a database without saving, hold down the Shift key while closing/quitting.
+<p><b>A new callbacks structure has been implemented.</b>
+<p>The kernel calls scripts in system.callbacks when certain actions are taken.
+<p>All of these callbacks can return false to prevent other callbacks from running.
+<p>These scripts are:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.closeWindow (title)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The title parameter is the full path to window's file, or window name if unsaved.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If this script returns false, Frontier does not close the window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.cmd2Click (name)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This is the callback for control-2Clicking in Windows or command-2Clicking on the Macintosh.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name is the string that was double-clicked.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.compileChangedScript (adr)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The adr parameter is the address of the script that is not compiled.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This script is called by Frontier before closing a script window that has been edited.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Return true to have Frontier compile the script before closing the window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.control2Click (name)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Handles control2Clicks on Macs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.openWindow (name)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Unlike the closeWindow callback, openWindow is called for all opens, even when script generated.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Also unlike closeWindow, an openWindow callback cannot prevent the window from opening.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It can hide it to keep it invisible, or change its title before it's shown.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.option2Click (name)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Handles alt-2clicks on Windows and option-2clicks on Macs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.resume
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Called when Frontier moves to the foreground.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.saveWindow (path, runnable = false)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The path parameter is the full path to window's file, or window name if unsaved.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Frontier calls this script to save file objects.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The return value should be the (packed) data to be written to disk (by Frontier).
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.shutdown
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Called when Frontier quits.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.startup
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Called when Frontier starts up.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;All of these scripts run to completion before agents start running.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.callbacks.suspend
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Called when Frontier is moved from being the foreground application.
+<p><b>The compile button dims when a script is compiled and has not since changed.</b>
+<p><b>Frontier's word-processing engine has been replaced with a new, higher-powered engine.</b>
+<p>This fixes problems with large wp-text objects.
+<p><b>The use of the address operator has been tightened up.</b>
+<p>Many verbs that are documented as taking the address of an object as a parameter would accept an object itself.
+<p>For example, one could write "edit (@scratchpad)" or "edit (scratchpad)" and both would work.
+<p>In order to support file object windows consistently in the language, this laxness had to be removed.
+<p><b>String.processHtmlMacros doesn't block other threads</b>
+<p>Each glossary reference and macro creates an opportunity for the calling thread to yield.
+<p>You can now step into the verb and debug each call to the callback script.
+<p><b>All window verbs can take a filespec as well as an odb address or title.</b>
+<p>Window names are no longer case-sensitive
+<p><b>Table verbs now return addresses.</b>
+<p>Table.copy, table.move, table.rename and table.moveAndRename all return the address of the new item.
+<p>On error, they all return false. So no existing scripts should break.
+<p><b>New TCP verbs have been implemented in the kernel. [Windows]</b>
+<p>Verbs for TCP listens, reads, and writes now run inside Frontier.
+<p>Mac versions of these verbs require NetEvents.
+<p><b>There are several new context verbs to determine what environment Frontier is running in.</b>
+<p>sys.os () returns the operating system.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returned values are strings: WinNT, Win95, MacOS.
+<p>sys.machine () returns the type of machine.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returned values are strings: x86, PowerPC, 68K.
+<p><b>There are several other new verbs:</b>
+<p>window.getFile (adrWindow)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns the file path of the referenced window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns "" when the window does not have a file path.
+<p>packWindow (w, adr)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;w can specify a window by it's name,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;or by its odb address (if an odb object) or its filespec (if a file object).
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It packs the value contained by the specified window
+<p>&nbsp;&nbsp;&nbsp;&nbsp;into the local or global database cell at adr.
+<p>unpackWindow (adr, path)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;path is a filespec, alias, or full path to a file.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It can be nil or the empty string to indicate no file.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This verb unpacks the data in the object at adr into
+<p>&nbsp;&nbsp;&nbsp;&nbsp;a new window associated with the file at path.
+<p>There are new verbs for getting the height and width of web graphics.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;html.getGifHeightWidth (f)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given a file path, returns the height and width of a GIF.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;html.getJpegHeightWidth (f)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Given a file path, returns the height and width of a JPEG.
+<p>string.wrap and string.daveNetMassager
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These are verbs for formatting text.
+<p>base64.encode, base64.decode
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These verbs encode and decode data to and from base64 format.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These are identical to the UCMD verbs, but are built into the kernel for best performance.
+<p>The entire date verb set has been kernelized.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New verb glue included.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bugs in date.set.
+<p>editmenu.getfont, editmenu.getfontsize verbs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These long-requested verbs take no parameters and return the expected values.
+<p>sys.getEnvironmentVariable and sys.setEnvironmentVariable [Windows]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These verbs get and set environment variables in Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;sys.setEnvironmentVariable returns the empty string if the variable is undefined.
+<p>Other verb enhancements
+<p>&nbsp;&nbsp;&nbsp;&nbsp;appleEvent verbs understand 'psn ' binary values. [Macintosh]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You might get a psn value as the result of getEventSender
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You can now use a psn as the appID parameter to appleEvent, complexEvent, etc.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Table verbs return addresses
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;table.copy, table.move, table.rename and table.moveAndRename all return the address of the new item.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On error, they all return false. So no existing scripts should break.
+<p><b>The Quick Script window has been modernized.</b>
+<p>Script text is no longer limited to 255 characters.
+<p>It now supports advanced text features:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;undo, forward delete, word motion, keyboard selection.
+<p>Pressing the Tab key activates the message area, where the result can be copied.
+<p><b>List and record values are more powerful:</b>
+<p>Record keys are strings, not string4s; they can be up to 255 characters.
+<p>List comparison is improved
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If each item in a list or record compares as equal, the lists are equal.
+<p>No more problems with Usertalk-specific types:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Addresstype, chartype are not converted to strings
+<p>List and record operations are faster.
+<p><b>Frontier executes DLLs on Windows, shared libraries on Macs.</b>
+<p>New cross-platform DLL verbs:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dll.call (path, module [, params...]) -- call a method in a DLL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dll.load (path) -- load a stay-resident DLL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dll.unload (path) -- unload a stay-resident DLL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dll.isLoaded (path) -- find out if a DLL isloaded.
+<p>DLLs can call back to Frontier for ODB Engine calls and Do Script commands.
+<p><b>UCMDs are copied to memory before being executed. [Macintosh]</b>
+<p>UCMD code stored in the odb is not directly executed.
+<p>This fixes the "UCMD importing bug" and allows one
+<p>to copy a root to different machines.
+<p><b>Windows can be hidden via the Window menu.</b>
+<p>The Hide Window command hides the frontmost window.
+<p><b>New objects are created with the user's font settings.</b>
+<p>The kernel respects the preferences at user.prefs.font
+<p>when creating new objects.
+<p><b>The limit on the number of nested tables that can be saved has been removed.</b>
+<p>There used to be a 20-level limit for nesting tables.
+<p>Deeper nesting would render the database unsaveable.
+<p><b>The hard limit on recursion has been increased from 40 to 50 levels.</b>
+<p><b>Extended ascii language characters are mapped between platforms</b>
+<p>when scripts are loaded under Windows, '!=' is converted to "!=", the Mac is converted to "...",
+<p>'&#247;' is converted to '/', and curly quotes and comment characters
+<p>are mapped to their PC equivalents
+<p><b>Apple event trap scripts are more powerful. [Macintosh]</b>
+<p>Trap scripts can now be called with named parameters.
+<p>This allows them to be called with parameters in any order.
+<p>Frontier will use names when
+<p>&nbsp;&nbsp;&nbsp;&nbsp; 1. the script takes more than one parameter, and
+<p>&nbsp;&nbsp;&nbsp;&nbsp; 2. all but the first parameter are named for their AE keyword.
+<p>Frontier will not pass extra AE parameters that the script does not expect.
+<p>Frontier will call the trap script if optional parameters do not 
+<p>appear in the event.
+<p><b>Menu-sharing applications should not take Frontier's icon in the apps menu. [Macintosh]</b>
+<p>This has been fixed for faster machines and newer systems.
+<p><b>Fixed startup problems with very fast Macs. [Macintosh]</b>
+<p><b>The limit for the entire menubar is now 96 items rather than 50. [Macintosh]</b><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$39"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

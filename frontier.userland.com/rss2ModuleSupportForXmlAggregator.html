@@ -1,0 +1,182 @@
+<html>
+  <head><title>RSS 2.0 Module Support for XML Aggregator</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="directory/7708.html" class="navigatorLink">Directory</a><p><a href="searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>RSS 2.0 Module Support for XML Aggregator</h2>
+                    <p><i>Posted by Jake Savin, 10/9/02 at 8:57:44 PM.</i>
+Today we released changes to Frontier and Radio UserLand's built-in RSS aggregator that add support for modules in RSS 2.0 feeds.<br><br>
+A module is a collection of one or more elements which add features to an RSS feed. Modules in RSS 2.0 follow a simple rule: A feed may contain elements not described in the <a href="http://backend.userland.com/rss">spec</a>, if those elements are defined in a namespace.<br><br>
+There's a driver architecture that makes it easy for you provide scripts that parse elements from your own modules. Module drivers are located using the namespace URI defined for the additional elements.<br><br>
+<b>How to test<a name="howToTest">&nbsp;</a><a href="rss2ModuleSupportForXmlAggregator.html#howToTest" title="Permanent link to 'How to test' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	It's easiest to test the new features in Radio. Here's a how-to:<br><br>
+	1. <a href="http://127.0.0.1:5335/system/pages/updateRadioRoot">Update</a> Radio.root.<br><br>
+	2. Subscribe to this <a href="gems/backend/rssBlogChannelExample.xml">sample feed</a>, which contains elements from the blogChannel module.<br><br>
+	3. Jump to aggregatorData.services, and expand the sub-table whose name is the URL of the sample feed:<br><br>
+		http://static.userland.com/gems/backend/rssBlogChannelExample.xml<br><br>
+	4. Expand the compilation sub-table and verify that it contains a sub-table named blogChannel.<br><br>
+	This sub-table contains values from the blogChannel elements in the sample feed, which were parsed by the blogChannel module driver.<br><br>
+<b>Module drivers<a name="moduleDrivers">&nbsp;</a><a href="rss2ModuleSupportForXmlAggregator.html#moduleDrivers" title="Permanent link to 'Module drivers' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Module drivers are stored in user.xml.rss.moduleDrivers.<br><br>
+	Each driver is implemented in a sub-table of user.xml.rss.moduleDrivers, whose name corresponds to the namespace URI for the module.<br><br>
+	For example, a driver for the blogChannel module will be implemented in a table named http://backend.userland.com/blogChannelModule<br><br>
+	Like other driver frameworks, a sub-item of user.xml.rss.moduleDrivers may also be an address which points at the table containing the implementaion. This way you can easily supply module drivers in a Tool or other application.<br><br>
+<b>What's in a module driver<a name="whatsInAModuleDriver">&nbsp;</a><a href="rss2ModuleSupportForXmlAggregator.html#whatsInAModuleDriver" title="Permanent link to 'What's in a module driver' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	A module driver may contain any of the following sub-items:<br><br>
+	1. A script at the top-level of the driver's table named init. This script is called by xml.rss.compileService before a feed is parsed. It's primary purpose is to clear out any stale data from the last time the feed was read.<br><br>
+	2. A script named any. The any script picks up all elements which aren't handled by a more specific script.<br><br>
+	3. Scripts with any other name are called when an element in the module's namespace appears, whose name matches the name of the script. If no script specific to the element is found, then the any script is called if it exists.<br><br>
+	4. A sub-table named subElementOfItem, subElementOfChannel or subElementOfRss. These tables contain scripts which are called when an element in the module's namespace appears within the corresponding RSS element.<br><br>
+	These tables in turn contain scripts whose name corresponds to the name of the sub-element, or a script named any, which work as described in #2 and #3 above.<br><br>
+	With the exception of the init script, scripts in a module driver will generally get the value of the element out of the channel, and store it in the service's compilation sub-table, where it can be picked up by a user interface element.<br><br>
+	It's up to you to supply the user interface, since there are so many possible uses for modules. If you implement your module in a Tool, then it makes good sense to do this in your Tool's website.<br><br>
+<b>Driver script parameters<a name="driverScriptParameters">&nbsp;</a><a href="rss2ModuleSupportForXmlAggregator.html#driverScriptParameters" title="Permanent link to 'Driver script parameters' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The init script, if your module driver has one, takes a single parameter -- adrservice. This is the address of the service's table in aggregatorData.services. Your init script should clear out any stale data in the service table which may be left over from the last time it was read.<br><br>
+	All other driver scripts take either two or three parameters. In all cases the first two parameters are the same. They are:<br><br>
+	adrelement -- the address of the compiled XML table for the module's element<br><br>
+	adrservice -- the address of the service's sub-table in aggregatorData.services<br><br>
+	When a module element appears as a sub-element of an &lt;item&gt;, the driver script will be called with a third parameter, adritem.<br><br>
+	It's value is the address of a sub-table of the service's compilation table, corresponding to the item.<br><br>
+<b>Built-in module drivers<a name="builtinModuleDrivers">&nbsp;</a><a href="rss2ModuleSupportForXmlAggregator.html#builtinModuleDrivers" title="Permanent link to 'Built-in module drivers' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Several built-in module drivers are included. They're implemented in sub-tables of xml.rss.moduleDrivers, and make good sample code for your own drivers.<br><br>
+	The blogChannel module driver implements Dave Winer's <a href="http://backend.userland.com/blogChannelModule">blogChannel module</a>, which lets you find OPML files for the site's blogroll and the author's RSS subscriptions. It also specifies a &lt;blink&gt; element, whose value is the URL of a weblog the author is promoting.<br><br>
+	The content module driver implements the content:encoded element defined by the RDF Site Summary 1.0 Content <a href="http://web.resource.org/rss/1.0/modules/content/">module</a>. It replaces the text of the item which will be presented in Radio's News page with the value of the &lt;content:encoded&gt; element, if present.<br><br>
+	The MetaVocab module driver implements support for the proposed <a href="http://webns.net/mvcb/">MetaVocab</a> module's errorReportsTo and generatorAgent elements.<br><br>
+<b>See also<a name="seeAlso">&nbsp;</a><a href="rss2ModuleSupportForXmlAggregator.html#seeAlso" title="Permanent link to 'See also' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Backend.UserLand.Com: <a href="http://backend.userland.com/rss">RSS 2.0 specification</a><br><br>
+	Backend.UserLand.Com: <a href="http://backend.userland.com/blogChannelModule">blogChannel RSS module</a><br><br>
+	Frontier: <a href="tools.html">Tools</a><br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$10815"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, October 10, 2002 at 2:04:47 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

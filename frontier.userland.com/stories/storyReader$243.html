@@ -1,0 +1,348 @@
+<html>
+  <head><title>Server Programmer's Reference Card</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Server Programmer's Reference Card</h2>
+                    <p><p><b>These are the parameters that every responder gets</b>
+<p>client
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the IP address of the machine making the HTTP request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 206.204.24.20
+<p>code
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A number, the HTTP return code for the request.  The responder is expected to write to this field.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 200
+<p>firstLine
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the first line of the HTTP request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: GET /twentyFour.root/default HTTP/1.0
+<p>host
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the value of the Host field in the header of the HTTP request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: nirvana.userland.com
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Note: this field can be used to implement multi-homing.
+<p>inetdConfigTableAdr
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, points to a table that all HTTP daemons share. It's always set to user.inetd.config.http. Since there's only one major inetd HTTP daemon, it's not clear what value this pointer has, or what generality it offers.
+<p>method
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, indicates which HTTP method is being invoked.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: GET
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Other common methods are POST and PUT.
+<p>path
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it tells the responder which object is being referenced. It's up to the responder to define what the hierarchy means.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: /twentyFour.root/default
+<p>pathArgs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it contains all text following the dollar-sign in the URL for the request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 32
+<p>port
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A number, it indicates what TCP-IP port the server is running on.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 80
+<p>ready
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, it's always true.
+<p>refcon
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A number, set to zero by the builtins.webserver, no other UserLand-supplied code touches it. An interesting idea from being Mac developers, the motto was always put a refcon field in your records. It was how you extended handles, and making it a number, not a handle showed you were klooging and knew it. Whoever put this here (probably me) had a good sense of humor.
+<p>request
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A binary, contains the full text of the HTTP request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Note: I think it should be a string.
+<p>requestBody
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the body of the request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;GET requests have empty bodies. POST requests do, as do PUTs.
+<p>requestHeaders
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A table, containing each of the fields of the HTTP header, parsed into separate elements. Further, if the header contains a Cookie header, it's parsed into a sub-table of requestHeaders, called cookies.
+<p>responder
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the name of the responder that was chosen to process this request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: default
+<p>responderTableAdr
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, points to the responder table that's handling the request
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: user.webserver.responders.default
+<p>responseBody
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the body of the response to the HTTP request. The responder is expected to set the value of this field. A GET request, for example, would yield a response body containing the HTML for the page being requested.
+<p>responseHeaders
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A table, the header values you want to be included in the response. The responder is expected to set the responseHeaders.["Content-Type"]. A common value for this is "text/html".
+<p>searchArgs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it contains all text following the question mark in the URL for the request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 81
+<p>stats
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A table, holding information about the performance of the web server system. It has one field, requestProcessingStarted, which is the value of clock.ticks () when the request processing started, at a script level.
+<p>stream
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A number, it identifies the TCP-IP stream for this request.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 2
+<p>timeout
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A number, it's the number of seconds that will be allowed for processing before the request times out.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 2
+<p>URI
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it contains the Universal Resource Identifier for this request, whatever that means. It appears to always have the same value as path.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: /twentyFour.root/default
+<p><b>These are the parameters added by mainResponder</b>
+<p>responderAttributes
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A table, it contains attributes gathered by mainResponder as it navigates to the page specified by the request. These attributes are stored in the responderAttributes sub-table of the param table. Since the syntax of server attributes is the same as the syntax for website framework attributes, mainResponder gets all of them, but only watches some of them. Those are the ones that are explained in this section.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See <a href="../reference/responders/serverAttributes.html">Server Attributes</a> for more information.
+<p><b>These parameters are added by the website framework</b>
+<p>activeURLs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean. If true then the macro processor automatically expands URLs into links.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: "http://www.scripting.com/" becomes <a href="http://www.scripting.com/"><a href="http://www.scripting.com/">http://www.scripting.com/</a></a>
+<p>addLineFeeds
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, specifies whether or not carriage returns should be converted to carriage return/line feed pairs. It's usually true on Windows, false on Macintosh.
+<p>adrObject
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, it points to the object being rendered.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].default
+<p>adrPageData
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An address of a Frontier object to embed in a fat web page. Used in conjunction with isFatPage.
+<p>adrSiteRootTable
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, the address of the root of website containing the object being rendered.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It's the table that contains the first #ftpSite directive that the website framework encounters as it pops out levels from the page being rendered.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: "html.buildPageTable"
+<p>alink
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the value for the alink attribute for the &lt;body> tag that the website framework will generate.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 008000
+<p>autoParagraphs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, the framework will add a &lt;p> tag after every consecutive pair of carriage returns in the body text of the page.
+<p>background
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The name of an image to be used as the background image. Or: a URL pointing to an image on the web to be used as the background image.
+<p>bgcolor
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the value for the bgcolor attribute for the &lt;body> tag that the website framework will generate.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: FFFFFF
+<p>bodytext
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the text of the body of the page, derived from the contents of adrObject, depending on its type, different things happen.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: "html.buildObject", "html.tenderRender"
+<p>clayCompatibility
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, the rendering engine is compatible with an old UserLand program called Clay Basket. It turns on two features, if a line begins with three asterisks, it's emboldened; if it begins with three hyphens an &lt;hr> is generated.
+<p>defaultFileName
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The name of the default file in a directory, usually <a href="default.html">default</a> or "index."
+<p>directivesOnlyAtBeginning
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, then directives may appear only at the beginning of a web page object. Usually this true, and is best left true for performance reasons.
+<p>dropNonAlphas
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, the website framework removes non alpha characters from the name of a web page object from it's corresponding file name.
+<p>f
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it's the operating system path to the file that will be created by the rendering process.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: d:websitestwentyFourdefault.html
+<p>fileExtension
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it's the file extension for all HTML files generated by the website framework.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: .html
+<p>fileWriter
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it's the name of the fileWriter that will process the output of the website framework. A fileWriter is a table of scripts, following a specific format, that live in user.html.fileWriters.
+<p>filters
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, it points to a table containing scripts that are called at various points during the rendering process. These scripts can modify the information in the pagetable, or notify some other process that a rendering has happened, or 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;log information about rendering.
+<p>flPreview
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, then this page is being previewed, not published.
+<p>fname
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the name of the file being created
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: default.html
+<p>ftpSite
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, it points to a table containing information about where the output files go and how they get there.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#ftpSite"]
+<p>glossary
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, it points to the #glossary table nearest to the page being rendered.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#glossary"]
+<p>imageExtensions
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true the framework will generate .gif and .jpg extensions for images. If not specified, it's true by default. This directive is mostly commonly used in mainResponder sites, where it's set to false.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: <a href="http://docserver.userland.com/html/getImageData">html.getImageData</a>.
+<p>imageFolderName
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the name of the image folder. By default this is "images," but it could be anything else.
+<p>imageFolderSubtables
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, then the images table can contain subtables which are searched when imageRef is called.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: "html.getImageData"
+<p>images
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, it points to the #images table nearest to the page being rendered.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#images"]
+<p>imgFileCreator
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string4, the Macintosh creator code for image files written to disk by the website framework.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 'c2gf' -- specified clip2gif as the image file creator.
+<p>indirectTemplate
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, the template attribute points to the template.
+<p>isFatPage
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, then this is a fat page containing an embedded Frontier object.
+<p>isoFilter
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true then the macro processor converts high ASCII characters to HTML entities.
+<p>link
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the value for the link attribute for the &lt;body> tag that the website framework will generate.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 0000FF
+<p>lowercasefilenames
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, the website framework generates lower case file names.
+<p>maxFileNameLength
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A number, usually 31. This is the maximum length of a filename generated by the website framework.
+<p>nextPrevs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, it points to an outline containing an ordered list of pages, that make up the Next-Prev ordering for the page being rendered.
+<p>pageHeader
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The address of the pageHeader object. The pageHeader object becomes the top of the page, from the &lt;html> tag through the &lt;body> tag.
+<p>renderedText
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it contains the full rendering of the object, after all processing is complete.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: "html.buildObject".
+<p>renderOutlineWith
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it specifies the name of the outline renderer to use on outlines.
+<p>siteRootFolder
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it's the operating system path to the folder containing the file that will be created by the rendering process.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: d:websitestwentyFour
+<p>spaceGif
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, either the name of image to use as a transparent spacer gif or the URL of a spacer gif on the web. This directive is used by the spacePixels macro.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: "space" or "http://www.scripting.com/frontier5/images/space.gif"
+<p>styleSheets
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The address of a table containing the style sheets for a site.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#styleSheets"]
+<p>subdirectoryPath
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it's the operating system path, relative to siteRootFolder, to the folder containing the file that will be created by the rendering process.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: "html.buildPageTable".
+<p>template
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Depending on the value of indirectTemplate, this might be the name of a template, or the text of a template. If it's a name, we look first in the #templates table, if it exists; then we look in user.html.templates. If indirectTemplate is false, then the 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;text of the template is contained in the table, and rendering uses that text as the template.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: "html.buildObject"
+<p>templates
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The address of a table containing extra templates for the site. These templates are used when producing scalable content, allowing one to render the same content through multiple, named templates.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: <a href="http://www.scripting.com/frontier5/howtos/scalableContent.html">Scalable Content HowTo</a>
+<p>text
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the value for the text attribute for the &lt;body> tag that the website framework will generate.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 000000
+<p>textFileCreator
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Macintosh creator code for text files (web pages) written to disk by the website framework. This directive is ignored on Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 'MOSS' -- to specify Netscape as the creator of web pages.
+<p>title
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it's the title of the page. Note that the framework does nothing with this. It's up to the application, thru its template and filter scripts, to include the title in the rendering of the page, and possibly use the tile in creating a glossary 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;entry.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 24 Hours of Democracy
+<p>tools
+<p>&nbsp;&nbsp;&nbsp;&nbsp;An object database address, it points to the #tools table nearest to the page being rendered. Any object in the #tools table can be referenced as a global by a macro being evaluated in the page being rendered.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#tools"]
+<p>url
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, it's the URL of the page being rendered. It's based on the url field of the #ftpSite table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: <a href="http://nirvana.userland.com/twentyFour.root/default">http://nirvana.userland.com/twentyFour.root/default</a>
+<p>useImageCache
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, the website framework caches the height and width of images, to gain performance by not having to calculate this information for each request.
+<p>useSemaphores
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A boolean, if true, then semaphores are used to protect the page table. This should be false only if one uses html.getPageTableAddress () rather than html.data.adrPageTable. There is a performance gain when turned off.
+<p>vlink
+<p>&nbsp;&nbsp;&nbsp;&nbsp;A string, the value for the vlink attribute for the &lt;body> tag that the website framework will generate.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example: 800080
+<p><b>Pointers</b>
+<p><a href="http://www.scripting.com/frontier5/betty/developing/default.html">Developing Responders</a>.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$243"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

@@ -1,0 +1,158 @@
+<html>
+  <head><title>HTTP logging</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="creatingATheme.html" title="Creating a theme">Prev</a> | <a href="managingPlugins.html" title="Managing plug-ins">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">serverAdministration</a></font></td></tr></table></p>
+                    <h2>HTTP logging</h2>
+                    <p><br><br>You can monitor HTTP traffic on your server and you can also setup Frontier to log to a text file using a format that can be analyzed by most logfile analysis programs.<br><br>
+The log is stored in a guest database. There's a new one each day. Look, in the Window menu, for a database whose name is the current date, something like 2000-08-01.root. Look for a table named mainResponder inside that database.<br><br>
+<b>Steps<a name="steps">&nbsp;</a><a href="httpLogging.html#steps" title="Permanent link to 'Steps' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	1. Open the Admin Site and at the top of the page click the Settings link.<br><br>
+	2. Click the Logging and Statistics link.<br><br>
+	3. Check the box to log every HTTP request.<br><br>
+	4. With logging turned on, you can see the most recent requests on the Readouts page. You can click the HTTP Server Log link on the Readouts page to see more recent HTTP requests.<br><br>
+<b>Logging to a text file<a name="loggingToATextFile">&nbsp;</a><a href="httpLogging.html#loggingToATextFile" title="Permanent link to 'Logging to a text file' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You can log to a text file instead, or also, if you prefer. Text file logs are in Common Log format, which can be read by stats analysis programs such as <a href="http://www.analog.cx">Analog</a>.<br><br>
+	To enable logging, from the Frontier Admin site open the Logging and Statistics settings page. Check the box to "log HTTP requests in common log format".<br><br>
+	There are also preferences if you wish to use the common log date format (most log analysis programs will want this preference enabled) and if you want virtual hosts, referers and user-agents data saved to the log file.<br><br>
+	The logs will be saved to a sub-folder of the /ops/logs folder called "Common Log"<br><br>
+	There's a new file generated each day. The file name format is yyyy-mm-dd.txt (eg. 2000-07-11.txt).<br><br>
+<b>Customization<a name="customization">&nbsp;</a><a href="httpLogging.html#customization" title="Permanent link to 'Customization' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You can generate logs in a custom format, any format you wish, even formats you invent, if you're willing to do some scripting. The user.webserver.postFilters table contains scripts that get called for every request. They run after the request has been handled, so you know everything about the request.<br><br>
+	You'll note that, if you have Common Log logging on, there's a script there called commonLog, that calls webserver.postFilters.commonLog.<br><br>
+	If you want to do custom logging, start by copying webserver.postFilters.commonLog to your workspace table. Edit it to output the log format you prefer. (You may also want to change the name of the folder it writes to.)<br><br>
+	Add a script in that table that calls your custom logging script at user.webserver.postFilters.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$10604"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="creatingATheme.html" title="Creating a theme">Prev</a> | <a href="managingPlugins.html" title="Managing plug-ins">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">serverAdministration</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Wednesday, September 24, 2003 at 1:45:36 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

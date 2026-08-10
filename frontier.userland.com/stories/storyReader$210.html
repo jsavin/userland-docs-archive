@@ -1,0 +1,193 @@
+<html>
+  <head><title>An Introduction To Guest Databases</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>An Introduction To Guest Databases</h2>
+                    <p><p><b>Overview</b>
+<p>This document is intended to provide you with everything you need to know about guest databases (GDBs) to be able to start using them effectively. If you have a question about GDBs which is not answered in this document, please post the question to one of the Frontier mailing lists and point out the ommision so it can be fixed. <i>Thanks!</i>
+<p><b>Frontier.root vs. GDBs</b>
+<p>From the very beginning, much of Frontier's functionality was implemented in the object database (ODB),  a hierarchical storage system similar to your computer's file system. The ODB is maintained in a file which by convention is called Frontier.root in the same folder as the Frontier application file.
+<p>During the development of Frontier 5.0, the concept of guest databases (GDBs) was introduced. GDBs are databases much like Frontier.root, except they don't contain a system table at the top-level. Simply speaking, any database that is not Frontier.root is a GDB.
+<p>GDBs were carefully debugged during the Frontier 5.x release cycle, and became fully functional in Frontier 5.1.4, released on September 25th,1998. Now with Frontier 6.0, GDBs are starting to play a major role.
+<p><b>Advantages</b>
+<p>With previous versions of Frontier, basically everything had to be stored in Frontier.root: The menus, scripts, and data that made up Frontier as well as data added by the user like websites or configuration info.
+<p>By moving your websites and scripts out of Frontier.root and into GDBs, updates to Frontier will become a lot simpler.
+<p>A website stored in a GDB can be totally  self-contained. This means that moving the site to a different machine doesn't take more than just copying the GDB. No more tedious exporting and importing stuff, less of a chance to miss dependencies.
+<p>GDBs are great for building sophisticated applications of any kind that are easy to install, configure, and customize. Frontier 6 also allows a developer to easily distribute updates to users of his GDB-based applications.
+<p><b>The Basic User Interface for Working with GDBs</b>
+<p>You create a new GDB via the File menu -- select Database from the New sub-menu. A standard dialog box for saving files appears. Select the folder you want to create the GDB in. Enter the name of the database file -- it should end with .root, e.g. samples.root. Click on OK. The database file is created and its top-level window opens on screen.
+<p>Note: The canonical storage location for GDBs is in a sub-folder of the Guest Databases folder. GDBs whose content is meant to be accessible through Frontier's web server (typically true for websites) should go into the www subfolder. GDBs containing applications should go into the apps folder (unless the application is a website). GDBs which are primarily used for data storage should go into the ops folder.
+<p>To open a GDB, use the Open command from the File menu or double-click the GDB's icon.
+<p>All GDBs which are currently open are listed in the Window menu. GDBs whose top-level window is hidden are listed in italics. The names of GDBs which have been modified since they were last saved are underlined. The name of the GDB containing the frontmost item is preceded by a diamond.
+<p>To save a GDB, bring its top-level window or any window which displays an item contained in the GDB to the front and choose Save Database from the File menu.
+<p>To close a GDB, bring its top-level window to the front and choose Close from the File menu or click on the top-level window's go-away box. To close a GDB without saving changes, hold down the shift key while closing the top-level window.
+<p>Note that there is a subtle difference in behaviour between Frontier.root and GDBs in this regard: In contrast to GDBs, closing the Frontier.root top-level window just hides it and doesn't close the database. This may take some getting used to - or you can implement identical behaviour for GDBs by adding the appropriate script to user.callbacks.closeWindow.
+<p><b>Addressing Items</b>
+<p>When you start using GDBs, you will eventually want to know how to address objects stored in GDBs.
+<p>For every item in Frontier.root, it's possible to specify a full address, for example:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;@root.system.menus.helpMenu
+<p>Usually, leading parts of these addresses are redundant and can be omitted because the item is contained in a table which is listed in system.paths. For the above example, this means that you can refer to the same item as
+<p>&nbsp;&nbsp;&nbsp;&nbsp;@menus.helpMenu
+<p>Now, the full address for an item stored in a GDB looks as follows:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;@["C:\\Applications\\Frontier\\Guest Databases\\apps\\mainResponder.root"].mainResponder.respond
+<p>&nbsp;&nbsp;&nbsp;&nbsp;@["Macintosh HD:Apps:Frontier:Guest Databases:apps:mainResponder.root"].mainResponder.respond
+<p>In other words, to address an item in a GDB, use @[f].nameOfItem instead of @root.nameOfItem where f is the path to the GDB.
+<p>By now, you are probably asking yourself if you really need to type those tediously long file paths every time you want to refer to an item in a GDB. The answer is that you don't because all top-level objects in a GDB are in global scope: It's as if all open GDBs where listed in system.paths, although that's not how it's implemented. So, continuing with the most recent example, if mainResponder.root is open, you can refer to the item as
+<p>&nbsp;&nbsp;&nbsp;&nbsp;@mainResponder.respond
+<p>and Frontier will automatically resolve the address.
+<p>Note that an address of the form @[f].nameOfItem is only valid if the GDB that f points to has already been opened --  the GDB doesn't get opened automatically just by refering to an item contained in it.
+<p>It's important to keep in mind that if you store addresses of items contained in a GDB, these addresses are resolved to full addresses and so become dependent on the location of the GDB on disk. This means that it is not neccessarily a good idea to move GDBs around on disk or to change the name of any of the folders containing the GDB.
+<p><b>Useful Verbs</b>
+<p>To create a new GDB from a script, call <a href="http://docserver.userland.com/fileMenu/new">fileMenu.new</a> passing in the desired file path as the first parameter. This also opens the GDB. To hide the GDBs top-level window from the user's eyes, pass in true as the second parameter.
+<p>Call <a href="http://docserver.userland.com/fileMenu/open">fileMenu.open</a> to open a GDB, passing in its file path as the first parameter. Again, to hide the GDBs top-level window, pass in true as the second parameter.
+<p>Use <a href="http://docserver.userland.com/fileMenu/save">fileMenu.save</a> to save a GDB, passing in either the file path or the address of the top-level table window as the only argument.
+<p><a href="http://docserver.userland.com/fileMenu/saveMyRoot">fileMenu.saveMyRoot</a> is a neat utility verb: Pass in the address of any database object to save the database it is contained in. This works for GDBs as well as for Frontier.root.
+<p>To close a GDB, use <a href="http://docserver.userland.com/fileMenu/close">fileMenu.close</a> and pass in either the file path or the address of the top-level table window as the only argument. Note that changes to the GDB are <i>not</i> saved automatically before the GDB is closed.
+<p>To get the root address of an object contained in a database, use <a href="http://docserver.userland.com/table/getRootAddress">table.getRootAddress</a>, passing in the object's address.
+<p>Use <a href="http://docserver.userland.com/table/inGuestDatabase">table.inGuestDatabase</a> to find out whether a given address points to an object living in a GDB.
+<p>Assuming you are given an address pointing to an object stored in a GDB, use <a href="http://docserver.userland.com/table/sureDatabaseOpen">table.sureDatabaseOpen</a> to make sure that the database containing the object is open.
+<p>To check whether a GDB is open, use <a href="http://docserver.userland.com/window/isopen">window.isopen</a>, passing in the file path to the GDB as the parameter.
+<p><b>Example Applications</b>
+<p>With Frontier 6 comes an improved version of the builtins.log verbs, introducing logging to GDBs. The new core routine is <a href="http://docserver.userland.com/log/addToGuestDatabase">log.addToGuestDatabase</a>.
+<p>The Frontier 6 search engine uses a GDB named Index.root (located in the ops folder of the Guest Databases folder) to store information about searchable websites.
+<p>We expect a number of interesting GDB-based web applications to be developed inside and outside of UserLand following the release of Frontier 6. For starters, you might want to take a look at <a href="http://www.mailtothefuture.com/public/techinfo">mailToTheFuture.root</a>, <a href="http://discuss.userland.com/msgReader$4357">whois.root</a>, and <a href="http://screenshots.userland.com/">screenshots.root</a>.
+<p><b>Pointers</b>
+<p>All GDBs listed in <a href="../reference/environment/guestDatabases/userDatabases.html">user.databases</a> are automatically opened when Frontier starts up.
+<p><a href="storyReader$205.html">Converting</a> describes how to convert dynamic website framework sites (aka .wsf sites) to mainResponder sites living  in a self-contained GDB.
+<p>Frontier 6 allows script developers to easily distribute updates to GDB-based applications, see <a href="../titleSearch$subscriptions.html">Subscriptions</a>.
+<p>Search engine query for <a href="http://search.userland.com/default?s=1&m=25&q=guest+database">guest database</a><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$210"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

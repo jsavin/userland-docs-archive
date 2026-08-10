@@ -1,0 +1,579 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/1999/REC-html401-19991224/loose.dtd">
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <title>Manila: Manila 9.5 Changes</title>
+    <style type="text/css">
+  /* General --------------------------------------------- */
+    body {
+      background-color: #FFF;
+      background-image: url(../rack1/images/ManilaWebsite/manilaBodyBG.jpg);
+      background-position: top left;
+      background-repeat: repeat-y;
+      color:#000;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      font-size:12px;
+      line-height:140%;
+      margin:0px 0px 0px 0px;
+      }
+    A {
+      text-decoration: underline;
+      } 
+    A:link {
+      color: #932104;
+      } 
+    A:visited {
+      color: #CD3201; 
+      } 
+    A:active {
+      color: #920011;
+      } 
+    A:hover {
+      color: #FFF;
+      background:#000;
+      }
+  /* Banner --------------------------------------------- */
+    #banner {
+      background-color: #FFF;
+      background-image: url(../rack1/images/ManilaWebsite/manilaBannerRight.jpg);
+      background-position: top right;
+      background-repeat: no-repeat;
+      color: #000;
+      margin: 0;
+      padding-top: 60px;
+      padding-right: 100px;
+      padding-bottom: 24px;
+      padding-left: 10px;
+      }
+    #banner h1 {
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      font-size: 40px;
+      font-weight: bold;
+      letter-spacing: -0.1em;
+      }
+    #banner a {
+      background:transparent;
+      color: #000;
+      text-decoration:none;
+      }
+    #banner a:hover {
+      background:#FFF;
+      color: #000;
+      text-decoration:none;
+      }
+    .tagline {
+      color:#FFF;
+      font-size:13px;
+      text-shadow: 2px 2px 3px #000;
+      text-align:center;
+      font-style: italic;
+      padding: 26px 15px 0px 45px;
+      background: #932104 url(../rack1/images/ManilaWebsite/manilaNavTop.jpg) top left no-repeat;
+      }
+  /* NewsItems --------------------------------------------- */
+    .newsItemTitle {
+      font-size:16px;
+      font-weight:bold;
+      padding:5px 0px 5px 0px;
+      margin:0px;
+      }
+    .newsItemDesc {
+      padding: 5px 0px 15px 0px;
+      margin-bottom:25px;
+      }
+    .newsItemFooter {
+      text-align:right;
+      font-size:10px;
+      }
+  /* Navigation--------------------------------------------- */
+    #links {
+      background:#CD3201 url(../rack1/images/ManilaWebsite/manilaNavBG.jpg) top left repeat-y;
+      color:#FFF;
+      padding-bottom:90px;
+      }
+    #links a:link , #links a:visited{
+      color:#6DA8B3;
+      }
+    .linksPadding {
+      padding: 3px 30px 3px 30px;
+      }
+    #navcontainer { width: 100%; }
+    #navcontainer ul {
+      margin-left: 0;
+      padding-left: 0;
+      list-style-type: none;
+      font-family: Arial, Helvetica, sans-serif;
+      }
+    #navcontainer a {
+      display: block;
+      padding: 4px 9px 4px 9px;
+      width: 100%;
+      border-bottom: 1px solid #DE724A;
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      }
+    #navcontainer a:link, #navlist a:visited {
+      color: #FFF;
+      text-decoration: none;
+      }
+    #navcontainer a:hover {
+      background:#B32A00;
+      text-shadow: 2px 2px 3px #551302;
+      color: #FFF;
+      }
+    #navlist a:link#current {
+      text-shadow: 2px 2px 3px #551302;
+      background:#932104;
+      color:#FFF;
+      }
+  /* Main Column--------------------------------------------- */
+    #content {
+      margin-top: 0;
+      padding-top: 0;
+      padding-right: 18px;
+      padding-bottom: 0;
+      padding-left: 18px;
+      }
+    .title {
+      font-size: 20px; 
+      line-height:150%;
+      font-weight:bold; 
+      }
+    .date {
+      font-size:12px;
+      font-weight:bold;
+      text-align:left;
+      line-height:120%;
+      padding:3px 5px 4px 3px;
+      margin-top:10px;
+      margin-bottom:22px;
+      background:#A9B5C9;
+      color:#2B4575;
+      border-bottom:1px solid #2B4575;
+      border-left:1px solid #2B4575;
+      }
+    #footer{
+      font-size:10px;
+      line-height:130%;
+      font-weight:normal;
+      padding-top:10px; 
+      padding-right: 36px;
+      padding-bottom: 0;
+      padding-left: 36px;
+      margin-top:26px; 
+      border-top:1px solid #A9B5C9;
+      }
+  /* Calendar--------------------------------------------- */
+    #calendar td {
+      padding:0px;
+      color:#FFF;
+      text-align:center;
+      font-size:12px;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      line-height:140%;
+      }
+    #calendar a {
+      font-weight:bold;
+      color:#3DA8B3;
+      }
+    .hCalendarMonthYearRow, .dCalendarMonthYearRow {
+      font-size:12px;
+      font-weight:bold;
+      text-align:left;
+      }
+    .hCalendarDayNameRow, .dCalendarDayNameRow {
+      font-weight:bold;
+      }
+    .hCalendarDayRow, .dCalendarDayRow {
+      font-weight:normal;
+      }
+    .hCalendarDayLinked, .dCalendarDayLinked {
+      background-color: #C95058;
+      }
+    .hCalendarDayCurrent, .dCalendarDayCurrent {
+      background-color: #C7929E;
+      }
+  /* Discussion--------------------------------------------- */
+    .dlHeader{
+      padding:4px;
+      }
+    .dlCountReadsTitle, .dlSubjectTitle, .dlCountMessagesTitle, .dlPostedTitle, .dlMessageLinkTitle, .dlAuthorTitle {
+      padding:4px;
+      }
+    .dlSubject, .dlCountMessages,.dlPosted, .dlCountReads, .dlAuthor, .dlMessageLink {
+      padding:4px;
+      }
+    .discussHeader {
+      font-weight:normal;
+      line-height:120%;  
+      }
+    .discussResponceList {
+      padding:10px 10px 10px 10px;  
+      margin-top:10px;
+      border-top:1px dotted #999;  
+      }
+  /* Misc--------------------------------------------- */
+    hr {
+      background:#A9B5C9;
+      border-top:0px solid #A9B5C9;
+      border-bottom:0px solid #A9B5C9;
+      border-left:0px solid #A9B5C9;
+      border-right:0px solid #A9B5C9;
+      height:1px;
+      }
+    td {
+      font-size:12px;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      color:#000;
+      }
+  /* Feature List */
+    .featureList {
+      margin: 0;
+      padding-top: 0;
+      padding-right: 0;
+      padding-bottom: 0;
+      padding-left: 1em;
+      }
+    .featureList ul {
+      margin-left: 0;
+      padding-left: 0;
+      }
+  /* rssBoxes */
+    .rssBox {
+      background: #DAE6F0;
+      border-color: #29636C;
+      border-width: 1px;
+      border-style: solid;
+      color: #29636C;
+      margin-bottom: 4px;
+      }
+    .rssBoxHeader {
+      color:#FFFFFF;
+      background: #29636C;
+      border-bottom-color: #000000;
+      border-bottom-style: solid;
+      border-bottom-width: 6px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      }
+    .rssBoxHeader a {
+      color:#FFFFFF;
+      background: #29636C;
+      text-decoration: none;
+      }
+    .rssBoxHeader a:hover {
+      text-decoration: underline;
+      }
+    .rssBoxHeader h3 {
+      margin-top: 0;
+      margin-right: 12px;
+      margin-bottom: 0;
+      margin-left: 6px;
+      }
+    .rssBoxHeader p {
+      margin-top: 6px;
+      margin-right: 12px;
+      margin-bottom: 6px;
+      margin-left: 12px;
+      }
+    .rssBoxByline {
+      font-size: 12px;
+      }
+    .rssBoxTimeString {
+      font-size: 10px;
+      margin-bottom: 12px;
+      }
+    .rssBoxBody {
+      color:#000000;
+      background: #DAE6F0;
+      }
+    .rssBoxBody a {
+      text-decoration:none;
+      }
+    .rssBoxBody a:hover {
+      text-decoration:none;
+      }
+    .rssBoxItem {
+      color:#000000;
+      background: #DAE6F0;
+      margin: 12px;
+      }
+      /* RSS Sidebar */
+      .rssSidebar {
+      padding: 4px 9px 4px 9px;
+      margin-bottom: 9px;
+      }
+    #rssSideBarBox {
+      color:#6DA8B3;
+      background-color: transparent;
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      }
+    #rssSideBarBox a {
+      text-decoration: none;
+      }
+    #rssSideBarBox a:link {
+      color: #FFFFFF;
+      background-color: transparent;
+      } 
+    #rssSideBarBox a:visited {
+      color: #CCCCCC; 
+      background-color: transparent;
+      } 
+    #rssSideBarBox a:active {
+      color: #920011;
+      background-color: transparent;
+      } 
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style>
+
+    
+<link rel="alternate" type="application/rss+xml" title="RSS" href="../xml/rss.xml">
+<link rel="icon" href="../images/UserLand/urlIcon.gif" type="image/ico">
+    <link rel="icon" href="../images/UserLand/urlIcon.gif" type="image/ico">
+    <meta http-equiv="Expires" content="Mon, 01 Jan 1990 01:00:00 GMT">
+    <meta name="generator" content="UserLand Frontier 9.0.1">
+    </head>
+  <body>
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background:#333 url(../images/UserLand/ulLogoTopBG.gif) top left repeat-x;padding:0px;font-size:12px;font-family:Geneva, Arial, Helvetica, san-serif;">
+
+	<tr>
+
+		<td valign="top" width="145" nowrap>
+
+			<a href="http://www.UserLand.com"><img src="../images/UserLand/ulLogoTop.gif" width="145" height="36" border="0" alt="UserLand Software"></a>
+
+			</td>
+
+		<td align="right" width="100%" style="padding:0px 15px 0px 0px;text-shadow: 2px 2px 3px #000;color:#FFF;" nowrap>
+
+			<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://www.userland.com/">Home</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="../index.html">Manila</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://radio.userland.com/">Radio</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://www.userland.com/support/">Support</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://productnews.userland.com/">News</a>
+
+			</td>
+
+		</tr>
+
+	</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" width="10">
+        <img src="../rack1/images/ManilaWebsite/manilaBannerleft.jpg" width="16" height="91" border="0" alt="">
+        </td>
+      <td valign="top" width="70%">
+        <h1 id="banner">
+          <a href="../index.html" style="font-family:'Trebuchet MS',verdana, arial, sans-serif;color:#000;font-size:37px;font-weight:bold;">Manila</a><br />
+          </h1>
+        <div id="content">
+          <div></div>
+          <h2 class="title">Manila 9.5 Changes</h2>
+          This page details changes in Manila 9.5. Changes in previous versions are <a href="../changes.html">here</a>.<br><br>
+<b><font size="+1">Membership and Content</b></font><br><br>
+	<b>Versioning<a name="versioning">&nbsp;</a><a href="95.html#versioning" title="Permanent link to 'Versioning' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		<a href="../userGuide/siteAdministration/versioning.html">Versioning</a> gives managing editors the ability to create an audit trail of changes to discussion group messages, stories, pictures, and advanced preferences, as well as change made in some Manila plug-ins.<br><br>
+		Members and/or editors can use the audit trail to restore earlier versions of individual messages or preferences. A new Prefs page is used to manage versioning configuration and display a snapshot of the recent audit trail.<br><br>
+		Versioning may be enabled server-wide, or on a site-by-site basis by server admins, using the Admin website.<br><br>
+	<b>Access Control<a name="accessControl">&nbsp;</a><a href="95.html#accessControl" title="Permanent link to 'Access Control' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The <a href="../userGuide/siteAdministration/accessControl.html">Access Control</a> feature adds new controls for what content can be seen and/or responded to within Manila by users. This feature allows editors to restrict access to areas of your Manila site based on membership and/or editorial level.<br><br>
+		Access can be limited based on membership, editorial access, or for a specific period of time. The site structure paths which point to a message can also be restricted to members or editors. A new Access Control Prefs page is used to configure Access Control.<br><br>
+		New access control <a href="http://macros.userland.com/accessControl">macros</a> have also been created.<br><br>
+	<b>Auxiliary Templates<a name="auxiliaryTemplates">&nbsp;</a><a href="95.html#auxiliaryTemplates" title="Permanent link to 'Auxiliary Templates' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The <a href="../userGuide/siteAdministration/auxiliaryTemplates.html">Auxiliary Templates</a> feature allow you to easily customize your Manila site's appearance by having different templates for pages on your site.<br><br>
+	<b>Authenticated Member Sign-Up<a name="authenticatedMemberSignup">&nbsp;</a><a href="95.html#authenticatedMemberSignup" title="Permanent link to 'Authenticated Member Sign-Up' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		A new <a href="../userGuide/siteAdministration/newMemberEmailConfirmation.html">two-step new member sign-up</a> process incorporates email-based confirmation. This makes it possible to confirm new members (and their email addresses) before they have access to your site, preventing them from using fake email addresses to gain access.<br><br>
+	<b>Content-only Pages<a name="contentonlyPages">&nbsp;</a><a href="95.html#contentonlyPages" title="Permanent link to 'Content-only Pages' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The <a href="../contentOnlyVersion.html">Content-only</a> feature allows the content of a page to be returned by itself, without the template, cascading style sheet, JavaScript, etc. In conjunction with the <a href="http://macros.userland.com/basic/includeHttp">includeHttp</a> macro, this feature allows template designers to share HTML elements across sites, and even between separate servers.<br><br>
+	<b>Advanced prefs and custody<a name="advancedPrefsAndCustody">&nbsp;</a><a href="95.html#advancedPrefsAndCustody" title="Permanent link to 'Advanced prefs and custody' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Each Advanced Pref now appears on its page. This allows Manila to keep track of custody on Advanced Pref objects, preventing multiple editors from clobbering each other's changes when working on a site concurrently.<br><br>
+	<b>New legal tags<a name="newLegalTags">&nbsp;</a><a href="95.html#newLegalTags" title="Permanent link to 'New legal tags' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Added two new legal tags that can be used in a Manila site: strike and caption.<br><br>
+<b><font size="+1">News Items</b></font><br><br>
+	<b>Enclosures<a name="enclosures">&nbsp;</a><a href="95.html#enclosures" title="Permanent link to 'Enclosures' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Manila's <a href="../enclosuresForNewsItemSites.html">Enclosures</a> feature allows you to specify a file to be used as an Enclosure in your site's RSS feed. Enclosures are the basis for <a href="http://www.ipodder.org/whatIsPodcasting">Podcasting</a>, where people who subscribe to your RSS feed can have enclosed files automatically downloaded to their computer, MP3 player or other media device.<br><br>
+		New enclosure <a href="../enclosureMacros.html">macros</a> have also been created for use in the News Item Template. These macros display the name, size, URL or a link for the enclosure.<br><br>
+	<b>Custom postTime Preference<a name="customPosttimePreference">&nbsp;</a><a href="95.html#customPosttimePreference" title="Permanent link to 'Custom postTime Preference' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		A new <a href="../customNewsItemPostTimeFormat.html">preference</a> was added to the news item preferences page which allows you to select the format of dates and times used for the postTime macro for news items.<br><br>
+<b><font size="+1">Syndication</b></font><br><br>
+	<b>dc:creator<a name="dccreator">&nbsp;</a><a href="95.html#dccreator" title="Permanent link to 'dc:creator' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Manila's RSS feeds now include a dc:creator element. Since the RSS 2.0 spec calls for the built-in author sub-element to have include an email address, Manila omits the author element. This prevents spammers from harvesting email addresses from Manila RSS feeds. Support for dc:creator was added to allow for attribution by name and is supported by most RSS readers.<br><br>
+	<b>Atom support<a name="atomSupport">&nbsp;</a><a href="95.html#atomSupport" title="Permanent link to 'Atom support' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Manila's news aggregator now supports Atom 0.3 feeds.<br><br>
+<b><font size="+1">Comments and TrackBack</b></font><br><br>
+	<b>Comment / Trackback Enhancements<a name="commentTrackbackEnhancements">&nbsp;</a><a href="95.html#commentTrackbackEnhancements" title="Permanent link to 'Comment / Trackback Enhancements' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Managing editors can now easily delete comments and TrackBack pings from comment and TrackBack pop-up windows in Manila sites. In addition, each comment and TrackBack ping now has its own permalink, displayed next to its post-time, which can be used to link to the individual item.<br><br>
+	<b>Comment Callbacks<a name="commentCallbacks">&nbsp;</a><a href="95.html#commentCallbacks" title="Permanent link to 'Comment Callbacks' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Comment Callbacks now allow for the addition of new scripts to add code for blocking or other operations on comments posted to a Manila site.<br><br>
+	<b>TrackBack Enhancement<a name="trackbackEnhancement">&nbsp;</a><a href="95.html#trackbackEnhancement" title="Permanent link to 'TrackBack Enhancement' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Developers can now specify the URL for the link argument in the trackback URL. If not specified, we get the link URL from a call to manilaSuite.getPermalinkUrl, preserving existing behavior. This change allows developers to create TrackBack links for any page.<br><br>
+<b><font size="+1">Anti-spam features</b></font><br><br>
+	<b>Support for NoFollow Attribute<a name="supportForNofollowAttribute">&nbsp;</a><a href="95.html#supportForNofollowAttribute" title="Permanent link to 'Support for NoFollow Attribute' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Manila 9.5 introduces support for the <a href="../nofollowlinkFeature.html">nofollow</a> attribute. Use of this attribute is an anti-spam feature, which prevents some search engine crawlers from following user-submitted links. It is intended to discourage spammers from posting to your site in order to boost their search ranking.<br><br>
+		The nofollow attribute is supported by a number of companies and products including Yahoo, Google, UserLand, SixApart, WordPress, and Technorati.<br><br>
+	<b>Radio hosting<a name="radioHosting">&nbsp;</a><a href="95.html#radioHosting" title="Permanent link to 'Radio hosting' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The Radio Hosting comments and TrackBack features now include the ability for site owners to log in using their password, to delete comments and TrackBacks.<br><br>
+<b><font size="+1">Usability improvements</b></font><br><br>
+	<b>Profile pages<a name="profilePages">&nbsp;</a><a href="95.html#profilePages" title="Permanent link to 'Profile pages' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Added ability to block, unblock, or delete members from the profile reader page.<br><br>
+	<b>New message links<a name="newMessageLinks">&nbsp;</a><a href="95.html#newMessageLinks" title="Permanent link to 'New message links' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Links to create a new discussion group topic, story and picture, were all moved to the top of their respective pages.<br><br>
+	<b>Alphabetical listings<a name="alphabeticalListings">&nbsp;</a><a href="95.html#alphabeticalListings" title="Permanent link to 'Alphabetical listings' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The Stories and Pictures pages may now be listed either alphabetically or in reverse-chronological order. The alphabetical links for shortcuts was moved to the top of the list of shortcuts.<br><br>
+	<b>Friendlier Passwords<a name="friendlierPasswords">&nbsp;</a><a href="95.html#friendlierPasswords" title="Permanent link to 'Friendlier Passwords' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Passwords generated automatically by Manila are now easier to remember.<br><br>
+	<b>Message subject length<a name="messageSubjectLength">&nbsp;</a><a href="95.html#messageSubjectLength" title="Permanent link to 'Message subject length' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The maximum length of message subjects in Manila's discussion group was increased, to be friendlier to languages like German.<br><br>
+<b><font size="+1">Performance</b></font><br><br>
+	<b>Gems page performance<a name="gemsPagePerformance">&nbsp;</a><a href="95.html#gemsPagePerformance" title="Permanent link to 'Gems page performance' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Gems file sizes are now cached in the object database, so that Manila doesn't need to ask the filesystem to tell it how big files are, every time the Gems page is loaded. This improves performance of the Gems page for sites with many gems.<br><br>
+	<b>Looping performance<a name="loopingPerformance">&nbsp;</a><a href="95.html#loopingPerformance" title="Permanent link to 'Looping performance' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		manilaSuite.siteStructure.visitPages now yields processor time in its main loop. Similar changes was made in the RPC handlers for: manilaSuite.rpcHandlers.shortcut.listAll, manilaSuite.rpcHandlers.message.listStories and manilaSuite.rpcHandlers.message.listPictures. In all cases, the changes improve server responsiveness during loop execution in these verbs.<br><br>
+	<b>Search engine optimization<a name="searchEngineOptimization">&nbsp;</a><a href="95.html#searchEngineOptimization" title="Permanent link to 'Search engine optimization' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		manilaSuite.search.indexMessage has been optimized to quickly get the URL for the page being indexed, without having to walk the site structure XML hierarchy for every message as it's indexed.<br><br>
+<b><font size="+1">HTML Validation</b></font><br><br>
+	<b>Site structure pages<a name="siteStructurePages">&nbsp;</a><a href="95.html#siteStructurePages" title="Permanent link to 'Site structure pages' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed the rendering of pages in the site structure to use valid HTML ul and li tags when listing stories in a site-structure based directory.<br><br>
+	<b>RSD tag validation<a name="rsdTagValidation">&nbsp;</a><a href="95.html#rsdTagValidation" title="Permanent link to 'RSD tag validation' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Fixed an HTML validation bug with the link tag for the RSD link improperly using /&gt; when a news page was rendered.<br><br>
+<b><font size="+1">New Callbacks</b></font><br><br>
+	<b>Edit This Page Callbacks<a name="editThisPageCallbacks">&nbsp;</a><a href="95.html#editThisPageCallbacks" title="Permanent link to 'Edit This Page Callbacks' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		<a href="../reference/callbacks/manila/editThisPageCallacks.html">Edit This Page callbacks</a> provide an efficient and well defined way for a developer to enhance Manila's built-in editing forms (pages which appear when the Edit This Page button is clicked). The callbacks allow developers to customize the look and feel of Manila's built-in editing pages, include additional fields for collecting more information or validate data entered by the user before it is processed.<br><br>
+	<b>Membership Callbacks<a name="membershipCallbacks">&nbsp;</a><a href="95.html#membershipCallbacks" title="Permanent link to 'Membership Callbacks' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		New <a href="../reference/callbacks/manila/membershipCallbacks.html">membership callbacks</a> are called when member records are created or changed. There are seven types of membership callback, and there may be multiple callback scripts for each type. The callbacks are associated with a membership group, rather than with the sites which use it, ensuring proper support for shared membership groups. <br><br>
+		Example uses include signing up members to multiple sites, sending notification to server managers, or connecting new members to other services outside of Manila.<br><br>
+<b><font size="+1">RPC Handlers and APIs</b></font><br><br>
+	<b>Gems RPC Handlers<a name="gemsRpcHandlers">&nbsp;</a><a href="95.html#gemsRpcHandlers" title="Permanent link to 'Gems RPC Handlers' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		A new class of <a href="http://www.xml-rpc.com/manilaRpcSpec#gems">Gems RPC handlers</a> was added to the Manila RPC API, for creating, deleting, and getting a list of recently added Gems. There is also a new message.attachEnclosureUrl handler that allows you to attach an enclosure URL to a message (typically used for news items).<br><br>
+	<b>Updates to the MetaWeblog API<a name="updatesToTheMetaweblogApi">&nbsp;</a><a href="95.html#updatesToTheMetaweblogApi" title="Permanent link to 'Updates to the MetaWeblog API' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The MetaWeblog API in Manila has been updated to add support for the <a href="http://www.xml-rpc.com/metaWeblogAPI#metaweblognewmediaobject">metaWeblogApi.newMediaObject</a> method. If the object is a picture, it's posted as a new picture. If it's another type, it's posted as a gem.<br><br>
+	<b>Bug Fix in MetaWeblog and Blogger APIs<a name="bugFixInMetaweblogAndBloggerApis">&nbsp;</a><a href="95.html#bugFixInMetaweblogAndBloggerApis" title="Permanent link to 'Bug Fix in MetaWeblog and Blogger APIs' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		A bug was fixed in the MetaWeblog and Blogger APIs: The newPost and editPost methods now decode &amp;quot; and &amp;apos; to the &quot; and &apos; characters in the title and description, since they're not decoded by xml.compile, when the RPC call comes in.<br><br>
+	<b>Site-trees and Manila's RPC interface<a name="sitetreesAndManilasRpcInterface">&nbsp;</a><a href="95.html#sitetreesAndManilasRpcInterface" title="Permanent link to 'Site-trees and Manila's RPC interface' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Update to manilaSuite.rpcUtils.urlToSiteName to respect the config.mainresponder.prefs.flMapFirstLevelOfUrlsToManilaSites preference. An error was also fixed in the site-tree logic, where sub-sites would not be found if the URL passed in contained upper-case characters.<br><br>
+	<b>Site and Server Level Plug-in Admin<a name="siteAndServerLevelPluginAdmin">&nbsp;</a><a href="95.html#siteAndServerLevelPluginAdmin" title="Permanent link to 'Site and Server Level Plug-in Admin' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Server managers can now configure plug-ins to be available or unavailable by default, to all or some sites on the server. Settings can be overridden either per plug-in or on an individual site-by-site basis.<br><br>
+<b><font size="+1">Other Developer Features</b></font><br><br>
+	<b>HTTP authentication<a name="httpAuthentication">&nbsp;</a><a href="95.html#httpAuthentication" title="Permanent link to 'HTTP authentication' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Editors Only sites now include generalized authentication support for the following machine readable formats: .vcs, .ics, .csv and .xml, wherever they reside in a site.<br><br>
+	<b>Macro error logging<a name="macroErrorLogging">&nbsp;</a><a href="95.html#macroErrorLogging" title="Permanent link to 'Macro error logging' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		When logging macro errors, the log now includes additional information to help developers to find and fix bugs.<br><br>
+	<b>Localization caches<a name="localizationCaches">&nbsp;</a><a href="95.html#localizationCaches" title="Permanent link to 'Localization caches' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		mainResponder.getString and manilaSuite.getString now respect a new directive, flLocalizationCache. This feature makes it easier for developers to create their own localizations. The value of this directive may be overridden in the page table, in mainResponder directives, or in user.html.prefs.<br><br>
+<b><font size="+1">Improved error handling</b></font><br><br>
+	<b>Static rendering error handling<a name="staticRenderingErrorHandling">&nbsp;</a><a href="95.html#staticRenderingErrorHandling" title="Permanent link to 'Static rendering error handling' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Incorporated error recovery and logging in the static rendering discussion group callback.<br><br>
+	<b>Scheduler error handling<a name="schedulerErrorHandling">&nbsp;</a><a href="95.html#schedulerErrorHandling" title="Permanent link to 'Scheduler error handling' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		The SchedulerMonitor agent now displays any errors that occur in the About window.<br><br>
+	<b>Root updates error handling<a name="rootUpdatesErrorHandling">&nbsp;</a><a href="95.html#rootUpdatesErrorHandling" title="Permanent link to 'Root updates error handling' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Errors occurring during a root update are now logged. <br><br>
+<b><font size="+1">Localization and Internationalization</b></font><br><br>
+	<b>Gems dates localized<a name="gemsDatesLocalized">&nbsp;</a><a href="95.html#gemsDatesLocalized" title="Permanent link to 'Gems dates localized' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Localized the dates used in the list on the pending News Items page, Gems page.<br><br>
+	<b>Signout page locailzation<a name="signoutPageLocailzation">&nbsp;</a><a href="95.html#signoutPageLocailzation" title="Permanent link to 'Signout page locailzation' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Localized several strings on the signout page.<br><br>
+	<b>Permailnks and High-ascii<a name="permailnksAndHighascii">&nbsp;</a><a href="95.html#permailnksAndHighascii" title="Permanent link to 'Permailnks and High-ascii' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Bug fix in manilaSuite.getPermalinkUrl to call string.iso8859encode, not html.iso8859encode. When running on MacOS, use the mac iso8859 table, not the Windows one.<br><br>
+	<b>Site structure and High-ascii<a name="siteStructureAndHighascii">&nbsp;</a><a href="95.html#siteStructureAndHighascii" title="Permanent link to 'Site structure and High-ascii' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Site-structure paths which include high-ascii characters are now properly URL-encoded, fixing problems navigating to these pages. In addition, various MacOS-specific bugs in the handling of high-ascii characters in URL-argument values and paths in Manila's site structure have been fixed.<br><br>
+	<b>High-Ascii characters in Manila RSS feeds<a name="highasciiCharactersInManilaRssFeeds">&nbsp;</a><a href="95.html#highasciiCharactersInManilaRssFeeds" title="Permanent link to 'High-Ascii characters in Manila RSS feeds' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		High-ascii characters -- characters with accents, umlauts, tildes, etc -- are now properly rendered in Manila RSS feeds on Mac servers.<br><br>
+<b><font size="+1">Static Rendering</b></font><br><br>
+	<b>Static rendering file names<a name="staticRenderingFileNames">&nbsp;</a><a href="95.html#staticRenderingFileNames" title="Permanent link to 'Static rendering file names' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Respect the lowercaseFileNames website framework directive when generating file names for Manila pages and drawing the navigator links for static rendering. Also, respect the defaultFileName website framework directive when getting the static rendering file extension suffix.<br><br>
+	<b>Manila RPC Static Rendering<a name="manilaRpcStaticRendering">&nbsp;</a><a href="95.html#manilaRpcStaticRendering" title="Permanent link to 'Manila RPC Static Rendering' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Performance has been improved when static rendering is triggered through Manila's RPC interface.<br><br>
+<b><font size="+1">Miscellaneous Additional Changes</b></font><br><br>
+	<b>Logging bug fix<a name="loggingBugFix">&nbsp;</a><a href="95.html#loggingBugFix" title="Permanent link to 'Logging bug fix' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		A bug fix was made to log.getGuestSubTable, to prevent errors about item #1 not being defined.<br><br>
+	<b>Comment counters<a name="commentCounters">&nbsp;</a><a href="95.html#commentCounters" title="Permanent link to 'Comment counters' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Fixed the comment counter for news items to handle the case where the first comment (or parent DG message) had been deleted.<br><br>
+	<b>Manila Site Backups<a name="manilaSiteBackups">&nbsp;</a><a href="95.html#manilaSiteBackups" title="Permanent link to 'Manila Site Backups' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Added code to the Manila site backup feature to handle cases where a site that is to be backed up is not defined.<br><br>
+	<b>News item template<a name="newsItemTemplate">&nbsp;</a><a href="95.html#newsItemTemplate" title="Permanent link to 'News item template' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Bug fix when displaying news items. Call through manilaSuite.news.getNewsItemTemplate rather than manilaSuite.getNewsSitePref to get the default news item template. Fixes incorrect rendering when the news item template is stored as an outline or a wpText, since getNewsItemTemplate does string coercion.<br><br>
+	<b>glossSub and HTML attribute delimiters<a name="glosssubAndHtmlAttributeDelimiters">&nbsp;</a><a href="95.html#glosssubAndHtmlAttributeDelimiters" title="Permanent link to 'glossSub and HTML attribute delimiters' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		html.data.standardMacros.glossSub was updated to properly handle HTML which uses the single-quote character for delimiting attribute values.<br><br>
+	<b>Email bulletins and BCC<a name="emailBulletinsAndBcc">&nbsp;</a><a href="95.html#emailBulletinsAndBcc" title="Permanent link to 'Email bulletins and BCC' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		A new server-level preference allows send of email bulletins using the To instead of BCC header. Server managers can set config.manila.prefs.maxEmailRecipients to the number of recipients to use for each email bulletin.<br><br>
+<b><font size="+1">New and Modified UserTalk Verbs</b></font><br><br>
+	<b>batchExporter.batchImport<a name="batchexporterbatchimport">&nbsp;</a><a href="95.html#batchexporterbatchimport" title="Permanent link to 'batchExporter.batchImport' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: Updated on MacOS X to skip invisible files -- files whose names begin with the period character. Fixes a bug that prevented importing of folders containing OS-generated .DS_Store files.<br><br>
+	<b>html.fileWriters.ftp<a name="htmlfilewritersftp">&nbsp;</a><a href="95.html#htmlfilewritersftp" title="Permanent link to 'html.fileWriters.ftp' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: Includes new optimizations by Eric Sooros. We now open the FTP session when the fileWriter starts up, write files for each call to html.fileWriters.ftp.write, and close the FTP session when the siteWriter session is shut down, rather than creating and closing a new connection for every file uploaded.<br><br>
+	<b>string.iso8859encode<a name="stringiso8859encode">&nbsp;</a><a href="95.html#stringiso8859encode" title="Permanent link to 'string.iso8859encode' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: The adrtable parameter is now optional. If not specified, we use the table for the platform we're running on as the default. This change obviates the need to determine the host platform before performing ISO8859 translation.<br><br>
+	<b>string.isValidEmailAddress<a name="stringisvalidemailaddress">&nbsp;</a><a href="95.html#stringisvalidemailaddress" title="Permanent link to 'string.isValidEmailAddress' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		New verb: Checks an email address for conformance to RFC 822 mailbox syntax.<br><br>
+	<b>string.lastField<a name="stringlastfield">&nbsp;</a><a href="95.html#stringlastfield" title="Permanent link to 'string.lastField' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		New verb: Returns the last field of the string, s, as determined by delimiter, ch. string.lastField simplifies a very common programming operation, which used to require longer, more cumbersome code to accomplish.<br><br>
+	<b>table.tableContains<a name="tabletablecontains">&nbsp;</a><a href="95.html#tabletablecontains" title="Permanent link to 'table.tableContains' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: Now properly handles objects inside sub-tables which are not defined, rather than causing an error.<br><br>
+	<b>tcp.ftp.openConnection<a name="tcpftpopenconnection">&nbsp;</a><a href="95.html#tcpftpopenconnection" title="Permanent link to 'tcp.ftp.openConnection' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: New optional parameter, port, supports connecting to servers which run FTP on non-standard ports.<br><br>
+	<b>tcp.httpClient on OS X<a name="tcphttpclientOnOsX">&nbsp;</a><a href="95.html#tcphttpclientOnOsX" title="Permanent link to 'tcp.httpClient on OS X' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		A change in tcp.httpClient allows proper handling of port forwarding on OS X, when deciding whether to short-circuit the socket connection to the server, running on the same machine.<br><br>
+	<b>webserver.parseArgs<a name="webserverparseargs">&nbsp;</a><a href="95.html#webserverparseargs" title="Permanent link to 'webserver.parseArgs' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: If running on MacOS, argument names are converted to the Mac character set.<br><br>
+	<b>xml.entityDecode<a name="xmlentitydecode">&nbsp;</a><a href="95.html#xmlentitydecode" title="Permanent link to 'xml.entityDecode' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: New optional parameter, flDecodeHexEntities. If true, then entities in the form, &amp;x2A; will be decoded to their equivalent character.<br><br>
+<b><font size="+1">New and Modified Manila Macros</b></font><br><br>
+	<b>pathAtt<a name="pathatt">&nbsp;</a><a href="95.html#pathatt" title="Permanent link to 'pathAtt' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		New macro: Given an attribute name, do a walk up the hierarchy from the current page looking for a story/category with a value for that attribute. Use that value to identify a picture (from the picture list) and return the current url.<br><br>
+	<b>pictureLink<a name="picturelink">&nbsp;</a><a href="95.html#picturelink" title="Permanent link to 'pictureLink' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+		Changed: New optional parameter, target, to define a custom target attribute for the link.<br><br><p>
+
+<p><a href="http://manila.userland.com/discuss/msgReader$1004"></a><p>
+
+          </div>
+        <div id="footer">
+          <p><a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a><br />
+          <br />
+          Copyright 2026 <a href="http://www.userland.com/">UserLand Software</a><br>
+          <b>Membership:</b> <a href="http://login.userland.com/signUp">Join Now</a> : <a href="http://login.userland.com/">Login</a></p>
+          </div>
+        </td>
+      <td valign="top" width="30%" id="links">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="tagline" width="100%" valign="top">
+              Enterprise Class Website and Weblog Publishing System
+              </td>
+            <td valign="top" width="5">
+              <img src="../rack1/images/ManilaWebsite/manilaNavTopBG.jpg" width="8" height="100" border="0" alt=""></td>
+            </tr>
+          </table>
+        <div class="linksPadding">
+          <div id="navcontainer">
+            <ul id="navlist">
+              <li><a href="../index.html" class="navigatorLink">Manila Home</a></li><li><a href="../getMoreWithManila.html" class="navigatorLink">Manila Features</a></li><li><a href="../download.html" class="navigatorLink">Download Manila</a></li><li><a href="../faq.html" class="navigatorLink">FAQ</a></li><li><a href="http://frontier.userland.com/userGuide" class="navigatorLink">User Guide</a></li><li><a href="../discuss.html" class="navigatorLink">Discussion Forum</a></li><li><a href="../support.html" class="navigatorLink">Support</a></li><li><a href="http://productnews.userland.com/newsItems/viewDepartment$Manila" class="navigatorLink">Manila News</a></li>
+              </ul>
+            </div>
+          Search Manila: 
+
+<form action="http://www.google.com/custom" method="get"><input maxLength="255" size="13" name="q"> <input type="submit" value="Search" name="sa"> <input type="hidden" value="AH:center;AWFID:901e54b48f490ab5;" name="cof"> <BR /><input type="hidden" CHECKED value="manila.userland.com" name="sitesearch"> </form>
+          <div id="calendar"><table align="center"><tr><td></td></tr></table></div><br></div>
+        </td>
+      </tr>
+    </table>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1446677-2";
+urchinTracker();
+</script>
+    </body>
+  </html>

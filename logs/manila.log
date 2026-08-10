@@ -1,0 +1,1279 @@
+--2026-08-09 03:34:30--  http://manila.userland.com/
+Resolving manila.userland.com (manila.userland.com)... 70.90.187.249
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17043 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/index.html’
+
+     0K .......... ......                                     100%  142K=0.1s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:30 (142 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/index.html’ saved [17043/17043]
+
+Loading robots.txt; please ignore errors.
+--2026-08-09 03:34:32--  http://static.userland.com/robots.txt
+Resolving static.userland.com (static.userland.com)... 70.90.187.254
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-08-09 03:34:32 ERROR 404: Not Found.
+
+Loading robots.txt; please ignore errors.
+--2026-08-09 03:34:32--  http://manila.userland.com/robots.txt
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 126 [text/plain]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/robots.txt’
+
+     0K                                                       100% 3.76M=0s
+
+2026-08-09 03:34:33 (3.76 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/robots.txt’ saved [126/126]
+
+--2026-08-09 03:34:34--  http://static.userland.com/rack1/images/ManilaWebsite/manilaBodyBG.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 357 [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBodyBG.jpg’
+
+     0K                                                       100% 31.0M=0s
+
+2026-08-09 03:34:34 (31.0 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBodyBG.jpg’ saved [357/357]
+
+--2026-08-09 03:34:35--  http://static.userland.com/rack1/images/ManilaWebsite/manilaBannerRight.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 23457 (23K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBannerRight.jpg’
+
+     0K .......... .......... ..                              100% 1.85M=0.01s
+
+2026-08-09 03:34:35 (1.85 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBannerRight.jpg’ saved [23457/23457]
+
+--2026-08-09 03:34:36--  http://static.userland.com/rack1/images/ManilaWebsite/manilaNavTop.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 8578 (8.4K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaNavTop.jpg’
+
+     0K ........                                              100% 2.93M=0.003s
+
+2026-08-09 03:34:36 (2.93 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaNavTop.jpg’ saved [8578/8578]
+
+--2026-08-09 03:34:37--  http://static.userland.com/rack1/images/ManilaWebsite/manilaNavBG.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 435 [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaNavBG.jpg’
+
+     0K                                                       100% 19.8M=0s
+
+2026-08-09 03:34:37 (19.8 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaNavBG.jpg’ saved [435/435]
+
+--2026-08-09 03:34:39--  http://manila.userland.com/xml/rss.xml
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 4744 (4.6K) [text/xml]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/xml/rss.xml’
+
+     0K ....                                                  100% 1.41M=0.003s
+
+2026-08-09 03:34:39 (1.41 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/xml/rss.xml’ saved [4744/4744]
+
+--2026-08-09 03:34:40--  http://static.userland.com/images/UserLand/urlIcon.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 129 [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/urlIcon.gif’
+
+     0K                                                       100% 4.24M=0s
+
+2026-08-09 03:34:40 (4.24 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/urlIcon.gif’ saved [129/129]
+
+--2026-08-09 03:34:41--  http://static.userland.com/images/UserLand/ulLogoTopBG.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 288 [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/ulLogoTopBG.gif’
+
+     0K                                                       100% 12.5M=0s
+
+2026-08-09 03:34:41 (12.5 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/ulLogoTopBG.gif’ saved [288/288]
+
+--2026-08-09 03:34:42--  http://static.userland.com/images/UserLand/ulLogoTop.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 3163 (3.1K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/ulLogoTop.gif’
+
+     0K ...                                                   100% 26.0M=0s
+
+2026-08-09 03:34:42 (26.0 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/ulLogoTop.gif’ saved [3163/3163]
+
+--2026-08-09 03:34:43--  http://static.userland.com/rack1/images/ManilaWebsite/manilaBannerleft.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 921 [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBannerleft.jpg’
+
+     0K                                                       100% 87.8M=0s
+
+2026-08-09 03:34:43 (87.8 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBannerleft.jpg’ saved [921/921]
+
+--2026-08-09 03:34:44--  http://manila.userland.com/download
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17993 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/download.html’
+
+     0K .......... .......                                    100%  151K=0.1s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:44 (151 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/download.html’ saved [17993/17993]
+
+--2026-08-09 03:34:45--  http://static.userland.com/rack1/images/ManilaWebsite/manilaBoxSmall.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 3549 (3.5K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBoxSmall.jpg’
+
+     0K ...                                                   100%  996K=0.003s
+
+2026-08-09 03:34:45 (996 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaBoxSmall.jpg’ saved [3549/3549]
+
+--2026-08-09 03:34:47--  http://manila.userland.com/createAPodcastWithManila
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17543 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/createAPodcastWithManila.html’
+
+     0K .......... .......                                    100%  663K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:47 (663 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/createAPodcastWithManila.html’ saved [17543/17543]
+
+--2026-08-09 03:34:48--  http://manila.userland.com/editThisPage
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17918 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/editThisPage.html’
+
+     0K .......... .......                                    100%  579K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:48 (579 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/editThisPage.html’ saved [17918/17918]
+
+--2026-08-09 03:34:49--  http://manila.userland.com/hostedManila
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 22396 (22K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/hostedManila.html’
+
+     0K .......... .......... .                               100% 1.23M=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:49 (1.23 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/hostedManila.html’ saved [22396/22396]
+
+--2026-08-09 03:34:50--  http://manila.userland.com/hostedManilaPricing
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 24447 (24K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/hostedManilaPricing.html’
+
+     0K .......... .......... ...                             100%  834K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:50 (834 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/hostedManilaPricing.html’ saved [24447/24447]
+
+--2026-08-09 03:34:52--  http://manila.userland.com/mainResponderResources/userlandIcons/thisIsAManilaSite2
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1986 (1.9K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/mainResponderResources/userlandIcons/thisIsAManilaSite2’
+
+     0K .                                                     100% 46.2M=0s
+
+2026-08-09 03:34:52 (46.2 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/mainResponderResources/userlandIcons/thisIsAManilaSite2’ saved [1986/1986]
+
+--2026-08-09 03:34:52--  http://static.userland.com/rack1/images/ManilaWebsite/manilaNavTopBG.jpg
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 396 [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaNavTopBG.jpg’
+
+     0K                                                       100% 21.0M=0s
+
+2026-08-09 03:34:52 (21.0 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaNavTopBG.jpg’ saved [396/396]
+
+--2026-08-09 03:34:54--  http://manila.userland.com/getMoreWithManila
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 24876 (24K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/getMoreWithManila.html’
+
+     0K .......... .......... ....                            100% 1.21M=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:54 (1.21 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/getMoreWithManila.html’ saved [24876/24876]
+
+--2026-08-09 03:34:55--  http://manila.userland.com/faq
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 19550 (19K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/faq.html’
+
+     0K .......... .........                                  100%  596K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:34:57 (596 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/faq.html’ saved [19550/19550]
+
+--2026-08-09 03:34:57--  http://manila.userland.com/discuss
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: /discuss/ [following]
+--2026-08-09 03:35:00--  http://manila.userland.com/discuss/
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 64577 (63K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/discuss.html’
+
+     0K .......... .......... .......... .......... .......... 79% 1.06M 0s
+    50K .......... ...                                        100%  351K=0.08s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:01 (758 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/discuss.html’ saved [64577/64577]
+
+--2026-08-09 03:35:01--  http://manila.userland.com/support
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18794 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/support.html’
+
+     0K .......... ........                                   100%  786K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:01 (786 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/support.html’ saved [18794/18794]
+
+--2026-08-09 03:35:03--  http://manila.userland.com/systemRequirements
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 15130 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/systemRequirements.html’
+
+     0K .......... ....                                       100% 1.15M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:03 (1.15 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/systemRequirements.html’ saved [15130/15130]
+
+--2026-08-09 03:35:04--  http://manila.userland.com/store
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 14223 (14K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/store.html’
+
+     0K .......... ...                                        100%  823K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:04 (823 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/store.html’ saved [14223/14223]
+
+--2026-08-09 03:35:05--  http://manila.userland.com/license
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 21638 (21K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/license.html’
+
+     0K .......... .......... .                               100%  864K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:05 (864 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/license.html’ saved [21638/21638]
+
+--2026-08-09 03:35:06--  http://manila.userland.com/upgrade
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17208 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/upgrade.html’
+
+     0K .......... ......                                     100%  110K=0.2s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:06 (110 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/upgrade.html’ saved [17208/17208]
+
+--2026-08-09 03:35:07--  http://static.userland.com/rack1/images/ManilaWebsite/windows.gif
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1745 (1.7K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/windows.gif’
+
+     0K .                                                     100%  333M=0s
+
+2026-08-09 03:35:07 (333 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/windows.gif’ saved [1745/1745]
+
+--2026-08-09 03:35:08--  http://manila.userland.com/enclosureMacros
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 14982 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enclosureMacros.html’
+
+     0K .......... ....                                       100%  937K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:09 (937 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enclosureMacros.html’ saved [14982/14982]
+
+--2026-08-09 03:35:10--  http://manila.userland.com/picture$25
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 319 [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$25’
+
+     0K                                                       100% 1.05M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:10 (1.05 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$25’ saved [319/319]
+
+--2026-08-09 03:35:11--  http://manila.userland.com/freeTrialSite
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 15019 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/freeTrialSite.html’
+
+     0K .......... ....                                       100%  300K=0.05s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:11 (300 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/freeTrialSite.html’ saved [15019/15019]
+
+--2026-08-09 03:35:12--  http://static.userland.com/images/manila/manilaboxsmall.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 4705 (4.6K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/manilaboxsmall.gif’
+
+     0K ....                                                  100% 1.27M=0.004s
+
+2026-08-09 03:35:12 (1.27 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/manilaboxsmall.gif’ saved [4705/4705]
+
+--2026-08-09 03:35:13--  http://manila.userland.com/slides/385/
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: 1 [following]
+--2026-08-09 03:35:14--  http://manila.userland.com/slides/385/1
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1682 (1.6K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/index.html’
+
+     0K .                                                     100% 66.8M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:14 (66.8 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/index.html’ saved [1682/1682]
+
+--2026-08-09 03:35:15--  http://manila.userland.com/quotes
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 16023 (16K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/quotes.html’
+
+     0K .......... .....                                      100%  858K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:15 (858 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/quotes.html’ saved [16023/16023]
+
+--2026-08-09 03:35:17--  http://manila.userland.com/features
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 31585 (31K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/features.html’
+
+     0K .......... .......... ..........                      100%  969K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:17 (969 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/features.html’ saved [31585/31585]
+
+--2026-08-09 03:35:18--  http://manila.userland.com/contactUs
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 14263 (14K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contactUs.html’
+
+     0K .......... ...                                        100% 1.04M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:18 (1.04 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contactUs.html’ saved [14263/14263]
+
+--2026-08-09 03:35:19--  http://manila.userland.com/pricing
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 22932 (22K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/pricing.html’
+
+     0K .......... .......... ..                              100% 1007K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:19 (1007 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/pricing.html’ saved [22932/22932]
+
+--2026-08-09 03:35:20--  http://manila.userland.com/announcingManila95
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 21418 (21K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/announcingManila95.html’
+
+     0K .......... ..........                                 100% 1.01M=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:20 (1.01 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/announcingManila95.html’ saved [21418/21418]
+
+--2026-08-09 03:35:21--  http://manila.userland.com/professionalServices
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18065 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/professionalServices.html’
+
+     0K .......... .......                                    100%  646K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:21 (646 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/professionalServices.html’ saved [18065/18065]
+
+--2026-08-09 03:35:22--  http://manila.userland.com/changes/95
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 47542 (46K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/95.html’
+
+     0K .......... .......... .......... .......... ......    100% 1.03M=0.04s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:22 (1.03 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/95.html’ saved [47542/47542]
+
+--2026-08-09 03:35:24--  http://manila.userland.com/slides/385/4
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1326 (1.3K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/4.html’
+
+     0K .                                                     100% 12.2M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:24 (12.2 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/4.html’ saved [1326/1326]
+
+--2026-08-09 03:35:25--  http://manila.userland.com/slides/385/2
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1366 (1.3K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/2.html’
+
+     0K .                                                     100% 42.0M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:25 (42.0 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/2.html’ saved [1366/1366]
+
+--2026-08-09 03:35:26--  http://static.userland.com/rack1/images/ManilaWebsite/manilaEditThisPage2.gif
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 102217 (100K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditThisPage2.gif’
+
+     0K .......... .......... .......... .......... .......... 50% 2.05M 0s
+    50K .......... .......... .......... .......... ......... 100% 3.13M=0.04s
+
+2026-08-09 03:35:26 (2.48 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditThisPage2.gif’ saved [102217/102217]
+
+--2026-08-09 03:35:27--  http://manila.userland.com/werbach
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17505 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/werbach.html’
+
+     0K .......... .......                                    100%  353K=0.05s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:27 (353 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/werbach.html’ saved [17505/17505]
+
+--2026-08-09 03:35:29--  http://manila.userland.com/occhialini
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 15250 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/occhialini.html’
+
+     0K .......... ....                                       100%  928K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:29 (928 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/occhialini.html’ saved [15250/15250]
+
+--2026-08-09 03:35:30--  http://manila.userland.com/gillmor
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 15256 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/gillmor.html’
+
+     0K .......... ....                                       100%  144K=0.1s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:30 (144 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/gillmor.html’ saved [15256/15256]
+
+--2026-08-09 03:35:31--  http://manila.userland.com/searls
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 16705 (16K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/searls.html’
+
+     0K .......... ......                                     100%  595K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:31 (595 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/searls.html’ saved [16705/16705]
+
+--2026-08-09 03:35:32--  http://manila.userland.com/nielsen
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 15847 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/nielsen.html’
+
+     0K .......... .....                                      100%  962K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:32 (962 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/nielsen.html’ saved [15847/15847]
+
+--2026-08-09 03:35:33--  http://manila.userland.com/renewLicense
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 14227 (14K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/renewLicense.html’
+
+     0K .......... ...                                        100%  923K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:33 (923 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/renewLicense.html’ saved [14227/14227]
+
+--2026-08-09 03:35:34--  http://manila.userland.com/academicPurchase
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 14235 (14K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academicPurchase.html’
+
+     0K .......... ...                                        100% 1008K=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:34 (1008 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academicPurchase.html’ saved [14235/14235]
+
+--2026-08-09 03:35:36--  http://manila.userland.com/purchaseOrders
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: http://manila.userland.com/store [following]
+--2026-08-09 03:35:37--  http://manila.userland.com/store
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 14223 (14K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/purchaseOrders.html’
+
+     0K .......... ...                                        100%  999K=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:37 (999 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/purchaseOrders.html’ saved [14223/14223]
+
+--2026-08-09 03:35:38--  http://static.userland.com/images/UserLand/renewbutton.gif
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 731 [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/renewbutton.gif’
+
+     0K                                                       100% 33.2M=0s
+
+2026-08-09 03:35:38 (33.2 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/UserLand/renewbutton.gif’ saved [731/731]
+
+--2026-08-09 03:35:40--  http://manila.userland.com/enterprise/
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18180 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/index.html’
+
+     0K .......... .......                                    100%  387K=0.05s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:40 (387 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/index.html’ saved [18180/18180]
+
+--2026-08-09 03:35:41--  http://manila.userland.com/academic/
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17131 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/index.html’
+
+     0K .......... ......                                     100%  402K=0.04s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:41 (402 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/index.html’ saved [17131/17131]
+
+--2026-08-09 03:35:42--  http://manila.userland.com/changes
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: /changes/ [following]
+--2026-08-09 03:35:42--  http://manila.userland.com/changes/
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18475 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes.html’
+
+     0K .......... ........                                   100%  659K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:42 (659 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes.html’ saved [18475/18475]
+
+--2026-08-09 03:35:44--  http://manila.userland.com/userGuide/siteAdministration/versioning
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 16812 (16K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/versioning.html’
+
+     0K .......... ......                                     100%  501K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:44 (501 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/versioning.html’ saved [16812/16812]
+
+--2026-08-09 03:35:45--  http://manila.userland.com/userGuide/siteAdministration/accessControl
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 19441 (19K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/accessControl.html’
+
+     0K .......... ........                                   100% 1006K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:45 (1006 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/accessControl.html’ saved [19441/19441]
+
+--2026-08-09 03:35:46--  http://manila.userland.com/userGuide/siteAdministration/auxiliaryTemplates
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 16711 (16K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/auxiliaryTemplates.html’
+
+     0K .......... ......                                     100%  938K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:46 (938 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/auxiliaryTemplates.html’ saved [16711/16711]
+
+--2026-08-09 03:35:47--  http://manila.userland.com/userGuide/siteAdministration/newMemberEmailConfirmation
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 15237 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/newMemberEmailConfirmation.html’
+
+     0K .......... ....                                       100% 1.15M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:47 (1.15 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/newMemberEmailConfirmation.html’ saved [15237/15237]
+
+--2026-08-09 03:35:48--  http://manila.userland.com/contentOnlyVersion
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 16632 (16K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contentOnlyVersion.html’
+
+     0K .......... ......                                     100%  146K=0.1s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:48 (146 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contentOnlyVersion.html’ saved [16632/16632]
+
+--2026-08-09 03:35:49--  http://manila.userland.com/enclosuresForNewsItemSites
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18103 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enclosuresForNewsItemSites.html’
+
+     0K .......... .......                                    100%  748K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:49 (748 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enclosuresForNewsItemSites.html’ saved [18103/18103]
+
+--2026-08-09 03:35:51--  http://manila.userland.com/customNewsItemPostTimeFormat
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 14794 (14K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/customNewsItemPostTimeFormat.html’
+
+     0K .......... ....                                       100%  729K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:51 (729 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/customNewsItemPostTimeFormat.html’ saved [14794/14794]
+
+--2026-08-09 03:35:52--  http://manila.userland.com/nofollowlinkFeature
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17876 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/nofollowlinkFeature.html’
+
+     0K .......... .......                                    100% 1.26M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:52 (1.26 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/nofollowlinkFeature.html’ saved [17876/17876]
+
+--2026-08-09 03:35:53--  http://manila.userland.com/reference/callbacks/manila/editThisPageCallacks
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 21879 (21K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/reference/callbacks/manila/editThisPageCallacks.html’
+
+     0K .......... .......... .                               100%  914K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:53 (914 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/reference/callbacks/manila/editThisPageCallacks.html’ saved [21879/21879]
+
+--2026-08-09 03:35:54--  http://manila.userland.com/reference/callbacks/manila/membershipCallbacks
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18119 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/reference/callbacks/manila/membershipCallbacks.html’
+
+     0K .......... .......                                    100% 1.44M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:54 (1.44 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/reference/callbacks/manila/membershipCallbacks.html’ saved [18119/18119]
+
+--2026-08-09 03:35:56--  http://manila.userland.com/slides/385/3
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1386 (1.4K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/3.html’
+
+     0K .                                                     100%  120M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:35:58 (120 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/3.html’ saved [1386/1386]
+
+--2026-08-09 03:35:58--  http://static.userland.com/rack1/images/ManilaWebsite/manilaEditSidebar.gif
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 93310 (91K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditSidebar.gif’
+
+     0K .......... .......... .......... .......... .......... 54% 2.55M 0s
+    50K .......... .......... .......... .......... .         100% 4.79M=0.03s
+
+2026-08-09 03:35:58 (3.23 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditSidebar.gif’ saved [93310/93310]
+
+--2026-08-09 03:36:00--  http://static.userland.com/rack1/images/ManilaWebsite/manilaEditStory.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 100029 (98K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditStory.gif’
+
+     0K .......... .......... .......... .......... .......... 51% 9.93M 0s
+    50K .......... .......... .......... .......... .......   100% 4.65M=0.01s
+
+2026-08-09 03:36:00 (6.39 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditStory.gif’ saved [100029/100029]
+
+--2026-08-09 03:36:00--  http://manila.userland.com/picture$14
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2576 (2.5K) [image/pjpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$14’
+
+     0K ..                                                    100% 87.7M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:00 (87.7 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$14’ saved [2576/2576]
+
+--2026-08-09 03:36:01--  http://manila.userland.com/picture$16
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2816 (2.8K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$16’
+
+     0K ..                                                    100%  615K=0.004s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:01 (615 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$16’ saved [2816/2816]
+
+--2026-08-09 03:36:02--  http://manila.userland.com/picture$19
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2481 (2.4K) [image/pjpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$19’
+
+     0K ..                                                    100%  296M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:02 (296 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$19’ saved [2481/2481]
+
+--2026-08-09 03:36:03--  http://manila.userland.com/picture$22
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 8529 (8.3K) [image/pjpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$22’
+
+     0K ........                                              100% 59.4K=0.1s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:04 (59.4 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/picture$22’ saved [8529/8529]
+
+--2026-08-09 03:36:05--  http://manila.userland.com/enterprise/enterpriseFeatures
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18565 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/enterpriseFeatures.html’
+
+     0K .......... ........                                   100%  791K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:05 (791 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/enterpriseFeatures.html’ saved [18565/18565]
+
+--2026-08-09 03:36:06--  http://manila.userland.com/enterprise/customSolutions
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17925 (18K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/customSolutions.html’
+
+     0K .......... .......                                    100% 1.10M=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:06 (1.10 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/customSolutions.html’ saved [17925/17925]
+
+--2026-08-09 03:36:07--  http://manila.userland.com/enterprise/blogsInBusiness
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17607 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/blogsInBusiness.html’
+
+     0K .......... .......                                    100%  796K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:08 (796 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/blogsInBusiness.html’ saved [17607/17607]
+
+--2026-08-09 03:36:09--  http://manila.userland.com/enterprise/selectedCustomers
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 27805 (27K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/selectedCustomers.html’
+
+     0K .......... .......... .......                         100%  762K=0.04s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:09 (762 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/selectedCustomers.html’ saved [27805/27805]
+
+--2026-08-09 03:36:10--  http://manila.userland.com/enterprise/customerStories
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 20146 (20K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/customerStories.html’
+
+     0K .......... .........                                  100% 1007K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:10 (1007 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/customerStories.html’ saved [20146/20146]
+
+--2026-08-09 03:36:12--  http://manila.userland.com/selectedCustomers
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 28088 (27K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/selectedCustomers.html’
+
+     0K .......... .......... .......                         100%  906K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:12 (906 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/selectedCustomers.html’ saved [28088/28088]
+
+--2026-08-09 03:36:13--  http://manila.userland.com/academic
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 302 Found
+Location: /academic/ [following]
+--2026-08-09 03:36:14--  http://manila.userland.com/academic/
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17131 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic.html’
+
+     0K .......... ......                                     100%  844K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:14 (844 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic.html’ saved [17131/17131]
+
+--2026-08-09 03:36:15--  http://manila.userland.com/academic/academicBlogs
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 18956 (19K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/academicBlogs.html’
+
+     0K .......... ........                                   100% 1.21M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:15 (1.21 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/academicBlogs.html’ saved [18956/18956]
+
+--2026-08-09 03:36:16--  http://manila.userland.com/academic/featuredAcademicWebsites
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17138 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/featuredAcademicWebsites.html’
+
+     0K .......... ......                                     100%  389K=0.04s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:16 (389 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/featuredAcademicWebsites.html’ saved [17138/17138]
+
+--2026-08-09 03:36:17--  http://manila.userland.com/changes/901
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 25774 (25K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/901.html’
+
+     0K .......... .......... .....                           100%  185K=0.1s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:17 (185 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/901.html’ saved [25774/25774]
+
+--2026-08-09 03:36:19--  http://manila.userland.com/changes/621
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 17131 (17K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/621.html’
+
+     0K .......... ......                                     100% 1.47M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:19 (1.47 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/621.html’ saved [17131/17131]
+
+--2026-08-09 03:36:20--  http://manila.userland.com/changes/62
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 28603 (28K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/62.html’
+
+     0K .......... .......... .......                         100% 1.41M=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:20 (1.41 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/62.html’ saved [28603/28603]
+
+--2026-08-09 03:36:21--  http://manila.userland.com/changes/96
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 44289 (43K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/96.html’
+
+     0K .......... .......... .......... .......... ...       100% 1.68M=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:21 (1.68 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/96.html’ saved [44289/44289]
+
+--2026-08-09 03:36:22--  http://manila.userland.com/contentOnlyVersion?content-only=true
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2335 (2.3K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contentOnlyVersion?content-only=true.html’
+
+     0K ..                                                    100%  171M=0s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:22 (171 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contentOnlyVersion?content-only=true.html’ saved [2335/2335]
+
+--2026-08-09 03:36:23--  http://static.userland.com/rack1/images/ManilaWebsite/manilaEditNavigationLinks.gif
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 99195 (97K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditNavigationLinks.gif’
+
+     0K .......... .......... .......... .......... .......... 51% 1.88M 0s
+    50K .......... .......... .......... .......... ......    100% 3.69M=0.04s
+
+2026-08-09 03:36:23 (2.47 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/manilaEditNavigationLinks.gif’ saved [99195/99195]
+
+--2026-08-09 03:36:24--  http://manila.userland.com/enterprise/stories/storyReader$13
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 21141 (21K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/stories/storyReader$13.html’
+
+     0K .......... ..........                                 100%  793K=0.03s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:24 (793 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/stories/storyReader$13.html’ saved [21141/21141]
+
+--2026-08-09 03:36:25--  http://manila.userland.com/enterprise/stories/storyReader$15
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 24056 (23K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/stories/storyReader$15.html’
+
+     0K .......... .......... ...                             100% 1.15M=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:26 (1.15 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/stories/storyReader$15.html’ saved [24056/24056]
+
+--2026-08-09 03:36:26--  http://manila.userland.com/mailToWeblog
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 20708 (20K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/mailToWeblog.html’
+
+     0K .......... ..........                                 100%  936K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:27 (936 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/mailToWeblog.html’ saved [20708/20708]
+
+--2026-08-09 03:36:28--  http://manila.userland.com/breidenstein
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 15298 (15K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/breidenstein.html’
+
+     0K .......... ....                                       100%  868K=0.02s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:28 (868 KB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/breidenstein.html’ saved [15298/15298]
+
+--2026-08-09 03:36:29--  http://static.userland.com/images/manila/rockIslandMilanThumb.jpg
+Connecting to static.userland.com (static.userland.com)|70.90.187.254|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 5589 (5.5K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/rockIslandMilanThumb.jpg’
+
+     0K .....                                                 100% 1.52M=0.004s
+
+2026-08-09 03:36:29 (1.52 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/rockIslandMilanThumb.jpg’ saved [5589/5589]
+
+--2026-08-09 03:36:30--  http://static.userland.com/images/manila/blogsHarvardLawThumb.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 14578 (14K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/blogsHarvardLawThumb.jpg’
+
+     0K .......... ....                                       100% 2.47M=0.006s
+
+2026-08-09 03:36:30 (2.47 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/blogsHarvardLawThumb.jpg’ saved [14578/14578]
+
+--2026-08-09 03:36:31--  http://static.userland.com/rack1/images/ManilaWebsite/rwawee.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 10812 (11K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/rwawee.gif’
+
+     0K ..........                                            100% 4.03M=0.003s
+
+2026-08-09 03:36:31 (4.03 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/rwawee.gif’ saved [10812/10812]
+
+--2026-08-09 03:36:32--  http://static.userland.com/images/manila/foothillThumb.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 12831 (13K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/foothillThumb.jpg’
+
+     0K .......... ..                                         100% 10.2M=0.001s
+
+2026-08-09 03:36:32 (10.2 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/foothillThumb.jpg’ saved [12831/12831]
+
+--2026-08-09 03:36:33--  http://manila.userland.com/clerico
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 16295 (16K) [text/html]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/clerico.html’
+
+     0K .......... .....                                      100% 1.20M=0.01s
+
+Last-modified header missing -- time-stamps turned off.
+2026-08-09 03:36:35 (1.20 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/clerico.html’ saved [16295/16295]
+
+--2026-08-09 03:36:36--  http://static.userland.com/images/manila/kernCountyThumb.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 24802 (24K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/kernCountyThumb.jpg’
+
+     0K .......... .......... ....                            100% 13.9M=0.002s
+
+2026-08-09 03:36:36 (13.9 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/kernCountyThumb.jpg’ saved [24802/24802]
+
+--2026-08-09 03:36:37--  http://static.userland.com/rack1/images/ManilaWebsite/1toXThumb.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 9113 (8.9K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/1toXThumb.jpg’
+
+     0K ........                                              100% 2.63M=0.003s
+
+2026-08-09 03:36:37 (2.63 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/1toXThumb.jpg’ saved [9113/9113]
+
+--2026-08-09 03:36:38--  http://static.userland.com/images/manila/ebnThumb.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 24371 (24K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/ebnThumb.jpg’
+
+     0K .......... .......... ...                             100% 7.25M=0.003s
+
+2026-08-09 03:36:38 (7.25 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/ebnThumb.jpg’ saved [24371/24371]
+
+--2026-08-09 03:36:39--  http://static.userland.com/rack1/images/ManilaWebsite/edublogNewsThumb.jpg
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 8452 (8.3K) [image/jpeg]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/edublogNewsThumb.jpg’
+
+     0K ........                                              100% 5.73M=0.001s
+
+2026-08-09 03:36:39 (5.73 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/rack1/images/ManilaWebsite/edublogNewsThumb.jpg’ saved [8452/8452]
+
+--2026-08-09 03:36:41--  http://manila.userland.com/changes/611
+Connecting to manila.userland.com (manila.userland.com)|70.90.187.249|:80... connected.
+HTTP request sent, awaiting response... 404 Not Found
+2026-08-09 03:36:41 ERROR 404: Not Found.
+
+--2026-08-09 03:36:42--  http://static.userland.com/images/manila/mailToWeblogManila1.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 14356 (14K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/mailToWeblogManila1.gif’
+
+     0K .......... ....                                       100% 4.84M=0.003s
+
+2026-08-09 03:36:42 (4.84 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/mailToWeblogManila1.gif’ saved [14356/14356]
+
+--2026-08-09 03:36:43--  http://static.userland.com/images/manila/mailToWeblogManila2.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 7906 (7.7K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/mailToWeblogManila2.gif’
+
+     0K .......                                               100% 5.24M=0.001s
+
+2026-08-09 03:36:43 (5.24 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/mailToWeblogManila2.gif’ saved [7906/7906]
+
+--2026-08-09 03:36:44--  http://static.userland.com/images/manila/mailToWeblogManila3.gif
+Reusing existing connection to static.userland.com:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 14695 (14K) [image/gif]
+Saving to: ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/mailToWeblogManila3.gif’
+
+     0K .......... ....                                       100% 93.4M=0s
+
+2026-08-09 03:36:44 (93.4 MB/s) - ‘/Users/jake/dev/archives/userland-docs-archive/manila.userland.com/images/manila/mailToWeblogManila3.gif’ saved [14695/14695]
+
+FINISHED --2026-08-09 03:36:44--
+Total wall clock time: 2m 14s
+Downloaded: 103 files, 1.8M in 2.4s (759 KB/s)
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/index.html... 28.
+28-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/download.html... 25.
+25-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/auxiliaryTemplates.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/customSolutions.html... 22.
+22-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/nielsen.html... 22.
+22-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/breidenstein.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/features.html... 35.
+35-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/index.html... 25.
+25-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contactUs.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/selectedCustomers.html... 19.
+19-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/createAPodcastWithManila.html... 24.
+24-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/quotes.html... 25.
+25-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/academicBlogs.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/upgrade.html... 23.
+23-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contentOnlyVersion.html... 21.
+21-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/contentOnlyVersion?content-only=true.html... 1.
+1-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/newMemberEmailConfirmation.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/4.html... 5.
+5-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/occhialini.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/announcingManila95.html... 27.
+27-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes.html... 25.
+25-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic.html... 28.
+28-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/reference/callbacks/manila/membershipCallbacks.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/3.html... 5.
+5-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/blogsInBusiness.html... 21.
+21-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/systemRequirements.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/96.html... 41.
+41-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/2.html... 5.
+5-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/gillmor.html... 21.
+21-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/customerStories.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/store.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/getMoreWithManila.html... 36.
+36-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/901.html... 35.
+35-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/95.html... 96.
+96-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/621.html... 21.
+21-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academic/featuredAcademicWebsites.html... 30.
+30-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/academicPurchase.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/mailToWeblog.html... 29.
+29-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/searls.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/hostedManilaPricing.html... 31.
+31-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/discuss.html... 24.
+20-4
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/hostedManila.html... 26.
+26-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/slides/385/index.html... 6.
+6-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/purchaseOrders.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/stories/storyReader$15.html... 19.
+19-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/clerico.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/support.html... 30.
+30-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/customNewsItemPostTimeFormat.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enclosureMacros.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/license.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/enterpriseFeatures.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enterprise/stories/storyReader$13.html... 19.
+19-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/index.html... 27.
+27-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/versioning.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/selectedCustomers.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/pricing.html... 29.
+29-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/userGuide/siteAdministration/accessControl.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/editThisPage.html... 28.
+28-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/freeTrialSite.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/nofollowlinkFeature.html... 24.
+24-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/professionalServices.html... 24.
+24-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/enclosuresForNewsItemSites.html... 25.
+25-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/renewLicense.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/changes/62.html... 20.
+20-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/reference/callbacks/manila/editThisPageCallacks.html... 24.
+24-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/werbach.html... 21.
+21-0
+Converting links in /Users/jake/dev/archives/userland-docs-archive/manila.userland.com/faq.html... 31.
+31-0
+Converted links in 67 files in 0.07 seconds.

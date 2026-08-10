@@ -1,0 +1,233 @@
+<html>
+  <head><title>WebEditServer 2.0.1</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>WebEditServer 2.0.1</h2>
+                    <p><i><a href="storyReader$1588.html#update10599">Updated 10/5/99</a></i><p>
+
+<b>Overview</b><p>
+
+We've made some additions to suites.WebEditServer, the server side of WebEdit.<p>
+
+WebEditServer now has a menu of commands, and WebEditServer shows up in your Suites menu.<p>
+
+A new XML-RPC interface, webEdit.modernCheckIn, returns extended information to the client. While the old check-in interface still exists and is still supported, the new interface is cleaner and more informative.<p>
+
+<b>The Menu</b><p>
+
+Here's a screen shot:<p>
+
+<center><img alt="" height="110" width="148" src="http://209.181.141.40/manilaImages/default/brent@userland.com/frontierWebsiteDiscuss/1587/webEditServerMenu.gif"></center><p>
+
+Commands:<p>
+
+<ul><li>Disable/Enable<p>
+
+This command allows you to turn WebEditServer on and off. If it's running, the command says Disable, allowing you to turn it off. If it's not running, the command says Enable, allowing you to turn it on.<p>
+
+Installation of WebEditServer is now a simple matter of opening its menu from the Suites menu and choosing the Enable command.<p>
+
+When you disable WebEditServer, you're actually removing the entry in user.betty.rpcHandlers. In other words, the RPC handlers for WebEditServer can't be called when WebEditServer is disabled.<p>
+
+<li>Users<p>
+
+This opens the People Suite web-based admin in your browser, allowing you to configure who can use WebEdit on your server.<p>
+
+<li>View Checked-Out List<p>
+
+This opens the table at user.custody.objects, allowing you to see what's checked out and by which users.<p>
+
+<li>View Today's Log<p>
+
+This command opens the Custody log in the current daily log guest database, so you can see a record of today's check-ins and check-outs.</ul><p>
+
+<b>webEdit.modernCheckIn</b><p>
+
+The old check-in XML-RPC interface simply returns a string or scriptError to the client.<p>
+
+The new interface returns a struct containing data about the check-in.<p>
+
+Here's the contents of the struct:<p>
+
+<ul><li>resultCode: a number.<p>
+
+1 -- successful check-in.<br>
+2 -- bad username or password. Failure.<br>
+3 -- checked out by another user. Failure.<br>
+4 -- parent or grandparent (etc.) is checked out by another user. Failure.<br>
+5 -- child or grandchild (etc.) is checked out by another user. Failure.<br>
+6 -- item not checked out. Failure.<p>
+
+<li>errorString -- if successful, it's empty. Otherwise it's a human-friendly error message.<p>
+
+<li>resultString -- if successful, a human-friendly success message.<p>
+
+<li>flCheckedIn -- a simple boolean that indicates success or failure. If resultCode #1, then this is true, otherwise it's false.<p>
+
+<li>checkedOutBy -- if the object, or ancestor or descendant of the object, is currently checked out (see resultCodes #3, 4, and 5), this is the username of the person who has custody.<p>
+
+<li>checkedOutAncestor -- if resultCode #4, this is the address of the ancestor that's already checked out.<p>
+
+<li>checkedOutDescendant -- if result #5, this is the address of the descendant that's already checked out.</ul><p>
+
+<b>What you can do with it</b><p>
+
+WebEditServer is a framework for moving Frontier objects around on a network. The framework includes security and a set of callbacks allowing one to customize the server.<p>
+
+The WebEdit client is, in a sense, just an example of how to interact with the server side.<p>
+
+Say you have one server that needs to propagate data to another server. The old check-in interface doesn't provide enough information to handle error conditions: the modern check-in interface does. You can call it from within your scripts, it's not just for human interaction, but for server-to-server communication.<p>
+
+An example script that calls this new handler is in WebEdit 2.0.1: see the webEdit.easyCheckIn script.<p>
+
+<b>Installation</b><p>
+
+You should already be running <a href="storyReader$629.html">WebEdit 2.0</a> before installing this.<p>
+
+This new version adds features to WebEdit 2.0. It remains compatible with that version. But it's not fully compatible with WebEdit 1.0 clients.<p>
+
+You can <a href="http://frontier.userland.com/discuss/enclosureDownloader$1588">get suites.webEditServer</a> as a fat page.<p>
+
+See also <a href="storyReader$1595.html">WebEdit 2.0.1</a>, an update to the client side of WebEdit.<p>
+
+<b><a name="update10599">Update 10/5/99</a></b><p>
+
+Two bugs with running WebEditServer behind an external Mac server were fixed. Both had to do with WebEditServer callbacks, and the only script that was modified was webEditServer.callbackLoop.<p>
+
+One was that the address of the param table -- the table containing info about the request -- was not properly found.<p>
+
+The other was that the IP address of the client machine was not in the param table with the right name: it was called "clientIp" rather than "client." Now the param table in this case contains both clientIp and client items.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1588"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, October 5, 1999 at 1:02:04 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

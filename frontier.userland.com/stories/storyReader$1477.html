@@ -1,0 +1,190 @@
+<html>
+  <head><title>How to Serve Static Files with mainResponder</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>How to Serve Static Files with mainResponder</h2>
+                    <p><b>Overview<a name="overview">&nbsp;</a><a href="storyReader$1477.html#overview" title="Permanent link to 'Overview' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Serving static files with mainResponder is very similar to how you do it with other webservers.<br><br>
+	Like other servers, there's a folder on disk where you can place folders and files.<br><br>
+	It's like the inetpub\wwwroot\ folder for IIS, or the WebSTAR folder, or Apache's html folder. With Frontier it's the www folder in the Guest Databases folder. This folder is the root of your web presence.<br><br>
+	Note: this page shouldn't imply that all mainResponder does is serve static files. That's the <i>least</i> of what mainResponder can do. It excels at dynamic sites. But since you may wish to serve a mix of static and dynamic content, and because learning how to serve static files is an easy way to get your feet wet with mainResponder (and make sure it's running properly), this page exists.<br><br>
+<b>Getting Started<a name="gettingStarted">&nbsp;</a><a href="storyReader$1477.html#gettingStarted" title="Permanent link to 'Getting Started' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Before serving static files with mainResponder, the first thing to do is make sure mainResponder is installed. Be sure you've read and followed the instructions in Frontier's Read Me file.<br><br>
+	The second thing to do is turn on your web server. If you don't know how, read <a href="storyReader$99.html">How to Start Frontier's Webserver</a>.<br><br>
+<b>Serving your first file<a name="servingYourFirstFile">&nbsp;</a><a href="storyReader$1477.html#servingYourFirstFile" title="Permanent link to 'Serving your first file' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Launch BBEdit or NotePad and create a simple text file, like this:<br><br>
+	<pre>&lt;html>&lt;head>&lt;title>My First Static Page&lt;/title>&lt;/head><br><br>
+	&lt;body><br><br>
+	&lt;h3>This is a static page, served by mainResponder.&lt;/h3>.<br><br>
+	&lt;/body>&lt;/html></pre><br><br>
+	Save it to the Guest Databases/www/ folder in your Frontier folder. Name the file index.html.<br><br>
+	Now try it out: in your browser, go to http://myserver.com/<br><br>
+	(Note: myserver.com should be replaced with the name of the machine running Frontier. It could be an IP address. If your browser's on the same machine as Frontier, you can try http://127.0.0.1/ or http://localhost/ to access your webserver.)<br><br>
+	You should see a page like this:<br><br>
+	<center><img alt="" height="242" width="441" src="http://static2.userland.com/manilaImages/default/brent@userland.com/frontierWebsiteDiscuss/1475/firstStaticPage.gif"></center><br><br>
+<b>Setting default pages<a name="settingDefaultPages">&nbsp;</a><a href="storyReader$1477.html#settingDefaultPages" title="Permanent link to 'Setting default pages' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You can also get to this page via http://myserver.com/index.html. Note that Frontier recognizes index.html as a default page for a folder, you don't have to specify index.html.<br><br>
+	Frontier allows you to customize this. Jump to config.mainResponder.globals. Note the defaultDirectoryItems item. It's a list of file names that Frontier will look for when looking for a default page. Feel free to edit this list: it's yours to configure.<br><br>
+<b>Rendering static pages<a name="renderingStaticPages">&nbsp;</a><a href="storyReader$1477.html#renderingStaticPages" title="Permanent link to 'Rendering static pages' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You can, of course, render static pages from Frontier directly to the www folder. Here's a quick example:<br><br>
+	Jump to your websites table. (Shortcut: ctrl-M on Windows or cmd-M on Macintosh.)<br><br>
+	Edit the #ftpSite table. Make the folder equal to the path to the www folder. (Something like Macintosh HD:Frontier:Guest Databases:www: or C:\Frontier\Guest Databases\www\.) Make the URL equal to http://127.0.0.1/ or equal to the name or IP address of your machine.<br><br>
+	Then expand the samples table, at websites.samples. Select websites.samples.randomStuff. Choose Publish Page from the Web menu.<br><br>
+	When the page appears in your browser, it's being read directly from disk. But you want to view it as served by mainResponder. To do so, go to this URL: http://127.0.0.1/samples/randomStuff.html.<br><br>
+	You can render as many pages and graphics as you have space for on your hard drive. <br><br>
+<b>Serving other types of files<a name="servingOtherTypesOfFiles">&nbsp;</a><a href="storyReader$1477.html#servingOtherTypesOfFiles" title="Permanent link to 'Serving other types of files' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Yes, you can serve static files other than .html pages: Frontier knows how to serve GIFs and JPEGs, and many other types of files.<br><br>
+	In order to serve a file correctly, with the correct MIME type headers, Frontier needs to be able to determine that that header should be.<br><br>
+	You can configure this, if you want to serve a type of file that Frontier doesn't already know how to serve.<br><br>
+	If Frontier is running on a Windows machine, jump to user.webserver.prefs.ext2Mime. This table maps file suffixes to MIME types.<br><br>
+	If Frontier is running on a Macintosh machine, jump to user.webserver.prefs.type2Mime. This table maps Macintosh file types to MIME types.<br><br>
+	You can edit these tables, they're part of your webserver configuration.<br><br>
+	A note about caching: say you tried to serve a file, but found that Frontier didn't use the right MIME type. So you edit either ext2Mime or type2Mime so it will serve this file correctly in the future. But then, when you request the same file again, Frontier does the wrong thing again. Why? Because it's cached the MIME type for that file. The thing to do, after editing either ext2Mime or type2Mime, is to delete the table at system.temp.mainResponder.mimeTypeCache. (Don't delete the entire system.temp.mainResponder table, however.)<br><br>
+<b>Multiple domains<a name="multipleDomains">&nbsp;</a><a href="storyReader$1477.html#multipleDomains" title="Permanent link to 'Multiple domains' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Here's a scenario: Ted and Alice, two of your co-workers, each maintain their own website. They're using Frontier or DreamWeaver or something -- it doesn't matter what -- to build web pages.<br><br>
+	You want Ted's website to be at http://ted.mycompany.com/, and Alice's website to be at http://alice.mycompany.com/.<br><br>
+	If you give both Ted and Alice file-sharing or FTP access to your Frontier server, you can serve both sites from the same Frontier server. Here's how:<br><br>
+	First, set up the DNS. The details of DNS setup are outside the scope of this document, but the result you want is that ted.mycompany.com and alice.mycompany.com should both point to the same IP address, the IP address of your Frontier server.<br><br>
+	Then, create two folders in the www folder, one named Ted and one named Alice.<br><br>
+	Jump to config.mainResponder.domains, and create two new entries: ted.mycompany.com should be a filespec pointing to the Ted folder, and alice.mycompany.com should be a filespec pointing to the Alice folder.<br><br>
+	For instance, the path to Alice's folder might be Macintosh HD:Frontier:Guest Databases:www:Alice: or C:\Frontier\Guest Databases\www\Alice\. After you've typed the path, choose File Specifier from the Kind pop-up menu at the bottom of the window.<br><br>
+	Now be sure that each person can write pages to his or her folder: test your file-sharing or FTP setup.<br><br>
+	That's all it takes: now your server can look like lots of servers.<br><br>
+<b>Pointers<a name="pointers">&nbsp;</a><a href="storyReader$1477.html#pointers" title="Permanent link to 'Pointers' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	See <a href="storyReader$616.html">Introducing mainResponder</a> for an overview of everything else mainResponder can do.<br><br>
+	When you're ready to build dynamic mainResponder sites, see <a href="storyReader$1003.html">Running Frontier as a Web Server</a>. From there you can learn how to build sites that take advantage of membership, the search engine, discussion groups, calendars, and much more.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$1477"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, November 29, 2001 at 5:11:48 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

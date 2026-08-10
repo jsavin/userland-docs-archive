@@ -1,0 +1,448 @@
+<html>
+  <head><title>Frontier 5.0b8 Change Notes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="50fc1.html" title="Frontier 5.0fc1">Prev</a> | <a href="50b1.html" title="Frontier 5.0b1">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table></p>
+                    <h2>Frontier 5.0b8 Change Notes</h2>
+                    <p><p><b>These are the changes since the last full release, which was Frontier 5.0b1.</b>
+<p>Root changes are listed first, then <a href="50b8.html#appchanges">app changes</a>.
+<p><b>Root changes:</b>
+<p>frontier.version
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5.0b8
+<p>html.buildGlossary
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Build glossary references relative to the ftpsite rather than the glossary.
+<p>html.addPageToGlossary
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Build glossary references relative to the ftpSite rather than the glossary.
+<p>html.getImageData
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns a table describing an image:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;url, path, adrImage, macFileType, suffix, height, and width.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call it like: myImageTable = html.getImageData (imageSpec, pageTable)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This verb writes the image to disk.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Because it may also need to read it from disk to get height and width.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If the new useImageCache directive is set to true,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the image file is only written and read if it doesn't exist on disk.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Turning on image caching can give a real speed boost when you know
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that your images aren't changing.
+<p>html.commands.releaseRenderedPage
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Hold down the shift key to open the url rather than the page in your web browser.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;(A Mac feature that now works in Windows.)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed call to webBrowser.launch.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Because webBrowser.openURL will launch the browser if it's not running.
+<p>html.commands.releaseTable
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If fullTimeNetConnection is true, show pages in the web browser.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Brings Frontier to front when finished.
+<p>html.commands.importWebsite
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed workaround for fixed Windows bug.
+<p>html.buildFromOutline
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If an outline entry is the address of a table, build the table.
+<p>html.ftpTable
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed sys.os check before opening page in browser.
+<p>html.loadTextFile
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Default behavior is to load as unmodified text rather than as a binary.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Only gifs and jpegs are loaded as binary objects.
+<p>html.init
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added new pref: useImageCache.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Default is false.
+<p>html.data.standardMacros.glossaryPatcher
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Performance boost: one test goes from 3 ticks to 1 tick.
+<p>html.data.standardMacros.bgImageRef
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now calls html.getImageData.
+<p>html.data.standardMacros.bodyTag
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Builds a body tag, with background image, bgcolor, and text and link colors.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It gets its parameters from the current page table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Put this macro in your pageheader attribute, as {bodyTag ()}.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example pageheader outline:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;html&gt;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;head&gt;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{title}
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/title&gt;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/head&gt;
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{bodyTag ()}
+<p>html.data.standardMacros.imageRef
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now calls html.getImageData.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New "name" and "id" parameters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Useful for dynamic html.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed timeModified check completely.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Images imported in Windows get correct extension when written on Macs.
+<p>html.data.standardMacros.qbullet
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Moved from suites.qbullet
+<p>html.ftpText
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If a page in a non-local site is being previewed, don't automatically ftp to a remote server.
+<p>html.getPagePref
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed case-sensitivity bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now case-insensitive.
+<p>html.getFileUrl
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Windows bug.
+<p>window.about
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Glue script.
+<p>webBrowser
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Cross-platform; cleaned up.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;WebBrowser agent now runs in Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Windows web browser windows get re-used.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Some functions on Windows, like getFrontWindowURL,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;are waiting on the next rev of the DDE DLL from Leonard.
+<p>tcp.examples.httpGet [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Sends Host header to work with virtual domain sites.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Adds leading slash to path if it doesn't exist.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added Frontier as user agent.
+<p>tcp.getPeerAddress [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Given a stream, returns the address of the client.
+<p>tcp.getPeerPort [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Given a stream, returns the port the client is using.
+<p>fatPages.getPageData
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Gracefully handles situation where table to import to doesn't exist.
+<p>fatPages.getFileData
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Gracefully handles situation where table to import to doesn't exist.
+<p>inetd.data.http.daemon [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;With the Frontier 5.0b4 app, adds the client ip address and host name to CGI parameters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Parse post args into argtable.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Base64-decode username and password.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't create CGI parameters that aren't meaningful with inetd and on Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gone are website folder, appID,  action, and actionPath, 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;ConnectionID parameter is now the stream id.
+<p>inetd.supervisor [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;With the Frontier 5.0b4 app, gets the client ip address.
+<p>inetd.stopOne [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Small addressing bug fixed.
+<p>webserver.handler
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed call to nonexistent webserver.utilities.processMacros.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't add header if script returns "".
+<p>webserver.sendPartial
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Cross-platform wrapper for send-partial.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns true if successful, false otherwise.
+<p>user.webserver.actions.macro
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed prefs references.
+<p>websites.samples.randomStuff
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Light update: one URL, one command name fixed.
+<p>dialog.cards.fileInfo
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed small address bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed typo.
+<p>dialog.fileInfo
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Add missing @ character to address.
+<p>system.agents.webBrowserAgent
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now cross-platform.
+<p>system.startup.startupscript
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't run inetd on Macs.
+<p>system.callbacks.control2Click
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed DocServer calls.
+<p>system.callbacks.cmd2Click
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Bug fixes.
+<p>system.menus.buildSuitesSubmenu
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed targetting glitch.
+<p>system.menus.buildMenuBar
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed Expert Mode references.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Install Help Menu.
+<p>system.menus.scripts.tableInfoDialog
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed changed address for card.
+<p>system.menus.scripts.jumpCommand
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Handles Windows and Mac Jump dialogs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calls system.callbacks.cmd2Click with addresses.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can jump directly to macros -- try typing "imageref"
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can jump to websites or to locations in the Finder or Explorer.
+<p>system.menus.menubar [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Allow frontmost window to be "Frontier.root."
+<p>&nbsp;&nbsp;&nbsp;&nbsp;View Page in Finder returned to Web menu.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Restored old Jump dialog.
+<p>system.menus.helpMenu [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Help menu.
+<p>system.menus.helpMenu [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Help menu.
+<p>system.cards [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Moved all cards from system.misc.cards to system.cards.
+<p>netEvents.examples.httpGet [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Sends Host header to work with virtual domain sites.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Adds leading slash to path if it doesn't exist.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added Frontier as user agent.
+<p>odbEditor.editors.card.canEdit [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed small address bug.
+<p>droplet.menu [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calls table.getCursorAddress rather than window.frontmost.
+<p>navigator [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed addressing glitches.
+<p>export.commands.export
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Changed call to system.misc.runsCards to card.runsCards.
+<p>export.sendObject
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Sets the correct Mac file type.
+<p>window.runSelection
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Missing glue.
+<p>db.getModDate
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Missing glue.
+<p>frontier.getFileType
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns the Mac file type, given an address.
+<p>frontier.getFileSuffix
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns "fatp" for non-window types.
+<p>system.verbs.builtins.card
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This is required on both platforms.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;In Windows, card.runsCards returns false.
+<p>string.getFileURL
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Correctly handles / characters in file or folder names.
+<p><b><a name="appchanges">App changes:</a></b>
+<p>TCP: [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New status value for TCP.statusStream - "STOPPED"
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;will be returned on a listen stream that for some reason has stopped functioning.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Listen callback will be called if the listen stops for some reason.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The first parameter will be a negative error code.and the negative stream
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The negative of the stream value of the listen that stopped will be the second parameter.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;tcp.getPeerAddress (stream)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Return the address of the client, given the tcp stream.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;tcp.getPeerPort (stream)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Return the port the client is using, given the tcp stream.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;"Deafness" problem solved.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;With 5.0b1, Frontier would stop accepting requests after a while.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now it will continue to accept requests.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;No longer write the "tcpfile.txt" log file.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The log file could get very large, as it logged every tcp event.
+<p>Stay-resident DLLs are now supported.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New DLL verbs:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dll.load
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dll.call
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dll.unload
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dll.isLoaded
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dll.load and dll.unload should always be used in pairs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dll.oad, dll.unload, and dll.isLoaded all take a string/filespec which points to the DLL of interest.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dll.call is the same as the calldll verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dll.call can still be used without the load/unload pair but will behave the
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;same as before -- automatically loading and unloading around the actual call.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If dll.load is called before using the dll.call verb, the DLL will NOT be unloaded
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;after the dll.call verb and in fact will not be unloaded until the unload verb is called.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The DLLEntryPoint will be called upon loading and unloading the DLL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(See Win32 docs on DLLEntryPoint).  
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the DLL author wants to initialize
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;internal issues it can be done at that 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;time though none of the Frontier
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;callbacks are available at that time.  
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The DLL author should only use the
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DLL_PROCESS_ATTACH and 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DLL_PROCESS_DETACH 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;in their DLLMain routine with Frontier
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;since Frontier uses new threads for each script that runs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the DLL author needs the Frontier 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;callbacks to start they should first
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;call the dll.load verb then have an init 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;routine that would be called with dll.call.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Don't forget to declare the init 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;routine in the resource file, like any
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;routine that would be called from Frontier.
+<p>Display:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;3D color display is "right." [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;User's Display color settings should be used failthfully.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Shouldn't see gray text backgrounds anymore.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed grayscale dislay problems under Windows 95.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Compile buttons, script text no longer become invisible.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed display bug when inserting a new headline at the bottom of an outline.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;With a partially-visible line below, that line is no longer repeated as garbage display.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Restored the 3-pixel margin for wptext windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed problems with Charcoal system font under Mac OS8. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No more mis-measured window title, mis-placed menus.
+<p>User interface:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed crash when selecting and deleting all items in a table at once.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed crash when option-2clicking on the value column to open a table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed kb.cmdkey, kb.optionkey and kb.shiftKey on Windows. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This also fixes the bug where a menu selection would act as if the Alt key was down.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The About window remembers it's size and position reliably.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It used to forget changes if it wasn't closed before quitting.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Revert command works. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The confirmation dialog has the correct text, not just the "Frontier.root."
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The confirmation dialog recognizes when you click on Yes, and reverts.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dialog.twoWay and dialog.threeWay now use the button names passed to them. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Currently if the button name is more then 11 characters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the string will be truncated to 9 characters and an elipse (...) appended.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This will be improved.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed double-clicking on files in the Explorer. [WinNT]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When Frontier is already running, double-clicking files opens them properly.
+<p>Verbs:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;"sys" verbs now operational under Window NT. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The following verbs are now implemented and working on both Windows 95 and Windows NT.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sys.appIsRunning
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sys.bringAppToFront
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sys.countApps
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sys.frontmostApp
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sys.getAppPath
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sys.getNthApp
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;These verbs can take one of three "name" values when referencing an application. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Module name (such as "iexplore.exe" for Microsoft Internet Explorer)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Window name (such as "Frontier" for UserLand Frontier)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fully qualified path name (such as "C:\\ProgramFiles\\Frontier\\Frontier.exe" 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or Userland Frontier - if that is the proper path on your machine)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The module name is usally the best for finding an application 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;because most apps vary their window titles during execution,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and the path depends on where the user has installed an application.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed parentOf verb for items in locally-created tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;local (x, y); new (tabletype, @x); new (tabletype, @x.y); parentOf (x.y)  &#171; => "x", not "".
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.fileFromPath
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Does not get crash when passed a filespec to a folder.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed string-to-date coercion. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date ("1-Jan-1957") no longer fails with an error message.
+<p>Fixed numerous wp problems & bugs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Dragging down to select the remaining text of a line doesn't stop selecting at the edge of the window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Dragging right to reveal long table values scrolls the text on the first click.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Page up and page down works in wptext. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Under Windows, it moves the cursor to maintain its window position. [Windows standard]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Under MacOS, the selection is unchanged. [Mac standard]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The home and end keys work right. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Unmodified, they move the cursor to the beginning and end of the current line.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;With the Control key, the move to the beginning and end of the document.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Setting the font of a text selection works. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;So does detecting the font of the current selection.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Enabled a number of wp verbs that were broken. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;wp.selectWord, wp.selectLine, wp.selectParagraph, wp.go, wp.rulerLength all work now.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed wp.selectLine problems.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It now works after calling wp.setTextMode (true), with a non empty line selected in the target outline.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When the mouse was clicked to the right of a wptext line, that line is selected, not the next one.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug that would leave parts of the selection's frame displayed after activating window. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There are still bugs that leave inverted garbage around, bug it is improved.
+<p>Fixed bug with address values that no longer refer to valid objects.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;They are displayed correctly in their table, no more blank value and kind.
+<p>Fixed Apple event problems caused by Frontier's new record format.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Plugged memory leak handling incoming AE record/list values.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Restored ability to coerce an objspec into a record value.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug putting nil objspec values into records; this fixes insertionLoc for nil containers.
+<p>Fixed handling of local address items in list and record values.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;local (x, y); y = x; y [1]  &#171; =>  "x", not "root.x".
+<p>Menu-sharing fixes. [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed longstanding bug using formula items in shared menus. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Crashes would occur if formula scripts called back to the menusharing app.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Also, Frontier will no longer check formulas more than 4 times a second, preventing processor hogging.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed longstanding bug that could lead to crashes after quitting menusharing apps. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Before crashing, the bug could generate random "OS Error -113" errors.
+<p>Tables containing list or record  values can now be read between platforms
+<p>&nbsp;&nbsp;&nbsp;&nbsp;No more "Internal error: bad outline version number."
+<p>Fixed memory leak returning window-based objects as function results. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;on eatMemory {return (html)} doesn't consume memory.
+<p>The QuickScript window can be the target of wp verbs [new 5.0 feature].
+<p>Setting user.prefs.autosave to false restores the 4.x confirmation dialog behavior.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$1065"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="50fc1.html" title="Frontier 5.0fc1">Prev</a> | <a href="50b1.html" title="Frontier 5.0b1">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, January 19, 1998 at 3:16:31 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

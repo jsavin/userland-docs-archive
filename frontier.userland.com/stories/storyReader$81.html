@@ -1,0 +1,377 @@
+<html>
+  <head><title>How to Handle Forms</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>How to Handle Forms</h2>
+                    <p><b>Overview<a name="overview">&nbsp;</a><a href="storyReader$81.html#overview" title="Permanent link to 'Overview' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	If you know how to work with forms in mainResponder, you can build almost any kind of web application. You can create guestbooks and surveys. If you run Frontier behind a secure server, you can take orders for your products. You can create dynamic intranet sites. <br><br>
+	This HowTo shows you how to set up a feedback form. The results of the form are echoed back to the user, stored in a guest database, and sent via email to the webmaster.<br><br>
+<b>Create a new website<a name="createANewWebsite">&nbsp;</a><a href="storyReader$81.html#createANewWebsite" title="Permanent link to 'Create a new website' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	To create a dynamic mainResponder website, create a guest database inside the www folder in your Guest Databases folder.<br><br>
+	For sake of example, call the guest database mySites.root. Choose New Website from the Web menu, and call the new website "feedback."<br><br>
+	Set up your #prefs table the way you like. Inside the #prefs table, be sure to set fileExtension to "", imageExtensions to false, and flRender to true, creating the items as necessary.<br><br>
+	Also edit the #template so your site looks the way you want. Since this is an example, you don't have to spend a lot of time at this.<br><br>
+<b>Edit the default page<a name="editTheDefaultPage">&nbsp;</a><a href="storyReader$81.html#editTheDefaultPage" title="Permanent link to 'Edit the default page' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	Frontier should have created for you a page named index, or perhaps default, in the top level of your site. In this HowTo we'll assume it's called default -- if your page is called index or something different, remember to mentally translate.
+	<p>
+	This page will contain the feedback form. Edit it to look like this:
+	<p>
+	<pre>#title "Feedback"
+	Your feedback is appreciated. Thanks for filling out the below form!
+	&lt;p>
+	&lt;form method="POST" action="thankyou">
+	Name:&lt;br>
+	&lt;input name="name" size="30">
+	&lt;p>
+	Email Address:&lt;br>
+	&lt;input name="emailAddress" size="30">
+	&lt;p>
+	Comment:&lt;br>
+	&lt;textarea name="comment" rows="12" cols="40" wrap="soft">&lt;/textarea>
+	&lt;p>
+	&lt;input type="submit" value="Submit">&lt;/form></pre>
+	<p>
+	The above form has four elements: a field for entering one's name, a field for entering one's email address, a text area for typing in comments, and a Submit button which sends the form to the server.
+	<p>
+<b>Go to the page<a name="goToThePage">&nbsp;</a><a href="storyReader$81.html#goToThePage" title="Permanent link to 'Go to the page' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	Make sure Frontier's web server is running (go to the Web Server menu in the Web menu). This HowTo assumes you've already installed mainResponder, so if you haven't, this is a good time to do it.<br><br>
+	Then go to the page. If you've set it up as above, you can go to http://127.0.0.1/mySites/feedback/<br><br>
+	You should see a page that looks something like this:<br><br>
+	<center><img alt="" height="503" width="381" src="../legacyLuna/userland/frontierImages/basicFeedbackForm.gif"></center><p><br><br>
+	Of course, this is just a simple example -- if you add a feedback form to your site you'll make it look the way you want.<br><br>
+<b>Set up the action page<a name="setUpTheActionPage">&nbsp;</a><a href="storyReader$81.html#setUpTheActionPage" title="Permanent link to 'Set up the action page' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	If you clicked the Submit button, you saw that Frontier returned an error page, reading something like: Sorry! There was an error: Can't process the request because there is no object named "thankyou".
+	<p>
+	That's right, there is no object named "thankyou" -- this is the page that will handle the form data, and you haven't created it yet.
+	<p>
+	So create a new page named thankyou at the same level as your default page. Make it look like this:
+	<p>
+	<pre>#title "Thank You"
+	Thank you for your comments!
+	&lt;p>
+	You entered:
+	&lt;p>
+	&#123;handleForm ()&#125;</pre>
+	<p>
+	You can see that this page calls a macro named handleForm. This macro, which you haven't written yet, will do several things. It will display what the user entered on the page. It will store what they entered in a table in your website. And it will send you an email containing what was written.
+	<p>
+<b>Create the handleForm macro<a name="createTheHandleformMacro">&nbsp;</a><a href="storyReader$81.html#createTheHandleformMacro" title="Permanent link to 'Create the handleForm macro' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	Open up your site's #tools table, and create a new script called handleForm.
+	<p>
+	Type, or copy-and-paste, the script below. Then click the Compile button.
+	<p>
+	<pre>
+	local (htmlText)
+	local (pta = html.getPageTableAddress ()) //get the page table address
+	local (adrForm = @pta^.postArgs) //get the address of the form data
+	
+	on add (s)
+		htmlText = htmlText + s
+		
+	bundle //first, build the returned html
+		if defined (adrForm^.name) //add the name
+			add ("Name: " + adrForm^.name + "&lt;p>")
+		if defined (adrForm^.emailAddress) //add the email address
+			add ("Email Address: " + adrForm^.emailAddress + "&lt;p>")
+		if defined (adrForm^.comment) //add the comment
+			add ("Comment: " + adrForm^.comment + "&lt;p>")
+			
+	return (htmlText)</pre>
+	<p>
+	If you go back to the form page, enter some information into the form, and click the Submit button, you'll now get the Thank You page that thanks you for your feedback and shows you what you entered. Go ahead and try it.
+	<p>
+	This first version of the handleForm macro simply echoes back what you entered. It doesn't store the data yet or send you email. We'll get to those, but first, here's what's happening here:
+	<p>
+	htmlText is a variable that will contain the HTML that the macro returns to the page. The second line sets up the variable pta, which contains the address of the page table.
+	<p>
+	The third line sets up the adrForm variable, which contains the address of a Frontier table containing the elements of the form.
+	<p>
+	Frontier has made it easy for you: instead of your having to parse what the browser sends, something like name=Brent&emailAddress=brent%40userland.com&comment=I+like+forms%21, this odd-looking string has been converted into a table. The table elements are the names of the form elements, and their values are what the user typed in. This is done to make forms handling easier.
+	<p>
+	So adrForm is an address pointing to the table containing the form data.
+	<p>
+	The on add (s) subroutine you've probably seen before: lots of macros and renderers use this to make it easy to put together the HTML text.
+	<p>
+	The bundle underneath that builds the returned HTML. First it adds the name, by checking to see that there's a name entry in the form data table, then adding text to the returned HTML text.
+	<p>
+	Then it adds the email address and comment the same way. In each case it checks to make sure the element is defined first. While not completely necessary, it's good practice, defensive driving.
+	<p>
+	Finally the script returns the HTML text which gets displayed on the page.
+	<p>
+<b>Storing the form data<a name="storingTheFormData">&nbsp;</a><a href="storyReader$81.html#storingTheFormData" title="Permanent link to 'Storing the form data' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	The next step is to store the form data. We'll keep it in a table called #feedbackForms in this website.
+	<p>
+	Let's add some code to the handleForm script. Make the handleForm script look like this:
+	<p>
+	<pre>local (htmlText)
+	local (pta = html.getPageTableAddress ()) //get the page table address
+	local (adrForm = @pta^.postArgs) //get the address of the form data
+	local (adrFormsStorage = @pta^.adrSiteRootTable^.["#feedbackForms"])
+	local (adrThisForm)
+	local (i)
+	
+	on add (s)
+		htmlText = htmlText + s
+		
+	bundle //first, build the returned html
+		if defined (adrForm^.name) //add the name
+			add ("Name: " + adrForm^.name + "&lt;p>")
+		if defined (adrForm^.emailAddress) //add the email address
+			add ("Email Address: " + adrForm^.emailAddress + "&lt;p>")
+		if defined (adrForm^.comment) //add the comment
+			add ("Comment: " + adrForm^.comment + "&lt;p>")
+			
+	bundle //store the form data
+		if not defined (adrFormsStorage^) //make the sure the storage table exists
+			new (tableType, adrFormsStorage)
+		adrThisForm = table.uniqueName ("form", adrFormsStorage, 10) //unique address
+		new (tableType, adrThisForm) //create the table for this form
+		adrThisForm^ = adrForm^ //copy form data into storage
+		fileMenu.saveMyRoot (adrThisForm) //save this guest database
+		
+	return (htmlText)</pre>
+	<p>
+	Click the Compile button. Now go back to the form page, type into the fields, and click Submit.
+	<p>
+	You'll see the Thank You page -- and if you look in your website, you'll also see new table called #feedbackForms, and inside that a table containing the data you just typed. Something like this:
+	<p>
+	<center><img alt="" height="368" width="438" src="../legacyLuna/userland/frontierImages/feedbackFormStorage.gif"></center>
+	<p>
+	The handleForm script is now doing two of the three things we want it to. It's echoing back to the user what he or she typed, and it's storing the form data in your website. We'll make it send email after explaining how the storage works.
+	<p>
+<b>How it works<a name="howItWorks">&nbsp;</a><a href="storyReader$81.html#howItWorks" title="Permanent link to 'How it works' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	Note two new variables declared at the top of the script. adrFormsStorage is the address of the table that will contain all the stored forms. (This address was formed by looking in the page table for the address of the root of this website, then adding the name #feedbackForms to it.)<br><br>
+	adrThisForm will be the address of the table containing the data for just one form. adrThisForm will point to a table inside the table pointed to by adrFormsStorage.<br><br>
+	Then everything's the same until the bundle //store the form data block.<br><br>
+	The first thing done is to make sure the forms storage table exists: if not, it gets created.<br><br>
+	Then the address of the table to contain this one form is needed. The table.uniqueName verb takes three parameters: a prefix, the address of the table this table should be in, and the number of places. It returns an address.<br><br>
+	If you look back to the screen shot, you can see that the first uniqueName was "form0000000001" -- the prefix was "form," and the number of places was 10, hence the name. The next unique name would be "form0000000002," and so on.<br><br>
+	The next line creates the table for this form.<br><br>
+	Finally, the contents of the form data is copied into storage, via the line adrThisForm^ = adrForm^.<br><br>
+	That's it -- with just a few lines, you've added storage.<br><br>
+<b>Sending email<a name="sendingEmail">&nbsp;</a><a href="storyReader$81.html#sendingEmail" title="Permanent link to 'Sending email' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	The final thing we want the handleForm script to do is send you email containing the form data, but nicely formatted so you can read it.
+	<p>
+	One thing about sending email: depending on your server's connection to your mail server, it make take a few moments. You don't want the user to have to wait while the email is sent. So the thing to do is create a new thread that sends the email. You'll see what that means in a moment.
+	<p>
+	First, make the handleForm script look like the below. The only addition is the third bundle.
+	<p>
+	<pre>local (htmlText)
+	local (pta = html.getPageTableAddress ()) //get the page table address
+	local (adrForm = @pta^.postArgs) //get the address of the form data
+	local (adrFormsStorage = @pta^.adrSiteRootTable^.["#feedbackForms"])
+	local (adrThisForm)
+	local (i)
+	
+	on add (s)
+		htmlText = htmlText + s
+		
+	bundle //first, build the returned html
+		if defined (adrForm^.name) //add the name
+			add ("Name: " + adrForm^.name + "&lt;p>")
+		if defined (adrForm^.emailAddress) //add the email address
+			add ("Email Address: " + adrForm^.emailAddress + "&lt;p>")
+		if defined (adrForm^.comment) //add the comment
+			add ("Comment: " + adrForm^.comment + "&lt;p>")
+			
+	bundle //store the form data
+		if not defined (adrFormsStorage^) //make the sure the storage table exists
+			new (tableType, adrFormsStorage)
+		adrThisForm = table.uniqueName ("form", adrFormsStorage, 10) //unique address
+		new (tableType, adrThisForm) //create the table for this form
+		adrThisForm^ = adrForm^ //copy form data into storage
+		fileMenu.saveMyRoot (adrThisForm) //save this guest database
+		
+	bundle //spawn a thread that sends email
+		local (adrSendMailScript = @pta^.tools^.sendEmail)
+		thread.easyCall (adrSendMailScript, &#123;string.replaceAll (adrThisForm, "\\", "\\\\")&#125;)
+		
+	return (htmlText)</pre>
+	<p>
+	That new bundle does two things: it finds the address of the script that sends email (which you haven't created yet), then it calls that script with the address of the table containing the data for this form.
+	<p>
+	It calls the script using the thread.easyCall verb, which spawns (creates) a new thread. Creating a new thread means that this script doesn't have to wait for the send email script to run, it can go right on to the next line, which is to return HTML to the browser.
+	<p>
+	Next, create the send email script: create a new script in your #tools table called sendEmail. It should look like this:
+	<p>
+	<pre>on sendEmail (adrTable)
+		local (subject = "Feedback Form Posted " + clock.now ()) //subject
+		local (recipient = user.prefs.mailAddress) //the recipient is you
+		local (sender = recipient) //the sender is also you
+		local (mailText) //this will contain the text of the email
+		
+		
+		on add (s)
+			mailText = mailText + s + "\r\n\r\n"
+			
+		local (i)
+		for i = 1 to sizeOf (adrTable^) //add the form data to mailText
+			add (nameOf (adrTable^ [i]) + ":") //add the element name
+			add (adrTable^ [i]) //add the data
+			
+		tcp.sendMail (recipient, subject, mailText, sender) //send the email
+		
+		return (true)</pre>
+	<p>
+	What this script does is create an email message, with a subject, recipient, sender, and message text.
+	<p>
+	The for loop goes through the table containing the form data, and creates a formatted message containing the names of the form elements and what the user typed.
+	<p>
+	Before returning, the script calls the tcp.sendMail verb, which causes the email to get sent.
+	<p>
+	(Note: there are two potential gotchas. user.prefs.mailAddress should be your email address. user.prefs.mailHost should be the domain or IP address of your SMTP server.)
+	<p>
+	One of the nice things about this sendEmail script is it's re-useable. Whenever you want to send yourself email containing form data, you can use this script.
+	<p>
+	Now go back to the form page, type in your name, email address, and a comment. Then check your email -- you should get a message to you, sent by you, that contains what you typed in the form page.
+	<p>
+<b>Summary<a name="summary">&nbsp;</a><a href="storyReader$81.html#summary" title="Permanent link to 'Summary' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b>
+	<p>
+	The thing to remember is, when you're processing a form, you're just working with a table of data. The names of the items are the same as what you specified in the form HTML. The values are what the user typed in.
+	<p>
+	This example showed you how to echo the data back to the user, how to store the data in a guest database, and how to send yourself email. Of course, you're not limited to that -- you can do anything with the data that Frontier can do. You could write it to a text file, you could use it to build a new webpage (which is what the discussion group does), you could store it an ODBC database or FileMaker Pro. It's up to you.
+	<p><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$81"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, July 8, 2001 at 5:25:30 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

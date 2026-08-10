@@ -1,0 +1,204 @@
+<html>
+  <head><title>config.manila.callbacks.newSite</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="finalFilter.html" title="config.manila.callbacks.finalFilter">Prev</a> | <a href="sendMail.html" title="config.manila.callbacks.sendMail">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">callbacks</a></font></td></tr></table></p>
+                    <h2>config.manila.callbacks.newSite</h2>
+                    <p><b>Overview</b><p>
+
+When you create a new Manila site, you're accepting lots of defaults. The title of the home page is &quot;It Worked!&quot;, the background color is white, there is default text on the FAQ and Feedback pages, and so on.<p>
+
+You might want all your created sites to have a beige background color, or the name of your organization in the template, or to have completely different text on the home page.<p>
+
+You can do that by adding one or more callback scripts to the config.manila.callbacks.newSite table.<p>
+
+<b>When are the callbacks called?</b><p>
+
+Right after the site is created, all the callback scripts in the config.manila.callbacks.newSite are called.<p>
+
+(If you don't have this table in your config.root, you can create it.)<p>
+
+This is a powerful place to get control: at this point your scripts have complete control over the site, over its appearance and attributes and contents.<p>
+
+<b>Simple example</b><p>
+
+A simple script might just change the background color whenever a new site is created.<p>
+
+To try this out, first make sure you have the config.manila.callbacks.newSite table, then create a script in that table called changeBackgroundColor.<p>
+
+The script should look like this:<p>
+
+<pre>
+adrSite^.["#prefs"].bgcolor = &quot;beige&quot;
+</pre><p>
+
+<code>adrSite</code> is already defined for you. It's the address of the newly created site. This is the key you need. Since you have the address of the site, you can customize it.<p>
+
+The above script simply changes the background color inside the new site to beige.<p>
+
+<b>More complex example</b><p>
+
+Say you're running a community service, hosting Manila websites for surfers. (By surfers, what's meant are Dick Dale fans, folks who ride actual waves on an actual ocean.)<p>
+
+Knowing your market, you might want to change the title of new home pages from &quotIt Worked!&quot; to &quot; It Worked, Dude!&quot;<p>
+
+You might create a script called changeTitle. It would look like this:<p>
+
+<pre>
+local (homePageMsgNum) //get the msgnum of the home page
+homePageMsgNum = adrSite^.["#newsSite"].discussLinks.homePageMsgNum<p>
+
+local (adrMessages) //get the address of the messages table
+adrMessages = @adrSite^.["#discussionGroup"].messages<p>
+
+local (adrMsgTable) //get the address of the home page message table
+adrMsgTable = @adrMessages^.[string.padWithZeros (homePageMsgNum, 7)]<p>
+
+local (newTitle = "It Worked, Dude!") //set the new title
+adrMsgTable^.subject = newTitle
+</pre><p>
+
+Now every new Manila site gets your custom title on the home page.<p>
+
+First the script gets the msgNum of the home page. Then it gets the address of the table containing all the messages. Then it finds the table specifically for the home page. Then it sets the subject (title) field.<p>
+
+<b>More</b><p>
+
+If you're familiar with the website framework, and you've done a little scripting, you know most of what you need to know to customize Manila sites via callback scripts.<p>
+
+Before doing any customization via callbacks, it's a good idea to look at the Frontier source for your first Manila site to see how it works, how it's put together.<p>
+
+Then, of course, test any callbacks you write before putting them into production use: you've got lots of power here, including the power to render new sites unusable.
+<p><a href="http://frontier.userland.com/discuss/msgReader$2633"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="finalFilter.html" title="config.manila.callbacks.finalFilter">Prev</a> | <a href="sendMail.html" title="config.manila.callbacks.sendMail">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">callbacks</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, December 30, 1999 at 10:28:14 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

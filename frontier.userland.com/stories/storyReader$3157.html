@@ -1,0 +1,262 @@
+<html>
+  <head><title>Scripting Manila</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Scripting Manila</h2>
+                    <p><b>Overview</b><p>
+
+Question: How is Manila like Eudora, FileMaker Pro, and BBEdit?<p>
+
+Answer: It's a scriptable application.<p>
+
+A scriptable application has an interface other than the interactive interface. For instance, one can write scripts that add to your home page, get the text of a message, update your template, and so on.<p>
+
+It's just like working with other scriptable applications in Frontier: there's a table of scripts you can call. These scripts are called glue scripts; they're stored at system.verbs.apps.Manila.<p>
+
+<b>How Manila is different</b><p>
+
+In the past, if you've scripted applications with Frontier, your scripts have called glue scripts which use either an Apple event interface or a COM interface to communicate with the scriptable application.<p>
+
+<a href="http://www.xmlrpc.com/stories/storyReader$700">Manila's interface</a> is an XML-RPC interface.<p>
+
+But this is a detail, the XML-RPC communication is behind the scenes. The glue scripts take care of that for you: all you do is call the glue scripts.<p>
+
+<b>Released as root update</b><p>
+
+On February 21, 2000, we released system.verbs.apps.Manila through the <a href="../updates/Frontier.html">root updates</a> process. If you don't have system.verbs.apps.Manila, just update Frontier.root.<p>
+
+<b>Adding to your home page</b><p>
+
+You can add an item to the top of your home page, in the exact same way <a href="http://manilaexpress.userland.com/">Manila Express&#153;</a> adds to your home page.<p>
+
+You need a few pieces of information: your username, password, the URL of your site, and the text you want to add.<p>
+
+Then you'd write a script like this:<p>
+
+<code>manila.homepage.addToHomePage ("me@mysite.com", "mysecretpassword", "http://mysite.com", "This text will appear at the top of my home page.&#60;p>")</code><p>
+
+You can refresh your home page in your browser to see if it worked.<p>
+
+<b>Getting your template</b><p>
+
+Most of the scripts don't take the URL of your site as above script does, most of them take the address of a table containing your site information.<p>
+
+Whenever a script has an adrSitePrefs parameter, you need to create a table containing information about your site. Here's how you would do it to get the template for your site:<p>
+
+<pre>
+local (sitePrefsTable)
+new (tableType, @sitePrefsTable)
+sitePrefsTable.username = "me@mysite.com"
+sitePrefsTable.password = "mysecretpassword"
+sitePrefsTable.rpcPath = "/RPC2"
+sitePrefsTable.siteName = "MySite"
+sitePrefsTable.host = "mysite.com"
+sitePrefsTable.port = 80
+local (result)
+result = manila.template.get (@sitePrefsTable)
+</pre><p>
+
+Here's what these items are:<p>
+
+<ul>
+<li>username -- This is the username you use for your Manila site. It's your email address.<p>
+
+<li>password -- This is the password you use.<p>
+
+<li>rpcPath -- This is almost always /RPC2 for Manila sites.<p>
+
+<li>siteName -- This is the canonical site name for your site. It's the name that's stored in config.manila.sites. If you're an EditThisPage.Com user, your site name is usually the xxx in xxx.editthispage.com. If you've ever changed the URL of your site, it's whatever xxx was originally.<p>
+
+<li>host -- This is the domain name or IP address of the machine running your site.<p>
+
+<li>port -- This is almost always 80, the default port. If you're not sure, then it's probably 80. If the URL of your site is something like http://mysite.com:81/, then the port is 81.
+</ul><p>
+
+To save time, and make your scripts simpler, you might want to store information about your Manila sites in a database. You can create permanent tables in Frontier. Then your script might look something like this:<p>
+
+<pre>
+local (adrSitePrefs = @myManilaSites.MySitePrefs)
+local (result)
+result = manila.template.get (adrSitePrefs)
+op.newOutlineObject (result.body, @temp.mySiteTemplate)
+edit (@temp.mySiteTemplate)
+temp.MySiteTemplateWindowInfo = result.windowInfo
+</pre><p>
+
+What you get back in result is a table containing two items: body, the text of the template, and windowInfo, a table containing information about the state of the window.<p>
+
+You're in the body, the actual text of the template. But you should save the windowInfo for when you return the text of your template.<p>
+
+The example script above opens the template text in an outline, ready for editing.<p>
+
+(Note: the windowInfo table will be of more interest to you once we release Frontier 6.2, which contains verbs for getting and setting window information. For now: if you get a windowInfo table, save it and send it back unchanged.)<p>
+
+<b>Setting your template</b><p>
+
+Let's say you ran the above example: you got your template, and stored the text and window info in the temp table.<p>
+
+You edited your template and want to send it back. Here's the script you'd write:<p>
+
+<pre>
+local (adrSitePrefs = @myManilaSites.MySitePrefs)
+local (templateText = string (temp.mySiteTemplate))
+local (windowInfoTable = temp.MySiteTemplateWindowInfo)
+manila.template.set (adrSitePrefs, templateText, windowInfoTable)
+</pre><p>
+
+This call returns true, or generates a scriptError if there was an error.<p>
+
+<b>Checking in your template</b><p>
+
+There's an extra step to take: when you're finished with your template, you need to check it in. Manila supports custody, which means if one person is editing the template, somebody else can't edit it until that one person is finished.<p>
+
+So you need to tell Manila that you're finished editing your template. Here's how to do it:<p>
+
+<pre>
+local (adrSitePrefs = @myManilaSites.MySitePrefs)
+manila.template.checkIn (adrSitePrefs)
+</pre><p>
+
+Now other people -- if your site has other managing editors -- can edit the template.<p>
+
+<b>Other things you can do</b><p>
+
+You're not limited to adding to your home page or editing your template. You can work with other items on the Advanced page -- JavaScript, Custom Prefs, and so on -- the same way you work with your template in the above examples.<p>
+
+The scripts in manila.message allow you to work with the content of your site, with stories, pictures, and discussion group postings.<p>
+
+The scripts in manila.homepage, manila.shortcut, and manila.sitePref allow you to work with your home page, shortcuts, and site preferences that don't appear on the Advanced page.
+<p><a href="http://frontier.userland.com/discuss/msgReader$3157"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, February 21, 2000 at 11:48:47 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

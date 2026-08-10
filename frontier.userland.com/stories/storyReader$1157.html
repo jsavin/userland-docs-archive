@@ -1,0 +1,209 @@
+<html>
+  <head><title>Other Automatic HTML</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Other Automatic HTML</h2>
+                    <p><b>Automatic links</b><p>
+
+Frontier does perform a little more automatic HTML for you, which you can prevent if you don't want it. To see an example, go into myFirstSite.default and add at the end this line:<p>
+
+<pre>
+&lt;p&gt;Comments? Write to webmaster@www.mySite.com&lt;/p&gt;
+</pre><p>
+
+View this in the browser. Notice that, in the browser, "webmaster@www.mySite.com" is a link! In fact, it's a mailto link, linking to webmaster@www.mySite.com. Frontier interprets as a mailto link any expression not inside quotes that is made up of certain basic alphanumeric characters and contains an "@" sign.<p>
+
+If you don't want an email address interpreted in this way, or if you want to use an "@" in some other way, you simply "escape" the "@" by putting a backslash in front of it.<p>
+
+Try it: change the last line to:<p>
+
+<pre>
+&lt;p&gt;Comments? Write to webmaster\@www.mySite.com&lt;/p&gt;
+</pre><p>
+
+See the backslash? View this in the browser; the backslash is gone, but the email address is no longer a link.<p>
+
+Frontier does the same sort of thing with URLs that contain "//", where this time the "//" is the trigger for the change, and can be overridden by putting a backslash before it. Make the last two lines of myFirstSite.default look like this:<p>
+
+<pre>
+&lt;p&gt;Comments? Write to webmaster@www.mySite.com&lt;br&gt;
+And don't forget to check out http://www.scripting.com!&lt;/p&gt;
+</pre><p>
+
+View this in the browser. Both expressions are turned into links. But if you say:<p>
+
+<pre>
+And don't forget to check out http:\//www.scripting.com!&lt;/p&gt;
+</pre><p>
+
+then when you view it in the browser, the backslash is gone, and it isn't a link.<p>
+
+Besides preventing one or both of these expression types from being turned into links by the backslash escapement method, you can also turn the whole mechanism off with the #activeURLs directive; set it to "false" to turn off the mechanism.<p>
+
+<b>Note</b>: Since the backslash is the "escape" character, it is never rendered literally. If you need a literal backslash to appear in the browser, you have to type two backslashes in a row in the Frontier text. Also, it does no harm to put a backslash character before a character that has no special meaning; the backslash will just be removed during rendering, with no further effect.<p>
+
+<b>Character translation</b><p>
+
+Frontier does one more piece of basic HTML for you. To see it, first go into user.html.prefs and make sure that "charset" is set to "iso-8859-1" and "isoFilter" is set to "true" (all without the quotes -- you can create these if they don't exist already).<p>
+
+Now, in myFirstSite.default, change the phrase "very easy" to "tr&egrave;s simple" (to get e with an accent grave, you type Alt-0233. On the Mac it's option-backquote, then e). Preview the page.<p>
+
+It looks fine; that is, you see "tr&egrave;s simple" there as well. But as you know if you have some experience with these things, that's not trivial, because in order to get computers from all platforms to see the same thing with their Web browsers over the Internet, special characters have to be specially encoded. Frontier has done this, replacing our "tr&egrave;s" with:<p>
+
+<pre>
+tr&amp;egrave;s
+</pre><p>
+
+So, you can type using your Windows or Mac character set; Frontier will render in such a way as to make the result legible to all platforms (to the extent that this is possible).<p>
+
+<b>Note</b>: this change you cannot prevent by putting a phrase in quotes or by preceding a special character with a backslash. You can either set #isoFilter to "false" with a directive, or you can use other advanced techniques we won't discuss here to override the conversion for specific characters.<p>
+
+<b>Where to edit HTML</b><p>
+
+Frontier does generate some more HTML, which we'll learn about. Frontier even has an HTML menu that lets you insert and edit HTML tags.<p>
+
+Unlike a WYSIWYG-to-HTML converter such as PageMill or Visual Page, Frontier deals with literal text, not character styles. You can turn a word bold in a wp text, but Frontier will not put &lt;b&gt; and &lt;/b&gt; tags around that word when it renders it.<p>
+
+Frontier provides shortcuts for manipulating HTML tags; for instance, you can select a word in a Frontier wp text and then surround it magically with &lt;b&gt; and &lt;/b&gt; tags. See the HTML menu, which turns Frontier into a powerful HTML text editor.<p>
+
+But Frontier is not a WYSIWYG HTML editor.<p>
+
+If you think about it for a moment, this is a very sensible way for Frontier to work. Frontier applies itself to what it is peculiarly good at; it is pointless for it to reinvent wheels that are superbly implemented elsewhere.<p>
+
+Moreover, you, the user, thereby gain maximum flexibility. Sometimes I create HTML by working in Nisus and using its tag-insertion macros to make HTML tags directly. Sometimes I create HTML by working in Visual Page and using its WYSIWYG features. Either way, I can then just copy the finished HTML into Frontier.<p>
+
+Cutting and pasting is so easy that it is no trouble (I find) to create your HTML in another program and then store it in Frontier. What's more, when you learn about Frontier scripting you can often figure out a way to automate communication between Frontier and your favorite HTML editor.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1157"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Friday, July 4, 1997 at 7:25:40 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

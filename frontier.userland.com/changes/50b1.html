@@ -1,0 +1,576 @@
+<html>
+  <head><title>Frontier 5.0b1 Change Notes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="50b8.html" title="Frontier 5.0b8">Prev</a> | <a href="62.html" title="Frontier 6.2">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table></p>
+                    <h2>Frontier 5.0b1 Change Notes</h2>
+                    <p><p><b>These are the changes since the last full release, which was Frontier 5.0a22.</b>
+<p>Root changes are listed first, then <a href="50b1.html#appchanges">app changes</a>.
+<p><b>Root Changes:</b>
+<p>Frontier.version
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5.0b1
+<p>backups.backuproot
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now updates backupFolder pref if you move Frontier or change its folder name.
+<p>fatPages.buildPageAtts
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Changed parameter name to adrPageTable, to make this easier to read.
+<p>fatPages.getFileData
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removes linefeed characters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Pass the address of the pagesource to fatPages.getPageAtts.
+<p>fatPages.getFromFile
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removes linefeed characters.
+<p>fatpages.getPageAtts
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Workaround for web browser bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now expects an address. Saves memory when importing fat pages.
+<p>fatPages.getPageData
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Pass the address of the pagesource to fatPages.getPageAtts.
+<p>fatPages.getPageData
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns false if it can't get the source of the frontmost browser window.
+<p>fatPages.importFatFile
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Pass the address of the pagesource to fatPages.getPageAtts.
+<p>fatPages.importFatFile
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removes linefeed characters.
+<p>webBrowser.callBrowser
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Sends a command to the DDE DLL to send to the browser.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;(If the DDE DLL does not exist, it is written to a folder called DLLs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;which lives in your Frontier folder. All DLLs should go in that folder.)
+<p>webBrowser.data
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Contains the DDE DLL for driving web browsers in Windows.
+<p>webBrowser.getFrontWindowSource
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed the toys call.
+<p>webBrowser.getFrontWindowSource
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Won't ask for location of NetEvents twice.
+<p>webBrowser.openDocument
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Enhancement to Windows version:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Checks to see if browser is running: if so, re-use browser window by calling webBrowser.openURL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The enhancement only work on Windows 95, not yet on Windows NT.
+<p>webBrowser.openURL
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now sends openURL calls on Windows to the DDE DLL.
+<p>webBrowser.utilities.viewGlossary
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed toys references and changed prefs to user.prefs.
+<p>Frontier.clickers.["type????"]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removes linefeed characters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Workaround for web browser bug.
+<p>Frontier.clickers.typeTEXT
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removes linefeed characters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Workaround for web browser bug.
+<p>html.addToChangedPages
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed call to table.tableContains.
+<p>html.cleanForExport
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed typo, preventing the Mac cleanups from running.
+<p>html.commands.releaseTable
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Changed dialog wordings to Publish rather than Release.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Reports an error if the About Window or other item not contained by a table is frontmost.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;You can now use this command if a web page is frontmost.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You don't have to switch back to the table editor.
+<p>html.data.newSiteTemplate.["#filters"].firstFilter
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The parameter name has been changed to adrPageTable.
+<p>html.data.newSiteTemplate.["#filters"].pageFilter
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The parameter name has been changed to adrPageTable.
+<p>html.data.standardMacros.bgImageRef
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Built-in support for background images.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Writes the background image to disk and returns a relative URL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call this from your pageHeader attribute.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;By default, the image is specified by the #background directive.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If the specified image is the empty string, this returns an empty string.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If the specified image begins with "http:\//", it doesn't create a relative URL.
+<p>html.data.standardMacros.imageRef
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added vspace, lowsrc, rollsrc, height, and width parameters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The rollsrc parameter specifies the image to display during a mouseover event.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Height and width parameters can override the actual size of the image.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Made Frontier smarter about writing out changed image objects.
+<p>html.data.standardMacros.outlineSite
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This macro now respects file suffix settings of different pages,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;by calling html.getPagePref.
+<p>html.getFileURL
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It's now cross-platform.
+<p>html.getPagePref
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Get an attribute of a remote page.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When you want to find the file extension, tools table,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;background image, or whatever of a page other than the
+<p>&nbsp;&nbsp;&nbsp;&nbsp;one's that's being rendered, call this script.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;html.getPagePref ("fileextension", @websites.frontier5.default)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;".html"
+<p>user.html.renderers.newCulture
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Does not call html.processMacros anymore.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;(It's a repetitive call.)
+<p>inetd [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New version of inetd uses TCP verbs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Example inetd daemon is an http server that hooks into the CGI Framework.
+<p>system.menus.menubar [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returned Edit with App and AppleScripts to the Main menu.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed About Frontier from Main menu.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Batch Exporter -> Import From Folder
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You can now choose a folder.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Script for Replace menu item now calls search.replace.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Web Menu: script for Copy URL:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed toys reference.
+<p>system.menus.menubar [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed About Frontier from Main menu.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Batch Exporter -> Import From Folder
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You can now choose a folder.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Script for Replace menu item now calls search.replace.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Web Menu: script for Copy URL:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed toys reference.
+<p>system.callbacks.cmd2Click
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Bug fix: works for macros in a website's tools table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Looks at websites.["#data"] rather than html.data.page.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now reveals files in Finder/Explorer and opens URLs.
+<p>system.startup.startupscript
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Edited URL to get new version of Frontier.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It's now: <a href="http://www.scripting.com/frontier5/">http://www.scripting.com/frontier5/</a>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Runs inetd daemons that ask to be run at startup.
+<p>system.shutdown.shutdownscript
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed call to Frontier.inExpertMode.
+<p>system.verbs.globals.runSelection
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Places result in indented comment.
+<p>userland.firstRootRun
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Initializes scriptFont and scriptFontSize prefs.
+<p>webserver
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Moved to system.verbs.builtins.webserver.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If you have a suites.webserver, you should delete it.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Conditionalized for cross-platform compatibility.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Don't do send-partials Apple events or run AppleScript scripts in Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New callbacks structure implemented.
+<p>menu.getCommandKey
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Gets the command key of a menu item.
+<p>menu.setCommandKey
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Sets the command key of a menu item.
+<p>op.fullCollapse
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Updates the window.
+<p>system.menus.cards.tableInfoDialog
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixes the ERROR returned for created and modified values.
+<p>system.menus.scripts.jumpCommand
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Grabs any selected text and puts it in the dialog.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calls system.callbacks.cmd2click.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Holding down the shift key skips the dialog.
+<p>FinderMenu.commands.backup.doIt [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calls FinderMenu.init.
+<p>FinderMenu.commands.backup.openBackupFolder [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Init user.FinderMenu table.
+<p>FinderMenu.commands.backup.setPath [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calls FinderMenu.init
+<p>FinderMenu.commands.stuffer [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed prefs references.
+<p>FinderMenu.init [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New script, sets up user table.
+<p>user.FinderMenu [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;FinderMenu prefs are stored here.
+<p>bbsite.renderOnePage [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bugs reading files into wp-text objects.
+<p>bbsite.tools.imageTag [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed html.data.page references.
+<p>Eudora.examples.formResponse [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Small prefs fixes.
+<p>Eudora.examples.forwardMessage [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Small prefs fixes.
+<p>Eudora.toys.subUserLandList [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Builds subscription requests for UserLand lists.
+<p>system.menus.sharedMenus.CSOm [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Script for Reply To Digest:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now calls Eudora.replyToDigest.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Selected Text -> Paste Into Frontier now works.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Subscribe sub-menu updated.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Small prefs fixes.
+<p>system.menus.sharedMenus.MACS [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Menu Editor command.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;List Selected Files command.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Outline is now at temp.finderList.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Don't set font and size of outline.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Folders->Frontier
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Folders are Frontier, Tutorial, and Websites.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Add Bookmark command.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Bad address for shared menu fixed.)
+<p>system.menus.sharedMenus.MOSS [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See above.
+<p>system.menus.sharedMenus.MSIE [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed About This Menu command.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Changed "Copy URL to Clipboard" to "Copy URL."
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed various toys references.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed News Site, BBEdit, and WebEdit submenus.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Edited Web Pages submenu, added news-oriented sites.
+<p><b><a name="appchanges">App Changes:</a></b>
+<p>Re-enabled cmd-2click [ctrl-2click] to zoom a table open in it's own window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;However, if there's a multiple selection, it will toggle the headline's selection status.
+<p>Shift selecting a range of headlines will not select headlines that are subordinate to other selected headlines.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Also, it won't select collapsed submaterial.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Deleting a shift-selected range will no longer lead to an assertion failure or crash.
+<p>Implemented standard behavior for contiguous and non-contiguous outline selection. [New 5.0 feature]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;On the Mac, Command-click toggles individual healines in and out of the selection, as Shift used to.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;On Windows, Control-click toggles.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;On both platforms, the shift key selects from the "anchor" point of the selection.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Because of the meaning of ctrl-click, you must now alt-ctrl-click [option-cmd-click] to toggle a breakpoint in a script.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Add shift- to automatically Go.
+<p>Fixed some problems that resulted from the switchover from AE lists to the new Frontier5 lists. [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Assigning to the zero element of a list appends the item, as it did in 4.x.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The coerceValue and insertionLoc verbs work again.
+<p>Help menu changes:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;To add items to the Help menu, the Help menubar must be a main menu, not a submenu.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixes problem where a "Window" submenu would get confused with Frontier's Window menu.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Help menu feature is more complete and debugged.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Under Windows, the Help menu has no pre-defined items.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Formula items update correctly.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed potential bug where accelerators of pre-defined items in the Help menu would become inactive.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Help menu is always last.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Under Windows, it has one fixed item:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;About Frontier
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Problem: About Frontier should go last, but it's first.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We'll be able to fix this by having no fixed items, and different menubar objects for Mac and Win.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Under MacOS, it has two:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;About Balloon Help
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Show Balloons
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Any items in system.menus.menubar's Help menu are appended to the builtin menu.
+<p>Fixed some internal threading bugs that led to various crashes.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed intermittent crashes bringing up the  Error Info window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed crash in window.update.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed numerous tcp-related bugs.
+<p>Removed the Zoom button from table and menubar windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;They really weren't needed anymore. Wasted screen real estate.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;To zoom a table: double-click in the Value column.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Double-clicking on the headline icon of a menubar item that has no subheads zooms the script.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It is a bug that a modified icon 2-click doesn't open a table in its own window. That will be fixed.
+<p>Dramatically reduced the percentage of CPU cycles that Frontier consumes while it is idle.
+<p>Tweaked up the drawing of all window types under the color, 3D look. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Mainly noticable as cleaner borders.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When resizing windows, we still have the problem where the background is momentarily painted gray.
+<p>Holding down both Shift and Option while selecting an item from a menu opens that item's script.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The menubar object's window is opened as well, but is left hidden.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Very useful for debugging menubar scripts that operate on the Frontier window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Thanks to Matt Neuburg for the suggestion.
+<p>When trying to expand a table item, a new default "item #1" will be created if the table is empty
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When collapsed, the item will be deleted if the table was not modified.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The fastest way to create a new item under a table to to "dive" into it: ctrl-alt-right arrow.
+<p>Added new error handling when loading tables into memory
+<p>&nbsp;&nbsp;&nbsp;&nbsp;On failure, there's a new, informative message:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Can't load the table "pull.path.to.table" into memory because and error was encountered: "The original error message".
+<p>&nbsp;&nbsp;&nbsp;&nbsp;In cases that would have failed silenetly before, the new message will report "Unknown" as the error.
+<p>The number of items in a table is updated correctly as it is edited directly.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The item count used to remain frozen if your deleted items or pasted new ones in.
+<p>The Promote and Delete All Subheads commands work on unexpanded table items.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;That is, the op.promote and op.deleteSubs verbs work on such headlines.
+<p>The Database Stats window (window.dbstats) works under Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug that generated a "EOF" failure error messaage.
+<p>Dragging move icons no longer leave blue & gray garbage on the screen. [5.0a23 Mac bug]
+<p>Dragging move icons are no longer offset 3 pixels to the left of normal headline icons. [Win]
+<p>When editing a string value, emptying it yields the empty string, not "false."
+<p>The Shift key can be used in combination with any menubar-generated keyboard accelerator. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This allows shift-ctrl-J and shift-ctrl-G to skip their dialogs.
+<p>Keyboard accelerators have most-recently-added precedence, closely emulating the Mac.
+<p>Fixed bug that caused Ctrl-9 and Ctrl-0 to be inexplicably inoperative.
+<p>Selecting an item from a menubar's cmd-key popup works. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It selects the headline of that item. It used to do nothing.
+<p>Turning a breakpoint on or off marks the outline as dirty. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixes problem where breakpoint changes wouldn't be saved.
+<p>The Kind, Sort and Ctrl popup menus select the item when you release the mouse.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;You had to click a second time before.
+<p>Fixed bugs in table.gotoName and table.gotoAddress.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;table.gotoName operates within the table containing the selection.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It doesn't find items that contain the name as a substring.
+<p>file.getsystemfolderpath and file.getspecialfolderpath include the trailing path separator. [Win]
+<p>Fixed bug that prevented Quick Script from picking up the debugger's context. [Win]
+<p>The db.xxx verbs work now. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Including db.countItems "there aren't enough parameters."
+<p>Comparing filespec values is reliable. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Used to think that filespecs were unequal.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;BOB: must set volumeID to zero for all.
+<p>Fixed bug that could lead to an "expansion count" error.
+<p>Fixed silent error when coercing a value to a record failed.
+<p>Fixed bugs in putAppleListItem, getAppleListItem, and countAppleListItem verbs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These verbs all work on AE-based lists, as binary values.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;UserTalk lists and record values are converted to AE lists when operated on by these verbs.
+<p>Fixed bug loading, then saving a table containing large (disk-based) AE lists values.
+<p>Fixed myMoof verb. [Mac]
+<p>Fixed crashing bug deleting an array element.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;suites.testing.scripts.misc caught this one.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;only crashed under Windows, but could have on the Mac.
+<p>Fixed crashing bug calling compiled code directly, running under the debugger.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;suites.test.misc caught this one too.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Again, crash only surfaced under Windows.
+<p>Fixed "who?" verb handling. [Mac only]
+<p>Fixed bugs handling double values. [Win]
+<p>Fixed a hanging bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Could occur after opening a new window from a script.
+<p>SuperStress almost works under Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;scripts.file and scripts.sys still fail.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;File may only be failing because it isn't looking for system files in the right places.
+<p>Mac version uses new lists internally [new 5.0 feature]
+<p>Mac & PC lists are compatible, sharing these features:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;1. Record keys are strings, not string4s.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keys are limited to 255 characters, not 4.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When coercing to an AE list, long names will be truncated to 4 chars.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Conflicts will replace each other
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This is not compatible with AppleScript records containing long names,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;but no applications read or write these directly
+<p>&nbsp;&nbsp;&nbsp;&nbsp;2. List comparison is improved.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If each item in a list or record compares as equal, the lists are equal.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;3. No  more problems with Usertalk-specific types.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Addresstype, chartype are no longer converted to strings.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;4. Mac version can read old AE lists in the odb, but Win version cannot.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Win version will convert them to strings.
+<p>Added menu.getCommandkey(), menu.setCommandKey(s). [new 5.0 feature]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Command key strings are in the form: "Cmd-A" or "Ctrl+A".
+<p>Unnatural thread termination unlocks all semaphores. [new 5.0 feature]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If a script exits with an error condition, all semaphores that it set are unlocked automatially.
+<p>Implemented first cut of a gray 3D look for Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Additional decorative lines and borders are needed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Specific, detailed suggestions welcome.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Send to <a href="mailto:doug@scripting.com">doug@scripting.com</a>.
+<p>About window URL is in color. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Like on the Mac, it's blue and turns red when you click on it.
+<p>Filespec and Alias values are stored in a new, cross-platform format.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Right now, filespec that aren't valid when they're read are converted to strings.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Soon, they will remain filespecs, but will retain the original path info.
+<p>Windows version stores and reads the Macintosh format for doubletype values in the odb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Most value types are now stored on disk in a cross platorm-readable format.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Except for objspec values, which are treated are not interpreted under Windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Also, picturetype objects can't be viewed or operated on under Windows.
+<p>Frontier remembers the size, position and maximized state of the main frame window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Doesn't work when you Exit.
+<p>Added user.prefs.autosave.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If the value exits and is false, Frontier won't save the odb automatically when it's closed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Otherwise, it will.
+<p>No longer allow windows to open tiny, behind the menubar, ever.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Even if they were created with older, alpha versions.
+<p>Fixed font mapping from Win to Mac.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;No more Chicago fonts where MS Sans Serif was set.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;MS Sans Serif maps to Geneva, MS Serif maps to New York.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Arial maps to Avant Garde.
+<p>Partial fix for double-clicking on files in the Explorer [Win NT]
+<p>Fixed string.addCommas (889342)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns "889,342", not ",889,342"
+<p>Fixed debugger bug when stepping into new windows [5.0a23 bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Windows wouldn't zoom open until you Stepped.
+<p>Fixed memory bug in base64.decode.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Not clear whether or not this was responsible for observable bugs.
+<p>Fixed Frontier.getProgramPath. [Win NT]
+<p>Fixed scrolling bug. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Scrolling is much faster now. Expand/collapse too.
+<p>Fixed bug in file.open.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If the file is busy or locked, it is opened read-only. No error is generated.
+<p>Fixed menu editing bug, when moving the only item out of a hierarchical menu.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;You'd end up with non-functioning menus.
+<p>Fixed bugs cleaning up properly when quitting Frontier. [Win]
+<p>Fixed ALT-Space bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;System menu drops down now.
+<p>Menubar window popup doesn't ellipsize cmd-X strings.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The popup is a little wider now.
+<p>Fixed wptext caret bug when inactive.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Would leave stray carets displayed.
+<p>Closing the root window hides it. It doesn't close the database.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;To close the database without quitting, hold down the Shift key while closing.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Bug: fileMenu.closeall() leads to slow painting, then a crash. fileMenu.close isn't safe on the root either.
+<p>No more Save Changes to "Frontier.root"? dialog when quitting Frontier 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Database files are saved when closed, without confirmation. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Should this apply to guest databases?
+<p>&nbsp;&nbsp;&nbsp;&nbsp;To close a database without saving, hold down the Shift key while closing/quitting
+<p>Implemented window open callback 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Unlike the closeWindow callback, openWindow is called for all opens, even when script generated.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Also unlike closeWindow, an openWindow callback cannot prevent the window from opening.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It can hide it to keep it invisible, or change its title before it's shown.
+<p>When Frontier starts up, agents wait for all startup scripts to complete 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It's important to guarantee that the startup code runs before any agents run.
+<p>Added sys.getEnvironmentVariable and sys.setEnvironmentVariable verbs to the kernel 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These names may not be final.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;sys.setEnvironmentVariable returns the empty string if the variable is undefined.
+<p>String addition uses less memory.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The first operand is no longer duplicated unnecessarily.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If is copied once during the operation, not twice.
+<p>Improved error messages
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When a value can't be coerced to an address, the error now includes the value:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can't coerce "xxx" to an address becuase it doesn't specify a valid object in the database structure
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If a glue script calls a kernel entry that isn't defined, the error is:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can't call the verb "xxx" because it isn't implemented on this platform.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;tcp verbs no longer generate bogus error messages when the operation actually succeeded.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When attempting to dereference a nil address, the error is:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can't reference the value because a nil address was given.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It used to be: Can't evaluate the expression because the name "" hasn't been defined.
+<p>Removed the limit on the number of nested tables that can be saved.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;There used to be a 20-level limit for nesting tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Deeper nesting would render the database unsaveable.
+<p>About box URL
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Updated the URL to be http: <a href="http://www.scripting.com/frontier5/">//www.scripting.com/frontier5/</a>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Clicking on it now works. (It calls webBrowser.openURL.)
+<p>Fixed a bunch of file verbs [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These all work now:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.isVolume
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.volumeFromPath
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.bytesOnVolume
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.countVolumes (see prior e-mail for behavior)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.freeSpaceOnVolume
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.setCreated
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.setModified
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.volumeBlockSize
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.volumeSize
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.isEjectable - Note: windows does not have "ejectable" this returns
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;true if the volume is "removable" the nearest thing on windows.
+<p>Fixed numerous issues with fileloop [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Double backslashes appearing in the returned names (reported on Frontier-Work)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;No backslash at the end of a directory name returned (caused problems in file.reconcileFolder).
+<p>Fixed broken menus [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;We thought there was a problem with formula items, but this turned out to be a menu editing bug
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It was triggered by calls to menu.addMenuCommand in system.menus.buildSuitesSubMenu
+<p>Fixed missing keyboard accelerator text in formula items [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Items like Export and Run Selection, whose text is calcluated by a script show "Ctrl+3" and "Ctrl+/"
+<p>Fixed bug in disabling menu items [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If an item's text begins with a '(' character, the item is disabled properly
+<p>Fixed hang in script.uncompile
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This could cause hangs when opening files or formatting windows
+<p>Fixed timemodified bug
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Tables created by scripts would not have a valid creation or modification date
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Recently-created tables will have to be re-created to get valid dates
+<p>Fixed where tables would initially open in the top-left corner of the screen, very small
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Tables created by scripts would not have a valid window frame stored.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Windows that have already been opened in this state will continue to do so.
+<p>Fixed bug looping through a table if it contained "stale" address values
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When an unresolvable address was encountered, you'd get the error:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Array index is out of range.  The table "xxx"doesn't have an item #y.
+<p>Fixed bug saving with the About window in front
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It no longer brings up a file selection dialog. It saves the database.
+<p>Fixed bug copying from the Error Info window
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Text clipboards were not being exported properly
+<p>Fixed "The specified descriptor wasn't found." bug [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This would occur when a shared menu script would call target.set
+<p>Fixed bug that generated "Can't delete "yada:yada:...Frontier.root" because it hasn't been defined." error
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Would occur after closing, then re-opening Frontier.root (or any odb file)
+<p>Fixed bug adding nil to a character value
+<p>&nbsp;&nbsp;&nbsp;&nbsp;x + nil is always x. nil + x is always x.
+<p>Fixed bug that could cause a crash after closing Frontier.root
+<p>Fixed several bugs when no windows are visible
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed assertion failure in shellmenu.c: !frontshellwindow (&w) || (w == shellwindow)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug where Hide Window would be enabled when no windows were visible [Win]<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$41"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="50b8.html" title="Frontier 5.0b8">Prev</a> | <a href="62.html" title="Frontier 6.2">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

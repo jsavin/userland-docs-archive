@@ -1,0 +1,283 @@
+<html>
+  <head><title>New Verbs in Frontier 5</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>New Verbs in Frontier 5</h2>
+                    <p><p><b>date.netStandardString</b>
+<p>Return a string that looks like: Sat, 29 Nov 1997 00:51:47 GMT
+<p>It's the worldwide Internet standard formatting for strings.
+<p>The parameter, a date, is assumed to be a date in the local time zone.
+<p>Convert it to the GMT version of the date, then build the formatted string.
+<p>I did a bunch of email back and forth with Alan German on this.
+<p>For a spec see <a href="http://infturing.informatik.uni-halle.de/www/http/HTTP1.0-ID_15.html">http://infturing.informatik.uni-halle.de/www/http/HTTP1.0-ID_15.html</a>
+<p>Here's an example: Sun, 09 Aug 2026 08:41:03 GMT.
+<p><b>date.versionLessThan</b>
+<p>Version numbers are a form of time. They can be compared. 
+<p>We can apply logic to the version numbers of apps other than Frontier.
+<p>There really are some standards on version numbering in the software industry.
+<p><b>fatpages.importFatFile</b>
+<p>For importer scripts, no user confirmation.
+<p><b>file.emptyFolder</b>
+<p>It deletes all the files and sub-folders in a folder, but leaves the folder where it is.
+<p><b>file.fileToURL</b>
+<p>Turns a filespec into a file URL.
+<p><b>file.getPathChar</b>
+<p>Returns ':' on Mac, '/' on Windows.
+<p><b>file.getPrefsSubfolder</b>
+<p>For Windows, I created a Preferences folder in the same folder as the Frontier app, if it doesn't exist.
+<p><b>file.readWholeFile</b>
+<p>Reads the whole contents of a file into memory.
+<p><b>file.resolveAlias</b>
+<p>Mac only, if the file is an alias, return a filespec for the file it points to.
+<p>If it's not an alias, return the file itself.
+<p><b>file.sureFilePath</b>
+<p>Make sure all the folders on the path to the file exist.
+<p><b>file.touchPath</b>
+<p>Set mod date on the file and all containing folders.
+<p><b>file.uniqueName</b>
+<p>Return a unique filename in the indicated folder.
+<p>Follows the pattern of table.uniqueName.
+<p><b>file.urlToFile</b>
+<p>Turns a file URL into a filespec.
+<p><b>file.writeWholeFile</b>
+<p>Save a Frontier object (usually a string) to a file.
+<p><b>Frontier.getFileSuffix</b>
+<p>Given an object type, return the proper suffix for a Frontier-created file.
+<p>On Mac it returns the empty string.
+<p><b>Frontier.versionRequired</b>
+<p>Takes a single parameter, a string, in a very particular format.
+<p>Examples: 4.2.3, 5.0, 5.0a19, 5.0fc1.
+<p>In other words, a standard format version string.
+<p>If it returns you know you're running on a version of Frontier equal to or greater than the version you specified.
+<p>All of the following return OK, except the last one (I'm running 5.0a19 here):
+<p>&nbsp;&nbsp;&nbsp;&nbsp;versionRequired ("4.2.3")
+<p>&nbsp;&nbsp;&nbsp;&nbsp;versionRequired ("5.0")
+<p>&nbsp;&nbsp;&nbsp;&nbsp;versionRequired ("5.0a19")
+<p>&nbsp;&nbsp;&nbsp;&nbsp;versionRequired ("5.0a20")
+<p><b>html.addPageToGlossary</b>
+<p>You can call it from a pageFilter script to add the page being built to the current glossary.
+<p>Concentrates oft-repeated code in one place.
+<p><b>html.buildGlossary</b>
+<p>Takes the address of a glossary table.
+<p>Visits all siblings at all levels, and adds them to the glossary. 
+<p>Skips tables that have glossary sub-tables.
+<p>Only deals with wptexts. Will extend to work with outlines.
+<p>Generates the new form of relative references, tables not #glossPatch-s.
+<p>Linked into the 5.0 menu, New Commands sub-menu.
+<p><b>html.cleanForExport</b>
+<p>Prepares text to leave the Mac environment.
+<p>It's conditional on sys.os () == "MacOS".
+<p>Converts elipses to ..., for example.
+<p>It's an HTML function, it generates HTML codes in some cases.
+<p><b>html.getGifHeightWidth</b>
+<p>Return a two-element list containing the height and width of a file that contains a GIF image.
+<p><b>html.getJpegHeightWidth</b>
+<p>Return a two-element list containing the height and width of a file that contains a JPEG image.
+<p><b>html.getOutlineHTML</b>
+<p>Turns an outline into a stream of HTML text.
+<p>Called from html.tenderRender to render outlines that don't have a #renderOutlineWith attribute.
+<p>It calls the UCMD on the Mac OS, and is implemented in a script on Windows.
+<p>No need to bring this into the kernel Bob, it's not used that often and it's fast on Windows.
+<p>An optional parameter, flPrettyPrint, defaults to true.
+<p>If true, we indent the text and add hard carriage returns.
+<p>Makes View Source look better.
+<p>This is implemented in the script, not in the UCMD, so it's useful only on Windows.
+<p><b>html.getWebsitesFolder</b>
+<p>Create a Websites folder in the same folder as Frontier.root.
+<p><b>op.findNext</b>
+<p>Finds the next occurence of a string in an outline
+<p><b>op.listToOutline</b>
+<p>Converts a nested list into an outline.
+<p><b>op.outlineToList</b>
+<p>Converts an outline into a nested list.
+<p>Takes an optional boolean parameter, flWholeOutline; defaults to false.
+<p>If true, we copy the whole outline, not just the suboutline pointed to by the cursor.
+<p><b>op.readHeadFile</b>
+<p>From toys.readHeadFile on the Fat Pages site.
+<p><b>script.scriptToOutline</b>
+<p>Takes an outline and returns a script.
+<p><b>string.cleanMailAddress</b>
+<p>Produces a standard format email address string.
+<p><b>string.dropNonAlphas</b>
+<p>Deletes all non alphanumeric characters from a string.
+<p><b>string.getFileURL</b>
+<p>Turns a <a href="file:///">file:///</a> path into a file system path.
+<p>Upgraded to make it cross platform (sort of).
+<p>Not sure how a file URL represents drive letters.
+<p><b>string.getNextMonth</b>
+<p>Debated whether to put it in system.verbs.builtins.date or .string.
+<p>Went with .string so it wouldn't be confused with date.nextMonth, which does something different.
+<p><b>string.innerCaseName</b>
+<p>Turns "oh the buzzing" into "ohTheBuzzing".
+<p><b>string.megabyteString</b>
+<p>New verb. The successor of string.kBytes.
+<p>If the size is less than one meg, return the result of string.kBytes.
+<p>Otherwise return a string that displays the number of megabytes, to one decimal place.
+<p>So you get something like 267.2MB.
+<p><b>string.padWithZeros</b>
+<p>Add leading zeros to a string.
+<p><b>string.popSuffix</b>
+<p>Return a string without its suffix.
+<p><b>string.urlSplit</b>
+<p>Returns a list, derived from a URL.
+<p>list [1]: the protocol, e.g. <a href="http://">http://</a>
+<p>list [2]: the domain, e.g. www.yourserver.com
+<p>list [3]: the path, e.g. essays/97/04/myLife.html
+<p><b>sys.osName</b>
+<p>Returns a version of sys.os that's more pleasing on a page.
+<p>"MacOS" ==> "Macintosh OS"
+<p>"Win95" ==> "Windows 95"
+<p>"WinNT" ==> "Windows NT"
+<p><b>table.getCursorAddress</b>
+<p>Returns the address of the current table object.
+<p><b>table.newSuite</b>
+<p>Was suites.createNewSuite, moves to system.verbs.builtins.table.newSuite.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;In 4.2.3 it was in samples.basicStuff.
+<p>Creates a new suite table, with appropriate scripts and a place for a readme.
+<p>We don't create the importSuite script in the new suite, but we do create an init script.
+<p><b>table.tableContains</b>
+<p>Return true if adritem points to something contained within the table
+<p><b>thread.easyCall</b>
+<p>Launch a call to a script in a separate thread, with parameters.
+<p><b>window.getType</b>
+<p>Returns a four-character identifier for the window type, wptx for wptexts, tabl for tables... 
+<p>Used in exporting, to determine the suffix for the file that's going to be created.
+<p><b>wp.newTextObject</b>
+<p>Create a new wptext object in a single call.
+<p><b>wp.readFileIntoTextObject</b>
+<p>Create a wptext object with the contents of a file.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$127"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

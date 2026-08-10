@@ -1,0 +1,1369 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/1999/REC-html401-19991224/loose.dtd">
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <title>Manila: Customers</title>
+    <style type="text/css">
+  /* General --------------------------------------------- */
+    body {
+      background-color: #FFF;
+      background-image: url(rack1/images/ManilaWebsite/manilaBodyBG.jpg);
+      background-position: top left;
+      background-repeat: repeat-y;
+      color:#000;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      font-size:12px;
+      line-height:140%;
+      margin:0px 0px 0px 0px;
+      }
+    A {
+      text-decoration: underline;
+      } 
+    A:link {
+      color: #932104;
+      } 
+    A:visited {
+      color: #CD3201; 
+      } 
+    A:active {
+      color: #920011;
+      } 
+    A:hover {
+      color: #FFF;
+      background:#000;
+      }
+  /* Banner --------------------------------------------- */
+    #banner {
+      background-color: #FFF;
+      background-image: url(rack1/images/ManilaWebsite/manilaBannerRight.jpg);
+      background-position: top right;
+      background-repeat: no-repeat;
+      color: #000;
+      margin: 0;
+      padding-top: 60px;
+      padding-right: 100px;
+      padding-bottom: 24px;
+      padding-left: 10px;
+      }
+    #banner h1 {
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      font-size: 40px;
+      font-weight: bold;
+      letter-spacing: -0.1em;
+      }
+    #banner a {
+      background:transparent;
+      color: #000;
+      text-decoration:none;
+      }
+    #banner a:hover {
+      background:#FFF;
+      color: #000;
+      text-decoration:none;
+      }
+    .tagline {
+      color:#FFF;
+      font-size:13px;
+      text-shadow: 2px 2px 3px #000;
+      text-align:center;
+      font-style: italic;
+      padding: 26px 15px 0px 45px;
+      background: #932104 url(rack1/images/ManilaWebsite/manilaNavTop.jpg) top left no-repeat;
+      }
+  /* NewsItems --------------------------------------------- */
+    .newsItemTitle {
+      font-size:16px;
+      font-weight:bold;
+      padding:5px 0px 5px 0px;
+      margin:0px;
+      }
+    .newsItemDesc {
+      padding: 5px 0px 15px 0px;
+      margin-bottom:25px;
+      }
+    .newsItemFooter {
+      text-align:right;
+      font-size:10px;
+      }
+  /* Navigation--------------------------------------------- */
+    #links {
+      background:#CD3201 url(rack1/images/ManilaWebsite/manilaNavBG.jpg) top left repeat-y;
+      color:#FFF;
+      padding-bottom:90px;
+      }
+    #links a:link , #links a:visited{
+      color:#6DA8B3;
+      }
+    .linksPadding {
+      padding: 3px 30px 3px 30px;
+      }
+    #navcontainer { width: 100%; }
+    #navcontainer ul {
+      margin-left: 0;
+      padding-left: 0;
+      list-style-type: none;
+      font-family: Arial, Helvetica, sans-serif;
+      }
+    #navcontainer a {
+      display: block;
+      padding: 4px 9px 4px 9px;
+      width: 100%;
+      border-bottom: 1px solid #DE724A;
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      }
+    #navcontainer a:link, #navlist a:visited {
+      color: #FFF;
+      text-decoration: none;
+      }
+    #navcontainer a:hover {
+      background:#B32A00;
+      text-shadow: 2px 2px 3px #551302;
+      color: #FFF;
+      }
+    #navlist a:link#current {
+      text-shadow: 2px 2px 3px #551302;
+      background:#932104;
+      color:#FFF;
+      }
+  /* Main Column--------------------------------------------- */
+    #content {
+      margin-top: 0;
+      padding-top: 0;
+      padding-right: 18px;
+      padding-bottom: 0;
+      padding-left: 18px;
+      }
+    .title {
+      font-size: 20px; 
+      line-height:150%;
+      font-weight:bold; 
+      }
+    .date {
+      font-size:12px;
+      font-weight:bold;
+      text-align:left;
+      line-height:120%;
+      padding:3px 5px 4px 3px;
+      margin-top:10px;
+      margin-bottom:22px;
+      background:#A9B5C9;
+      color:#2B4575;
+      border-bottom:1px solid #2B4575;
+      border-left:1px solid #2B4575;
+      }
+    #footer{
+      font-size:10px;
+      line-height:130%;
+      font-weight:normal;
+      padding-top:10px; 
+      padding-right: 36px;
+      padding-bottom: 0;
+      padding-left: 36px;
+      margin-top:26px; 
+      border-top:1px solid #A9B5C9;
+      }
+  /* Calendar--------------------------------------------- */
+    #calendar td {
+      padding:0px;
+      color:#FFF;
+      text-align:center;
+      font-size:12px;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      line-height:140%;
+      }
+    #calendar a {
+      font-weight:bold;
+      color:#3DA8B3;
+      }
+    .hCalendarMonthYearRow, .dCalendarMonthYearRow {
+      font-size:12px;
+      font-weight:bold;
+      text-align:left;
+      }
+    .hCalendarDayNameRow, .dCalendarDayNameRow {
+      font-weight:bold;
+      }
+    .hCalendarDayRow, .dCalendarDayRow {
+      font-weight:normal;
+      }
+    .hCalendarDayLinked, .dCalendarDayLinked {
+      background-color: #C95058;
+      }
+    .hCalendarDayCurrent, .dCalendarDayCurrent {
+      background-color: #C7929E;
+      }
+  /* Discussion--------------------------------------------- */
+    .dlHeader{
+      padding:4px;
+      }
+    .dlCountReadsTitle, .dlSubjectTitle, .dlCountMessagesTitle, .dlPostedTitle, .dlMessageLinkTitle, .dlAuthorTitle {
+      padding:4px;
+      }
+    .dlSubject, .dlCountMessages,.dlPosted, .dlCountReads, .dlAuthor, .dlMessageLink {
+      padding:4px;
+      }
+    .discussHeader {
+      font-weight:normal;
+      line-height:120%;  
+      }
+    .discussResponceList {
+      padding:10px 10px 10px 10px;  
+      margin-top:10px;
+      border-top:1px dotted #999;  
+      }
+  /* Misc--------------------------------------------- */
+    hr {
+      background:#A9B5C9;
+      border-top:0px solid #A9B5C9;
+      border-bottom:0px solid #A9B5C9;
+      border-left:0px solid #A9B5C9;
+      border-right:0px solid #A9B5C9;
+      height:1px;
+      }
+    td {
+      font-size:12px;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      color:#000;
+      }
+  /* Feature List */
+    .featureList {
+      margin: 0;
+      padding-top: 0;
+      padding-right: 0;
+      padding-bottom: 0;
+      padding-left: 1em;
+      }
+    .featureList ul {
+      margin-left: 0;
+      padding-left: 0;
+      }
+  /* rssBoxes */
+    .rssBox {
+      background: #DAE6F0;
+      border-color: #29636C;
+      border-width: 1px;
+      border-style: solid;
+      color: #29636C;
+      margin-bottom: 4px;
+      }
+    .rssBoxHeader {
+      color:#FFFFFF;
+      background: #29636C;
+      border-bottom-color: #000000;
+      border-bottom-style: solid;
+      border-bottom-width: 6px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      }
+    .rssBoxHeader a {
+      color:#FFFFFF;
+      background: #29636C;
+      text-decoration: none;
+      }
+    .rssBoxHeader a:hover {
+      text-decoration: underline;
+      }
+    .rssBoxHeader h3 {
+      margin-top: 0;
+      margin-right: 12px;
+      margin-bottom: 0;
+      margin-left: 6px;
+      }
+    .rssBoxHeader p {
+      margin-top: 6px;
+      margin-right: 12px;
+      margin-bottom: 6px;
+      margin-left: 12px;
+      }
+    .rssBoxByline {
+      font-size: 12px;
+      }
+    .rssBoxTimeString {
+      font-size: 10px;
+      margin-bottom: 12px;
+      }
+    .rssBoxBody {
+      color:#000000;
+      background: #DAE6F0;
+      }
+    .rssBoxBody a {
+      text-decoration:none;
+      }
+    .rssBoxBody a:hover {
+      text-decoration:none;
+      }
+    .rssBoxItem {
+      color:#000000;
+      background: #DAE6F0;
+      margin: 12px;
+      }
+      /* RSS Sidebar */
+      .rssSidebar {
+      padding: 4px 9px 4px 9px;
+      margin-bottom: 9px;
+      }
+    #rssSideBarBox {
+      color:#6DA8B3;
+      background-color: transparent;
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      }
+    #rssSideBarBox a {
+      text-decoration: none;
+      }
+    #rssSideBarBox a:link {
+      color: #FFFFFF;
+      background-color: transparent;
+      } 
+    #rssSideBarBox a:visited {
+      color: #CCCCCC; 
+      background-color: transparent;
+      } 
+    #rssSideBarBox a:active {
+      color: #920011;
+      background-color: transparent;
+      } 
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style>
+
+    
+<link rel="alternate" type="application/rss+xml" title="RSS" href="xml/rss.xml">
+<link rel="icon" href="images/UserLand/urlIcon.gif" type="image/ico">
+    <link rel="icon" href="images/UserLand/urlIcon.gif" type="image/ico">
+    <meta http-equiv="Expires" content="Mon, 01 Jan 1990 01:00:00 GMT">
+    <meta name="generator" content="UserLand Frontier 9.0.1">
+    </head>
+  <body>
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background:#333 url(images/UserLand/ulLogoTopBG.gif) top left repeat-x;padding:0px;font-size:12px;font-family:Geneva, Arial, Helvetica, san-serif;">
+
+	<tr>
+
+		<td valign="top" width="145" nowrap>
+
+			<a href="http://www.UserLand.com"><img src="images/UserLand/ulLogoTop.gif" width="145" height="36" border="0" alt="UserLand Software"></a>
+
+			</td>
+
+		<td align="right" width="100%" style="padding:0px 15px 0px 0px;text-shadow: 2px 2px 3px #000;color:#FFF;" nowrap>
+
+			<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://www.userland.com/">Home</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="index.html">Manila</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://radio.userland.com/">Radio</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://www.userland.com/support/">Support</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://productnews.userland.com/">News</a>
+
+			</td>
+
+		</tr>
+
+	</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" width="10">
+        <img src="rack1/images/ManilaWebsite/manilaBannerleft.jpg" width="16" height="91" border="0" alt="">
+        </td>
+      <td valign="top" width="70%">
+        <h1 id="banner">
+          <a href="index.html" style="font-family:'Trebuchet MS',verdana, arial, sans-serif;color:#000;font-size:37px;font-weight:bold;">Manila</a><br />
+          </h1>
+        <div id="content">
+          <div></div>
+          <h2 class="title">Customers</h2>
+          <table border="0" cellpadding="0" cellspacing="0" width="100%">
+
+	<tbody><tr valign="top"><td colspan="3">
+
+	<a name="enterprise"></a> 
+
+	<font size="4"><b><br>Enterprise<br><br>
+
+</b></font></td>
+
+	</tr>
+
+	<tr valign="top"><td valign="top" width="45%"><table border="0" cellpadding="0" cellspacing="1" width="100%"><tbody><tr valign="top">
+
+<td valign="top" width="45%">
+
+<table border="0" cellpadding="0" cellspacing="1" width="100%">
+
+<tbody><tr valign="top">
+
+<td></td>
+
+<td width="100%">Wells Fargo</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Motorola</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Schlumberger</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">QualComm</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Hewlett Packard</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">DuPont</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">InVista</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">The Hartford</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Zip Realty</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Daimler Chrysler</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Bristol-Myers Squibb</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Wall Street Journal</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Johnson &amp; Johnson</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Nokia</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Mattel, Inc.<br>
+
+</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Banknorth Financial Group</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">IPR Wire</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%"><br>
+
+</td></tr>  </tbody></table> <p>
+
+
+
+	</td> <td width="25"> </td>
+
+		<td valign="top" width="45%"><table border="0" cellpadding="0" cellspacing="1" width="100%">
+
+<tbody><tr valign="top">
+
+<td></td>
+
+<td width="100%">Partners Health Care Systems, Inc.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">SAIC</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">BT Open World</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Verizon</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Intel</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Apple</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">BBC</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Fox Racing</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Lockheed Martin</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Fried Frank LLP</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">CITGO Refining and Chemical, Inc.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Carden Jennings Publishing</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Time Customer Service, Inc.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Ernst &amp; Young</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Washington Post</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Utopia Net</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">St. Joseph Hospital </td></tr></tbody></table></td></tr>
+
+<tr valign="top">
+
+<td width="45%"></td>
+
+<td width="25"></td>
+
+<td width="25"></td></tr>
+
+<tr valign="top">
+
+<a name="academic"></a><td colspan="3"><br><br><font size="4"><b>Academic<br>
+
+	<br>
+
+</b></font></td></tr>
+
+<tr valign="top"><td valign="top" width="45%"><table border="0" cellpadding="0" cellspacing="1" width="100%">
+
+<tbody><tr valign="top">
+
+<td></td>
+
+<td width="100%">Harvard Law School (Berkman Center)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Dartmouth College<br></td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Mahwah Board of Education</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Denver Public Schools</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Kern County Superintendent of Schools</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Foothill - De Anza Community College</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Colorado University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Richard Stockton College</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Univ. of Hawaii Public Anthropology</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Monterey County Office of Education</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Columbia University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Wytheville Community College</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Monterey County Office of Education</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Rock Island School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Central Ranges LLEN</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">GSU College of Education</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Wiener Volkshochschulen</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Wilkes University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Educational Service Unit #9</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Grant County ESD</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Barbour Language Academy</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Diocese of Lincoln Schools</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Donau-University Krems (Austria)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Grant Public Schools</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of California, Berkeley</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of Washington</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of Southern California</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University della Tuscia (Italy)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">School of Chemical Engineering (UK)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Ransom Everglades School</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Yukon College (Canada)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Ballarat Secondary College (Australia)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of Texas (Texas Medical Center)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of California, Riverside</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Sante Fe Institute</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Harvard University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Franklin &amp; Marshall College</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Wesley College</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">New York Institute of Technology</td></tr>
+
+	</tbody></table> 
+
+	
+
+		</td> <td width="25"> </td>
+
+		<td valign="top" width="45%"><table border="0" cellpadding="0" cellspacing="1" width="100%">
+
+<tbody><tr valign="top">
+
+<td></td>
+
+<td width="100%">Oxford University (UK)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Fairleigh Dickinson University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University Heidelberg (Germany)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Miyazaki Municipal University (Japan)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Hogeschool Leiden (Netherlands)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Arizona State University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of Birmingham (UK)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of Nevada, Las Vegas</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Tehnokratt (Estonia)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Wheaton College</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Texas Tech Univeristy School of Law</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Tuck School of Business</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Sacramento City College</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Washington State University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of Rochester</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Danmarks Journalisthijskole (Denmark)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Purdue University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">The Learning Centre Trust (New Zealand)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Victoria University of Wellington (New Zealand)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Hunterdon Central Regional High School</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Hawaii Pacific University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">University of Colorado at Denver</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Glasgow Caledonian University</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Farrington High School</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Fernuni Hagen (Austria)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Pasadena Unified School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Avoca School Districk</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Blue Hill Consolidated School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Bernard Zell Anshe Emet Day School</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Deer Valley Unified School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Franklin Special School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">George Washington High School</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Hershey Public Schools</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Hudson Falls Central School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Mark Twain School 239</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Medford Area Public School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Mendham Township Board of Education</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Mat-Su Borough School District</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%"><br>
+
+</td></tr></tbody></table></td></tr>
+
+<tr valign="top">
+
+<td width="45%"></td>
+
+<td width="25"></td>
+
+<td width="25"></td></tr>
+
+<tr valign="top">
+
+<td colspan="3"><br><br><font size="4"><b>Small and Medium Businesses<br>
+
+	<br>
+
+</b></font></td></tr>
+
+<tr valign="top">
+
+<td valign="top" width="45%">
+
+<table border="0" cellpadding="0" cellspacing="1" width="100%"><tbody><tr valign="top">
+
+<td></td>
+
+</tr><tr valign="top">
+
+<td></td>
+
+<td width="100%">Village Copier</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Lansing Radiology Associates</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">XYPOINT Corporation</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">PC-Ware AG</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Actix Ltd.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">BigSea Inc.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Netilla Networks</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Torstar Corporation</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">FORUM Credit Union</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Star/Interactive</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">ES Designs</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">WebValence</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">GCSF, Incorporated</td></tr>
+
+	</tbody></table> 
+
+	
+
+		</td> <td width="25"> </td>
+
+		<td valign="top" width="45%"><table border="0" cellpadding="0" cellspacing="1" width="100%">
+
+<tbody><tr valign="top">
+
+<td></td>
+
+<td width="100%">Rome Sentinel Company</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">SCA Hygiene (Sweden)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">StudioIdea srl (Italy)</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Windstream Flight Systems, L.L.C.<br>
+
+</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Law Offices of Lawrence Taylor</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Bryan Consulting, Inc.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Storms WATP</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">BNA Inc.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Dennemeyer &amp; Co.</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">International News Media</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">eVectors</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">BlueLine Partners</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%">Tata AIG</td></tr>
+
+<tr valign="top">
+
+<td></td>
+
+<td width="100%"> <br>
+
+</td></tr></tbody></table></td></tr></tbody></table><br>
+
+<a name="government"></a><font size="4"><b>Government</b><br>
+
+	<br>
+
+</font>United States Court of Appeals-Second Circuit<br>Jefferson Laboratory<br>ABARE (Australia)<br>County of Spokane <br>City of Denver - Wastewater Management<br><br>
+
+</td></tr></tbody></table><p>
+
+
+
+<p>
+
+<p><a href="http://manila.userland.com/discuss/msgReader$847"></a><p>
+
+          </div>
+        <div id="footer">
+          <p><a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a><br />
+          <br />
+          Copyright 2026 <a href="http://www.userland.com/">UserLand Software</a><br>
+          <b>Membership:</b> <a href="http://login.userland.com/signUp">Join Now</a> : <a href="http://login.userland.com/">Login</a></p>
+          </div>
+        </td>
+      <td valign="top" width="30%" id="links">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="tagline" width="100%" valign="top">
+              Enterprise Class Website and Weblog Publishing System
+              </td>
+            <td valign="top" width="5">
+              <img src="rack1/images/ManilaWebsite/manilaNavTopBG.jpg" width="8" height="100" border="0" alt=""></td>
+            </tr>
+          </table>
+        <div class="linksPadding">
+          <div id="navcontainer">
+            <ul id="navlist">
+              <li><a href="index.html" class="navigatorLink">Manila Home</a></li><li><a href="getMoreWithManila.html" class="navigatorLink">Manila Features</a></li><li><a href="download.html" class="navigatorLink">Download Manila</a></li><li><a href="faq.html" class="navigatorLink">FAQ</a></li><li><a href="http://frontier.userland.com/userGuide" class="navigatorLink">User Guide</a></li><li><a href="discuss.html" class="navigatorLink">Discussion Forum</a></li><li><a href="support.html" class="navigatorLink">Support</a></li><li><a href="http://productnews.userland.com/newsItems/viewDepartment$Manila" class="navigatorLink">Manila News</a></li>
+              </ul>
+            </div>
+          Search Manila: 
+
+<form action="http://www.google.com/custom" method="get"><input maxLength="255" size="13" name="q"> <input type="submit" value="Search" name="sa"> <input type="hidden" value="AH:center;AWFID:901e54b48f490ab5;" name="cof"> <BR /><input type="hidden" CHECKED value="manila.userland.com" name="sitesearch"> </form>
+          <div id="calendar"><table align="center"><tr><td></td></tr></table></div><br></div>
+        </td>
+      </tr>
+    </table>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1446677-2";
+urchinTracker();
+</script>
+    </body>
+  </html>

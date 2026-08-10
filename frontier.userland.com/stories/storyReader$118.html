@@ -1,0 +1,726 @@
+<html>
+  <head><title>The UserTalk Language</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>The UserTalk Language</h2>
+                    <p>This chapter provides an overview of the UserTalk scripting language. <p>
+
+<b>Repetition, Decisions</b><p>
+
+UserTalk includes many language "structures" for repetition (looping) and decisions (branching). Each structure consists of one or more "blocks", i.e. a keyword line and one or more lines indented underneath (i.e. at a lower level). A keyword line contains one or more reserved words (such as "for" or "if") and usually user variables, data or expressions. <p>
+
+Note that these examples are just script fragments; they may assume that certain local variables have been defined or specific verbs exist earlier in the script (e.g. to open a file). As you review the examples, remember that most Frontier verbs follow the category.name format. Verbs will be covered in detail later in this chapter.<p>
+
+A <b>for</b> loop repeats a specified number of times, incrementing a variable each time. <p>
+
+<pre>
+for i = 1 to 5
+   msg (i)
+   clock.waitSeconds (1)
+</pre><p>
+
+A <b>for</b> loop can also iterate through every element of a list, assigning the loop variable to each element in turn. <p>
+
+<pre>
+for element in finderMenu.getSelectionList ()
+   dialog.alert (element)
+</pre><p>
+
+A <b>while</b> loop repeats as long as a certain condition is true. <p>
+
+<pre>
+while not file.endOfFile (f)
+   msg (file.readLine (f))
+</pre><p>
+
+A <b>fileloop</b> structure iterates through every item in a folder or on a disk (or even every disk), assigning the loop variable to each element in turn. <p>
+
+<pre>
+fileloop (f in path)
+   msg (file.fileFromPath (f))
+</pre><p>
+
+You can include a "depth" parameter in the fileloop statement, indicating the number of levels of sub-folders that are traversed: <p>
+
+<pre>
+fileloop (f in path, infinity) //visit all files at all levels
+   msg (file.fileFromPath (f))
+</pre><p>
+
+A <b>loop</b> structure repeats forever (sort of). To exit from a loop, use "break". Although a loop and break sometimes looks easier, many software experts recommend rewriting your script to use "while" or "for" instead of "loop". Frontier leaves the choice to you. <p>
+
+<pre>
+loop
+   msg (i)
+   i = i + 1
+   if i > 5
+      break
+</pre><p>
+
+An <b>if</b> decision structure executes the block of one or more indented lines if the expression is true. <p>
+
+<pre>
+if answer > 6
+   msg ("Big family!")
+</pre><p>
+
+An <b>if</b> structure may include an else block. It will be executed if the expression is false. <p>
+
+<pre>
+if answer > 6
+   msg ("Big family!")
+else
+   msg ("Not such a big family!")
+</pre><p>
+
+A <b>case</b> structure executes the block of code that corresponds to the value of the expression. The else block is optional. Note that more than one value (or expression) may lead to the same action. <p>
+
+<pre>
+case letter
+   "a"
+   "e"
+      msg ("Vowel")
+   "b"
+      msg ("Consonant")
+else
+   msg ("This example isn't very thorough.")
+</pre><p>
+
+Some languages include an <b>else if</b> extension to the standard <b>if</b> structure. Frontier's case statement can be used to create an equivalent. <p>
+
+<pre>
+case true
+   temperature &lt; minimum
+      dialog.alert ("Too cold.")
+   temperature &gt; maximum
+      dialog.alert ("Too hot.")
+else
+   dialog.notify ("Delicious porridge.")
+</pre><p>
+
+<b>Error Handling</b><p>
+
+The first way to handle errors is to avoid them! Frontier includes many verbs that can be used to check possible error-causing situations before the error arises. For example, before you call file.delete, you can call file.exists to ensure you are not attempting to delete a file that isn't there. <p>
+
+<pre>
+if file.exists (f)
+   file.delete (f)
+</pre><p>
+
+There are two sorts of errors that a running script may encounter: some verbs return "false" if they fail, others halt the script. For verbs that return true or false, the "if" statement is typically used to catch errors (often in conjunction with the "not" keyword). <p>
+
+<pre>
+if file.open (f)
+   theLine = file.readLine (f)
+</pre><p>
+
+In the previous example, the sole purpose of the "if" line was to check a certain condition -- it didn't perform any action (only the indented line peformed an action). <p>
+
+To handle errors that normally halt the script, UserTalk includes a <b>try</b> structure. <p>
+
+<pre>
+try
+   file.delete (f)
+</pre><p>
+
+The try block will trap the error and the script will continue (assuming there are additional statements after this small fragment). As with any other block structure in Frontier, a try block can contain multiple statements (lines). If any line causes an error, the remaining lines in the block will be skipped. A try block has an optional <b>else</b> block, providing code to execute when an error is encountered. The else block even has access to the error message, through a variable called "tryError". Sometimes you just want to display the error and continue. <p>
+
+<pre>
+try
+   file.delete (f)
+else
+   dialog.alert (tryError)
+</pre><p>
+
+Simple scripts or those used only occasionally may not need error-handling. When you create scripts that you use regularly -- or to share with others -- think about different ways the script could fail and use the techniques described in this section to anticipate and handle possible errors.<p>
+
+<b>Bundles</b><p>
+
+The ability to collapse sections of code to hide unnecessary detail is a key advantage of editing scripts as outlines. UserTalk's looping, branching and error-handling blocks all have an outline structure. Sometimes it's useful to group other lines together. Bundling a group of related lines can result in code that is more readable at a higher level than the individual lines would be. Sometimes it's a good idea to bundle lines that make up a multiple-line process whose details many or most readers of your script will not need to understand.<p>
+
+A <b>bundle</b> structure is used to group a series of lines into a single block. <p>
+
+<pre>
+bundle //create a SimpleText file
+   file.new (path)
+   file.setType (path, "TEXT")
+   file.setCreator (path, "ttxt")
+</pre><p>
+
+There are two ways to create a bundle. The first is to type the word "bundle" into your Frontier script and then indent the group of lines under this heading. (An easy way to indent those lines is to choose the "Demote" option from the Outliner menu.) The second is to position the cursor on the first line you wish to be part of the bundle and then choose "Bundle-ize" from the Script menu. You can undo a bundling operation by positioning the cursor on the heading where the "bundle" is defined or any line contained in the bundle and choosing the "De-Bundle" option from the Script menu.<p>
+
+<b>Variables</b><p>
+
+As with most programming or scripting languages, Frontier supports two types of variables: local and global. <b>Local variables</b> are those that occur temporarily within a script, local script or block and exist only within that context.<p>
+
+Although Frontier does not require that you specifically declare local variables, it's a very good idea and can save you hours of debugging that would otherwise be required to track certains kinds of errors. Declaring local variables is a good habit in general and particularly important in scripts that can be called from other UserTalk scripts.<p>
+
+A <b>local</b> structure is used to declare (define) one or more variables as local. A script may contain more than one local structure; all the variables are local to the block in which the declaration appears. (This context is often referred to as the "scope" of the variable.)<p>
+
+<pre>
+local
+   x
+   y
+   z
+</pre><p>
+
+You can also set the initial value of one or more variables within a local block, and include end-of-line comments: <p>
+
+<pre>
+local
+   x = 3
+   y = 4 //blah, blah, blah
+   z
+</pre><p>
+
+UserTalk often provides more than one way to accomplish the same result, accomodating different styles. With some extra punctuation, you can create locals all on one line: <p>
+
+<pre>
+local (x)
+</pre><p>
+
+Setting the initial value is also possible: <p>
+
+<pre>
+local (x = 3)
+</pre><p>
+
+Multiple variables are supported: <p>
+
+<pre>
+local (x, y)
+</pre><p>
+
+One or more variables can also include values: <p>
+
+<pre>
+local (x = 3, y = 4)
+</pre><p>
+
+Note that these alternate forms make "local" look somewhat like a verb; if you find that confusing, just use the indented form. Even if you choose one form for your own scripts, be sure to learn to recognize the other form as both are quite common.<p>
+
+<b>Global variables</b> are those that are permanently stored in the Frontier Object Database and have cell addresses there. Frontier's global variables are also "persistent," i.e. they retain their value even after the script finishes. The value is still there when you open Frontier again. These "persistent" variables are completely separate from scripts that use them, so their value is not altered or destroyed by changing and "compiling" a script. Because they live in a table in the Object Database, you can view and edit them on their own, independent of any script. Persistent global variables are a major benefit of Frontier and its Object Database.<p>
+
+<b>Frontier Verbs</b><p>
+
+Frontier's vocabulary consists of several hundred verbs. These verbs are identical to functions in conventional programming languages. Various computer languages call these elements by different names, including subroutines, procedures and handlers. We refer to them as verbs because they are most often used to direct Frontier or some other program with which Frontier is interacting to do something. Action is the province of verbs in human speech.<p>
+
+The most important verbs can be divided into 21 categories. (There are additional categories. Every verb is documented in <a href="http://docserver.userland.com/">DocServer</a>, described later in this chapter.)<p>
+
+<center>
+Table 4-1. Verbs Summary<p>
+
+<table border=0 cellpadding=8 cellspacing=0>
+<tr>
+	<td valign=top><b>Category</b></td>
+	<td valign=top><b>Uses, Comments and Notes</b></td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/basic/">basic</a></td>
+	<td valign=top>Handle numbers, datatypes, objects, etc.</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/clock/">clock</a></td>
+	<td valign=top>Set and get system clock values. Time-stamp documents. Pause execution.</td></tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/date/">date</a></td>
+	<td valign=top>Get and set date values.</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/dialog/">dialog</a></td>
+	<td valign=top>Display and return results from dialog boxes.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/editmenu/">editMenu</a></td>
+	<td valign=top>Emulate behavior of Frontier's Edit Menu, including fonts and styles</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/file/">file</a></td>
+	<td valign=top>All file operations, including copy, delete, move, create, and rename. Looking at file and folder contents, read and write text files, deal with volumes, parse path names, lock and unlock files, handle Macintosh aliases, etc.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/filemenu/">fileMenu</a></td>
+	<td valign=top>Emulate behavior of the Frontier File menu.</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/frontier/">Frontier</a></td>
+	<td valign=top>Turn agents on and off, make Frontier the active application, and get information about Frontier</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/kb/">kb</a></td>
+	<td valign=top>Determine if the Command, Control, Option, and/or Shift key is down.</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/launch/">launch</a></td>
+	<td valign=top>Open applications, control panels, documents, and code resources.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/menu/">menu</a></td>
+	<td valign=top>Manage and manipulate the Frontier menubar and menubar objects </td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/mouse/">mouse</a></td>
+	<td valign=top>Find out where the mouse is and if the button is being pressed.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/op/">op</a></td>
+	<td valign=top>Edit, navigate in, rearrange, expand, collapse, retrieve information from and otherwise manipulate Frontier outline objects.</td></tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/search/">search</a></td>
+	<td valign=top>Handle Frontier's internal find-and-replace operations</td></tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/speaker/">speaker</a></td>
+	<td valign=top>Define the sound the internal speaker will make and activate it.</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/string/">string</a></td>
+	<td valign=top>Manage and manipulate string objects, including fields, word and sentences.</td> </tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/sys/">system</a></td>
+	<td valign=top>Deal with external applications and find out what version of the Operating System is in use.</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/table/">table</a></td>
+	<td valign=top>Manipulate and interact with Frontier Object Database tables and their contents.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/target/">target</a></td>
+	<td valign=top>Determine the Frontier object that will receive the next action(s) taken in the environment.</td>
+</tr>
+<tr>
+	<td valign=top><a href="http://www.scripting.com/docserver/window/">window</a></td>
+	<td valign=top>Manage and manipulate Frontier windows.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top><a href="http://www.scripting.com/docserver/wp/">wp</a></td>
+	<td valign=top>Handle word processing objects and their contents, including setting properties, controlling the selection, formatting the appearance of text and changing its content.</td>
+</tr>
+</table>
+</center><p>
+
+As discussed earlier in the manual, the full name of a verb is composed of its category, followed by a period, followed by the name of the verb. (When you want to run the verb, you must include parentheses, and parameters if required.) For example, <a href="http://www.scripting.com/docserver/string/upper.html">string.upper</a> operates on a string, converting it to upper case. <p>
+
+<pre>
+allCaps = string.upper ("Hello world!")
+</pre><p>
+
+Every verb returns a value, either status (true or false to indicate success or failure) or some piece of information. Verbs can be "nested" one inside another, passing the value from the innermost script to the outer script: <p>
+
+<pre>
+dialog.alert (string.upper ("Hello world!"))
+</pre><p>
+
+In many cases, it's useful to know both the status (true or false) and one or more other pieces of information. For example, you might want to ask someone a question by presenting a dialog. If they cancel (status is false) your script will take one action, if they enter information, it will do something else. As with many programming languages, Frontier supports two kinds of parameters: <p>
+
+<ol>
+<li>passing a value (either a literal or the value of a variable or expression)<p>
+
+<li>passing an address or reference to a variable (including a local variable or a global stored in the Object Database)
+</ol><p>
+
+When it gets an address, the verb can directly modify the variable that exists at that address -- and is free to use the return value for status (true or false). The "@" operator converts a variable into an address.<p>
+
+<pre>
+if dialog.ask ("Who are you?", @scratchpad.who)
+   dialog.notify("You are " + scratchpad.who)
+else
+   msg ("user cancelled")
+</pre><p>
+
+Some verbs set multiple variables. For example, to get the position of a specific Frontier window: <p>
+
+<pre>
+window.getPosition ("examples", @horiz, @vert)
+</pre><p>
+
+If the "examples" window is not open, the verb will return false (and leave the horiz and vert variables unchanged). Note that horiz and vert should be declared as local variables prior to the above.<p>
+
+Whether a verb should return status or a value depends partly on how the verb is likely to be used, and partly on the preferences of the script writer. The advantage of returning a value is that the verb can be nested inside other verbs. If you prefer this approach, use it for scripts that you write. How? When there is only one key piece of information (in addition to status), simply return that information. If there is more than one key piece of information to return, create a list (or possibly a record) and return that. Since you can no longer return false to indicate lack of success, use: <p>
+
+<pre>
+scriptError ("optional error message here")
+</pre><p>
+
+The script that calls your script can trap the error in a "try" statement, preventing the script from halting.<p>
+
+<b>DocServer</b><p>
+
+DocServer is a website that documents every Frontier verb, operator and structure keyword (e.g. "if", "try").<p>
+
+You can find it here: <a href="http://www.scripting.com/docServer/">http://www.scripting.com/docServer/</a><p>
+
+Let's lookup the "dialog.ask" verb that was used in the previous section. Go to the DocServer home page (above). Then scroll down to Dialog, which is under Frontier Environment Verbs. Click on Dialog to see a list of all the verbs in that category. Now you're here:<p>
+
+<a href="http://www.scripting.com/docServer/dialog/default.html">http://www.scripting.com/docServer/dialog/default.html</a><p>
+
+Look for "dialog.ask" on that page in the list of verbs. Click on it, then you're here:<p>
+
+<a href="http://www.scripting.com/docServer/dialog/ask.html">http://www.scripting.com/docServer/dialog/ask.html</a><p>
+
+As you can see from the above URL, you can construct the URL for most verbs like this:<p>
+
+http://www.scripting.com/docServer/ + verb category + / + verb name + .html<p>
+
+Each DocServer verb page includes the verb Syntax, Parameters, a description of the Action, what the verb Returns, Errors if any, one or more Examples, plus Notes and See Also. The See Also items are links, so you can easily navigate to related verbs.<p>
+
+<b>Operators and special characters</b><p>
+
+UserTalk generally supports the same operators as most modern programming languages, plus a few extras. To accomodate a variety of preferences, Frontier has word equivalents for many of the symbols. For example, many script writers may prefer "equals" rather than "==" which is easily confused with the "=" assignment operator. Example:<p>
+
+<pre>
+if x equals 10
+   x = 0
+</pre><p>
+
+<center>
+Table 4-2. UserTalk Operators<p>
+
+<table border=0 cellpadding=8 cellspacing=0>
+<tr>
+	<td valign=top><b>Operator</b></td>
+	<td valign=top><b>Purpose</b></td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>=</td>
+	<td valign=top>Assignment</td>
+</tr>
+<tr>
+	<td valign=top>+</td>
+	<td valign=top>Add numeric values or concatenate (join) string and character values</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>-</td>
+	<td valign=top>Subtract numeric values or remove the first occurance of one string from another</td>
+</tr>
+<tr>
+	<td valign=top>*</td>
+	<td valign=top>Multiplication</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>/</td>
+	<td valign=top>Division (integer or real, depending on the datatypes)</td>
+</tr>
+<tr>
+	<td valign=top>%</td>
+	<td valign=top>Modulus (remainder of integer division)</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>==<br>equals</a></td>
+	<td valign=top>Test for equality </td>
+</tr>
+<tr>
+	<td valign=top>!=<br>notEquals</td>
+	<td valign=top>Test for inequality</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>&lt;<br>lessThan</td>
+	<td valign=top>Less-than comparison</td>
+</tr>
+<tr>
+	<td valign=top>&lt;=</td>
+	<td valign=top>Less-than-or-equal comparison</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>&gt;<br>greaterThan</td>
+	<td valign=top>Greater-than comparison</td>
+</tr>
+<tr>
+	<td valign=top>&gt;=</td>
+	<td valign=top>Greater-than-or-equal comparison</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>beginsWith</td>
+	<td valign=top>Compare one string to the beginning of another</td>
+</tr>
+<tr>
+	<td valign=top>contains</td>
+	<td valign=top>True if one string contains another</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>endsWith</td>
+	<td valign=top>Compare one string to the end of another</td>
+</tr>
+<tr>
+	<td valign=top>||<br>or</td>
+	<td valign=top>Logical OR</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>&&<br>and</td>
+	<td valign=top>Logical AND</td>
+</tr>
+<tr>
+	<td valign=top>!</td>
+	<td valign=top>Logical NOT</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>++</td>
+	<td valign=top>Increment</td>
+</tr>
+<tr>
+	<td valign=top>--</td>
+	<td valign=top>Decrement</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>@</td>
+	<td valign=top>Address-of</td>
+</tr>
+<tr>
+	<td valign=top>^</td>
+	<td valign=top>Dereference an address</td>
+</tr>
+</table>
+</center><p>
+
+Although they aren't operators, there are a few other characters that have a particular meaning in UserTalk.<p>
+
+<center>
+Table 4-3. Other Special Characters<p>
+
+<table border=0 cellpadding=8 cellspacing=0>
+<tr>
+	<td valign=top><b>Character</b></td>
+	<td valign=top><b>Purpose</b></td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>"abcdef"</td>
+	<td valign=top>Define a string (with straight quotes). The string may include curly quotes. To include a straight quote, precede with a backslash.</td>
+</tr>
+<tr>
+	<td valign=top>'a'</td>
+	<td valign=top>Define a character with single quotes. To include a single quote, precede with a backslash.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>'abcd'</td>
+	<td valign=top>Define a "string4." Some Mac OS functions require this type.</td>
+</tr>
+<tr>
+	<td valign=top>[...]</td>
+	<td valign=top>Evaluate a variable or expression. Also used for lists, records and the object model.</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>["..."]</td>
+	<td valign=top>Include an object database name that contains spaces or other reserved punctuation.</td>
+</tr>
+<tr>
+	<td valign=top></td>
+	<td valign=top>Treat the next character as a literal. (e.g. to include a quote in a quoted string)</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>t</td>
+	<td valign=top>Tab character (in a quoted string)</td>
+</tr>
+<tr>
+	<td valign=top>r</td>
+	<td valign=top>Return (cr) character (in a quoted string)</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>n</td>
+	<td valign=top>Linefeed (lf) or "newline" character (in a quoted string)</td>
+</tr>
+</table>
+</center><p>
+
+<b>Frontier Datatypes</b><p>
+
+UserTalk is a rich language that is capable of dealing with 28 different types of data. Many of these datatypes are useful only to advanced script writers. The primary datatypes are summarized below. Note that characters and strings support the full 255-character set.<p>
+
+<center>
+Table 4-4. Common UserTalk Datatypes<p>
+
+<table border=0 cellpadding=8 cellspacing=0>
+<tr>
+	<td valign=top><b>Datatype</b></td>
+	<td valign=top><b>Range of Legal Values</b></td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>addressType</td>
+	<td valign=top>Any Object Database cell or any non-existent cell in an existing table</td>
+</tr>
+<tr>
+	<td valign=top>booleanType</td>
+	<td valign=top>True or False</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>charType</td>
+	<td valign=top>Any character, enclosed in single quotes</td>
+</tr>
+<tr>
+	<td valign=top>dateType</td>
+	<td valign=top>Any legal system date value</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>directionType</td>
+	<td valign=top>up, down, left, right, flatup, flatdown, nodirection</td>
+</tr>
+<tr>
+	<td valign=top>intType</td>
+	<td valign=top>-32768 to 32767</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>longType</td>
+	<td valign=top>-2147483648 to 2147483647</td>
+</tr>
+<tr>
+	<td valign=top>menubarType</td>
+	<td valign=top>Any Frontier menubar object</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>outlineType</td>
+	<td valign=top>Any Frontier outline object</td>
+</tr>
+<tr>
+	<td valign=top>scriptType</td>
+	<td valign=top>Any Frontier script</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>stringType</td>
+	<td valign=top>One or more characters, enclosed in double quotes</td>
+</tr>
+<tr>
+	<td valign=top>string4Type</td>
+	<td valign=top>Exactly four characters, enclosed in single quotes</td>
+</tr>
+<tr bgcolor="#F5F5F5">
+	<td valign=top>tableType</td>
+	<td valign=top>Any Frontier Object Database table</td>
+</tr>
+<tr>
+	<td valign=top>wptextType</td>
+	<td valign=top>Any Frontier word processing text object</td>
+</tr>
+</table>
+</center>
+<p><a href="http://frontier.userland.com/discuss/msgReader$118"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

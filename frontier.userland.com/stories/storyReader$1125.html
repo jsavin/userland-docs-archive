@@ -1,0 +1,170 @@
+<html>
+  <head><title>XML Code Changes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>XML Code Changes</h2>
+                    <p>Here are the recent changes to system.verbs.builtins.xml. <p>
+
+<ul>
+<li>3/29/98; 10:48:19 AM by DW: In xml.compile, we understand &lt;i1>, &lt;float> and &lt;double>, collapsing one-element trees within these tags into a single object database cell with the string coerced to the indicated type. These types are also supported in xml.valToString.<p>
+
+<li>3/29/98; 5:53:49 AM by DW: Added xml.examples.bugShow that shows why we have to (now) use static tables for compiled XML. There's a small kernel bug that's in the way. Run the script in this table and read the comment for an explanation.<p>
+
+<li>3/27/98; 6:17:55 AM by DW: Two changes. There was a bug in xml.decompile, it would output namespace info for the opening tag in an element that belongs to a namespace, but it failed to add it to the closing tag.<p>
+
+Second change -- I added a new table, xml.testing. It runs all the examples thru the compiler and decompiler, and compares the result against a snapshot. This way, as we go forward we can be sure that the compiler doesn't break at least for the conditions we test for. Beefing up the examples will make the process more sure, but they're already fairly beefy.<p>
+
+<li>3/25/98; 4:02:59 AM by DW: xml.decompile can now handle structures with namespace references. Also softened xml.compile -- if a namespace isn't defined in a &lt;?xml:namespace> tag, we pass thru the reference as a literal.<p>
+
+<li>3/25/98; 3:50:09 AM by DW: xml.decompile can now handle elements that aren't serialized.<p>
+
+<li>3/24/98; 2:38:31 PM by DW: xml.compile now handles namespaces. See examples.namespaces to see how they work.<p>
+
+<li>3/24/98; 7:54:56 AM by DW: xml.compile handles tags of the form &lt;bases count="4"/>.<p>
+
+Caveat: I encountered a Frontier crash when viewing an odb cell that had the result of &lt;adr href="http://www.sfgiants.com"/>. However, even though Frontier crashes when viewing it, the value is in the database, and work can continue.<p>
+
+<li>3/23/98; 5:19:58 PM by DW: Two new verbs, xml.addTable and xml.addValue. A sample script in examples.tableBuilder, creates an XML structure listing the contents of the Windows Programs folder; easily modified to produce a map for any other folder.<p>
+
+<li>3/23/98; 4:25:19 PM by DW: When xml.compile encounters an item contained within &lt;string>, &lt;boolean>, &lt;i4> or &lt;i2>, it does the type conversion, eliminating a level of table structure, and creating an object of type string, boolean, long, or short in the odb. xml.decompile had the inverse of this functionality in the first release. See the XML-data <a href=" http://www.microsoft.com/standards/xml/xmldata.htm#ComplexTypes">spec</a> for other types we need to handle.<p>
+
+<li>3/23/98; 3:20:42 PM by DW: xml.decompile, if a value is empty, generate an empty tag, &lt;anEmptySpace/>.<p>
+
+<li>3/23/98; 2:58:43 PM by DW: xml.compile handles the short version of empty items, &lt;thisIsMoreFrugal/>.<p>
+
+<li>3/23/98; 12:58:13 PM by DW: xml.compile now handles empty values, as in &lt;reserved>&lt;/reserved>.
+</ul>
+<p><a href="http://frontier.userland.com/discuss/msgReader$1125"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, March 24, 1998 at 8:51:59 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

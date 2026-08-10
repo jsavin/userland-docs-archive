@@ -1,0 +1,266 @@
+<html>
+  <head><title>Chuck Has Doubts</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Chuck Has Doubts</h2>
+                    <p><i>5/4/98</i><p>
+
+The discussion on the Frontier-XML list has turned to pragmatic areas. <p>
+
+Chris Heilman is building an application, asked obvious implementor questions, and Chuck Shotton had an answer that rings true to me, but also is surprising.<p>
+
+Chris said: "XML is supposed to provide a way to present data that can be
+interpreted in different ways - by different applications, according to encoded semantic rules, (the names of the XML tags, as provided by the DTD) right?"<p>
+
+From there Chris's questions basically came down to this -- thru a DTD I know what the syntactic elements are in a document, but how do I know what they mean?<p>
+
+<b>Chuck wonders too</b><p>
+
+This is XML's biggest failing and is really where it will
+fall down as a standard. It is actually less semantically rich than HTML
+precisely because the tags are defined in a DTD. All a DTD does is capture
+syntax. Semantics are totally undefined in XML, which is why a lot of the
+hype surrounding it is just that, hype. At least HTML imposes a standard
+set of interpretations for the tags it specifies.<p>
+
+To deliver on any meaningful functionality, there will have to be some
+standard taxonomies made up for the XML name space as well as a raft of
+standards documents that describe the semantics behind all the custom XML
+tags. <p>
+
+For instance, say I have an XML document with a DTD that specifies a
+tag called "name". You have a different document and DTD with a tag called
+"name". There is absolutely no guarantee that there is any semantic overlap
+at all between the two tags called "name". Mine might be a periodic table
+of elements with the chemical symbol and its *name*. Yours might be an
+address book where *name* is a person's last name. Hardly much use in
+either of us trying to import the other's data, even though the tags are
+named the same thing.<p>
+
+It's not a very bold prediction to say that XML will succeed or fail on the
+quality of and rapidity with which these taxonomies are developed and
+standardized. I hate to say it, but outside of very specific problem
+domains like RPC mechanisms with strongly typed data and very precise
+semantics, XML is almost predestined to follow in the path of all the other
+"standard" data models that have preceded it. None of them were successful
+and I can tell you that several (particularly in the medical field where
+taxonomies are easy to derive, i.e., HL7) were worked on literally for
+decades with millions of dollars poured into the standards process and they
+are still pretty much unusable.<p>
+
+I don't want to sound like a wet blanket, but it's highly unlikely that the
+industry as a whole will be able to come up with useful, cross-domain
+semantics for XML keywords. A perfect analogy is Apple's attempt to create
+a standard object model for AppleEvents. You just cannot accomodate the
+range of features and data requirements that commercial applications have
+and still end up with a usable standard. Apple adopted an approach that
+said everything was a document and all the objects you manipulate are
+document-oriented. Didn't make a lot of sense when you were trying to
+implement a Telnet client or a stock market analysis program or a video
+game. Their object model only worked for word processors, drawing tools,
+and spreadsheets.<p>
+
+The same problem is going to confront XML. The unfortunate thing is that
+people will choose to reinvent the taxonomy wheel again, ignoring all the
+lessons learned from Apple, OpenDoc, and all the other aborted industry
+attempts at standard semantic representations. Don't hold your breath for
+cross-application data interoperability with XML. It's a panacea that you
+won't ever see, IMO. Certain specific application domains may achieve a
+high degree of interoperability in vertical problem spaces, but there
+won't/can't be a universal standard.<p>
+
+It's a problem of herding cats with respect to getting all the industry
+players to actually come up with a workable semantics standard for XML.
+It's a physical impossibility given the nature of the marketplace.<p>
+
+Interchange formats are in direct opposition with market control.
+Basically, if your users can use my product's data, then they can use your
+tool instead of mine, too. And we can't have that. So we either have to
+own/control the standard, or choose not to rely on a standard. Anything
+else gives you a piece of my market.<p>
+
+It sounds pessimistic, and I wish it didn't. But I'm willing to bet that it
+plays out this way in the market. XML as a generic data interchange format
+is just as dead in the long run as SGML or HL7 or DIF or DCA or any number
+of other interoperability standards that have come and gone. Oh sure, there
+are a few products that support those standards, but you have to admit that
+no one uses them as a primary data format with any regularity. Nor do they
+form the underpinnings of much, if any, commercial software.<p>
+
+XML will find its place in RPCs, database import/export, web authoring, and
+a few other vertical applications. But without a miracle of industry
+organization, it'll never provide ubiquitous data interoperability because
+of the magnitude of the effort required to document and define its
+semantics in a way that the entire industry can use it.<p>
+
+<a href="mailto:cshotton@biap.com">cshotton@biap.com</a><br><p>
+
+<b>Chris Heilman responds</b><p>
+
+Chuck, thanks for your words of wisdom, all your points are
+granted. I'd like to set the wet blanket to one side, though.<p>
+
+The "industry as a whole" needn't produce a "ubiquitous standard"
+for all applications to use as their native format.<p>
+
+What I want is simpler.<p>
+
+I want to use XML as a data translating device. So my data appears
+to fit in with the structure of someone else's application. It
+doesn't even have to be a perfect fit. All I need for this is a
+locus of namespace overlap.<p>
+
+Here's what I did (in response to your example): Export the data
+from my odb based periodic table and paste it into a Palm
+Pilot's address book. (XML would have made this part easy.)<p>
+
+It is so cool! There is now a *searchable* periodic table in
+the Pilot, except that the names of all the properties are
+wrong (for example 'density' is now called 'Company',
+but *Name* is the name.)<p>
+
+If the Pilot had a DTD for it's address book, it could be
+completely taken over; renamed at least.<p>
+
+XML, as it stands may not be up to this task, but it has a good start.
+The concept of a detachable definition, the dtd, means that
+different applications can look at the same data differently.<p>
+
+I will continue to experiment, but with a refined hypothesis:
+Can XML make my data look similar to a client's data?<p>
+
+<a href="mailto:heilman@pc.maricopa.edu">heilman@pc.maricopa.edu</a>
+<p><a href="http://frontier.userland.com/discuss/msgReader$1093"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, May 4, 1998 at 6:29:37 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

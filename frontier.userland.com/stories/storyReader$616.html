@@ -1,0 +1,159 @@
+<html>
+  <head><title>Introducing mainResponder</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Introducing mainResponder</h2>
+                    <p><p><b>Overview</b>
+<p>In Frontier 5.0 (January 1998) we laid strong foundations in HTTP and XML. Frontier became cross-platform, with versions for Windows and Macintosh OS. And for the first time Frontier could manage dynamic sites, where rendering happened as pages are served.
+<p>The goal of Frontier 6.0 was to complete the dynamic server, building in common features that benefit all sites, with an eye towards creating dynamic writing environments for people who work collaboratively on the web.
+<p>As Frontier 6 progresses, thru 6.0.x and 6.1, the writing environment will build out and the server functionality will be improved.
+<p><b>mainResponder</b>
+<p>When you think about the server side of Frontier 6, which is where most of the work in the 6.0 release went, think in terms of mainResponder.
+<p>As its name implies, it's the main one. It does the most. We wanted a single responder that did <i>everything</i>, so we could get the details out of the way, details like membership, preferences, storage, discussion groups, virtual domains, subscriptions, a search engine, calendars, cookies, logging, news sites, file uploads. And we wanted to get to know the people who use our site. Preferences and the discussion group make that possible.
+<p>We wanted to be able to edit web pages in a web browser. We wanted an Edit this Page button so the author of a document could make changes without having to memorize two addresses, one on the web, and the other in the content management system. We wanted the content to come to you, instead of you having to find the content. 
+<p>Frontier 6, thru mainResponder, does all this.Now we can be fully creative without having to reinvent the wheel every time we want to put up a new site.
+<p><b>Goals</b>
+<p><b>Compatibility</b>. While we went for maxium power and performance in Frontier 6, our overriding goal was full  backward compatibility with websites built and managed with Frontier 5. Our goal was to leverage all that you learned about website management with Frontier into a new environment, the fully dynamic website. Further, mainResponder is just a responder, like any other responder you may already be using. It fully plugs into the server-side responder framework that was defined in Frontier 5. Again, our overriding goal was to be fully compatible with what came before.
+<p><b>Dynamic sites</b>. You may just want to use the dynamic features for testing your websites locally before uploading them to your server to be presented as a static site. Even in this mode, the dynamic features offer a productivity boost for Frontier-based web developers because you get such quick turnaround on your changes. And we are also excited about the idea of web content management applications that run privately on your system. We're already at work on applications of this new idea, as are other Frontier developers.
+<p><b>Control</b>. Another key goal for Frontier 6 was to give the system manager full control over the server. There are security features everywhere conceivable, and a new core table, user.databases, that makes it clear what code is executing and what files can be opened on your server. Logging is implemented at the core of Frontier 6, another key system manager control feature.
+<p><b>A literate outliner</b>. In order to have the foundation for a multi-user writing environment, we needed to improve the core text editor in Frontier, its outliner. The outliner has been improved in a very substantial way, headlines in Frontier 6 have virtually unlimited length, and as a result you can use the outliner to write much more than scripts, templates and specifications. The combination of structure and text editing in one window is uniquely suited to writing for the web, where structured HTML and XML tags can be intermixed with prose. The web is a structured text environment. Frontier 6 is the first software to fully tap this simple idea.
+<p><b>Where we're going.. </b>
+<p>Having laid a strong foundation in HTTP and XML in earlier versions, and having Frontier running on Windows as well as the Mac, the next thing to do was to create the server environment we wanted to work in. That is Frontier 6. 
+<p>As we go forward, we'll build out the workstation, making it a great writing environment that completely taps the potential of a medium we love and understand, the worldwide web. And of course the writing environment will totally plug into the server environment, thru open standards, of course.
+<p><b>More info</b>
+<p>Here's the <a href="storyReader$1003.html">page</a> with links to full docs for mainResponder.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$616"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, June 22, 1999 at 11:54:19 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

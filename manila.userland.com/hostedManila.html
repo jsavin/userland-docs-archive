@@ -1,0 +1,477 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/1999/REC-html401-19991224/loose.dtd">
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <title>Manila: Hosted Manila</title>
+    <style type="text/css">
+  /* General --------------------------------------------- */
+    body {
+      background-color: #FFF;
+      background-image: url(rack1/images/ManilaWebsite/manilaBodyBG.jpg);
+      background-position: top left;
+      background-repeat: repeat-y;
+      color:#000;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      font-size:12px;
+      line-height:140%;
+      margin:0px 0px 0px 0px;
+      }
+    A {
+      text-decoration: underline;
+      } 
+    A:link {
+      color: #932104;
+      } 
+    A:visited {
+      color: #CD3201; 
+      } 
+    A:active {
+      color: #920011;
+      } 
+    A:hover {
+      color: #FFF;
+      background:#000;
+      }
+  /* Banner --------------------------------------------- */
+    #banner {
+      background-color: #FFF;
+      background-image: url(rack1/images/ManilaWebsite/manilaBannerRight.jpg);
+      background-position: top right;
+      background-repeat: no-repeat;
+      color: #000;
+      margin: 0;
+      padding-top: 60px;
+      padding-right: 100px;
+      padding-bottom: 24px;
+      padding-left: 10px;
+      }
+    #banner h1 {
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      font-size: 40px;
+      font-weight: bold;
+      letter-spacing: -0.1em;
+      }
+    #banner a {
+      background:transparent;
+      color: #000;
+      text-decoration:none;
+      }
+    #banner a:hover {
+      background:#FFF;
+      color: #000;
+      text-decoration:none;
+      }
+    .tagline {
+      color:#FFF;
+      font-size:13px;
+      text-shadow: 2px 2px 3px #000;
+      text-align:center;
+      font-style: italic;
+      padding: 26px 15px 0px 45px;
+      background: #932104 url(rack1/images/ManilaWebsite/manilaNavTop.jpg) top left no-repeat;
+      }
+  /* NewsItems --------------------------------------------- */
+    .newsItemTitle {
+      font-size:16px;
+      font-weight:bold;
+      padding:5px 0px 5px 0px;
+      margin:0px;
+      }
+    .newsItemDesc {
+      padding: 5px 0px 15px 0px;
+      margin-bottom:25px;
+      }
+    .newsItemFooter {
+      text-align:right;
+      font-size:10px;
+      }
+  /* Navigation--------------------------------------------- */
+    #links {
+      background:#CD3201 url(rack1/images/ManilaWebsite/manilaNavBG.jpg) top left repeat-y;
+      color:#FFF;
+      padding-bottom:90px;
+      }
+    #links a:link , #links a:visited{
+      color:#6DA8B3;
+      }
+    .linksPadding {
+      padding: 3px 30px 3px 30px;
+      }
+    #navcontainer { width: 100%; }
+    #navcontainer ul {
+      margin-left: 0;
+      padding-left: 0;
+      list-style-type: none;
+      font-family: Arial, Helvetica, sans-serif;
+      }
+    #navcontainer a {
+      display: block;
+      padding: 4px 9px 4px 9px;
+      width: 100%;
+      border-bottom: 1px solid #DE724A;
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      }
+    #navcontainer a:link, #navlist a:visited {
+      color: #FFF;
+      text-decoration: none;
+      }
+    #navcontainer a:hover {
+      background:#B32A00;
+      text-shadow: 2px 2px 3px #551302;
+      color: #FFF;
+      }
+    #navlist a:link#current {
+      text-shadow: 2px 2px 3px #551302;
+      background:#932104;
+      color:#FFF;
+      }
+  /* Main Column--------------------------------------------- */
+    #content {
+      margin-top: 0;
+      padding-top: 0;
+      padding-right: 18px;
+      padding-bottom: 0;
+      padding-left: 18px;
+      }
+    .title {
+      font-size: 20px; 
+      line-height:150%;
+      font-weight:bold; 
+      }
+    .date {
+      font-size:12px;
+      font-weight:bold;
+      text-align:left;
+      line-height:120%;
+      padding:3px 5px 4px 3px;
+      margin-top:10px;
+      margin-bottom:22px;
+      background:#A9B5C9;
+      color:#2B4575;
+      border-bottom:1px solid #2B4575;
+      border-left:1px solid #2B4575;
+      }
+    #footer{
+      font-size:10px;
+      line-height:130%;
+      font-weight:normal;
+      padding-top:10px; 
+      padding-right: 36px;
+      padding-bottom: 0;
+      padding-left: 36px;
+      margin-top:26px; 
+      border-top:1px solid #A9B5C9;
+      }
+  /* Calendar--------------------------------------------- */
+    #calendar td {
+      padding:0px;
+      color:#FFF;
+      text-align:center;
+      font-size:12px;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      line-height:140%;
+      }
+    #calendar a {
+      font-weight:bold;
+      color:#3DA8B3;
+      }
+    .hCalendarMonthYearRow, .dCalendarMonthYearRow {
+      font-size:12px;
+      font-weight:bold;
+      text-align:left;
+      }
+    .hCalendarDayNameRow, .dCalendarDayNameRow {
+      font-weight:bold;
+      }
+    .hCalendarDayRow, .dCalendarDayRow {
+      font-weight:normal;
+      }
+    .hCalendarDayLinked, .dCalendarDayLinked {
+      background-color: #C95058;
+      }
+    .hCalendarDayCurrent, .dCalendarDayCurrent {
+      background-color: #C7929E;
+      }
+  /* Discussion--------------------------------------------- */
+    .dlHeader{
+      padding:4px;
+      }
+    .dlCountReadsTitle, .dlSubjectTitle, .dlCountMessagesTitle, .dlPostedTitle, .dlMessageLinkTitle, .dlAuthorTitle {
+      padding:4px;
+      }
+    .dlSubject, .dlCountMessages,.dlPosted, .dlCountReads, .dlAuthor, .dlMessageLink {
+      padding:4px;
+      }
+    .discussHeader {
+      font-weight:normal;
+      line-height:120%;  
+      }
+    .discussResponceList {
+      padding:10px 10px 10px 10px;  
+      margin-top:10px;
+      border-top:1px dotted #999;  
+      }
+  /* Misc--------------------------------------------- */
+    hr {
+      background:#A9B5C9;
+      border-top:0px solid #A9B5C9;
+      border-bottom:0px solid #A9B5C9;
+      border-left:0px solid #A9B5C9;
+      border-right:0px solid #A9B5C9;
+      height:1px;
+      }
+    td {
+      font-size:12px;
+      font-family:Geneva, Arial, Helvetica, san-serif;
+      color:#000;
+      }
+  /* Feature List */
+    .featureList {
+      margin: 0;
+      padding-top: 0;
+      padding-right: 0;
+      padding-bottom: 0;
+      padding-left: 1em;
+      }
+    .featureList ul {
+      margin-left: 0;
+      padding-left: 0;
+      }
+  /* rssBoxes */
+    .rssBox {
+      background: #DAE6F0;
+      border-color: #29636C;
+      border-width: 1px;
+      border-style: solid;
+      color: #29636C;
+      margin-bottom: 4px;
+      }
+    .rssBoxHeader {
+      color:#FFFFFF;
+      background: #29636C;
+      border-bottom-color: #000000;
+      border-bottom-style: solid;
+      border-bottom-width: 6px;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      }
+    .rssBoxHeader a {
+      color:#FFFFFF;
+      background: #29636C;
+      text-decoration: none;
+      }
+    .rssBoxHeader a:hover {
+      text-decoration: underline;
+      }
+    .rssBoxHeader h3 {
+      margin-top: 0;
+      margin-right: 12px;
+      margin-bottom: 0;
+      margin-left: 6px;
+      }
+    .rssBoxHeader p {
+      margin-top: 6px;
+      margin-right: 12px;
+      margin-bottom: 6px;
+      margin-left: 12px;
+      }
+    .rssBoxByline {
+      font-size: 12px;
+      }
+    .rssBoxTimeString {
+      font-size: 10px;
+      margin-bottom: 12px;
+      }
+    .rssBoxBody {
+      color:#000000;
+      background: #DAE6F0;
+      }
+    .rssBoxBody a {
+      text-decoration:none;
+      }
+    .rssBoxBody a:hover {
+      text-decoration:none;
+      }
+    .rssBoxItem {
+      color:#000000;
+      background: #DAE6F0;
+      margin: 12px;
+      }
+      /* RSS Sidebar */
+      .rssSidebar {
+      padding: 4px 9px 4px 9px;
+      margin-bottom: 9px;
+      }
+    #rssSideBarBox {
+      color:#6DA8B3;
+      background-color: transparent;
+      font-family:'Trebuchet MS',verdana, arial, sans-serif;
+      }
+    #rssSideBarBox a {
+      text-decoration: none;
+      }
+    #rssSideBarBox a:link {
+      color: #FFFFFF;
+      background-color: transparent;
+      } 
+    #rssSideBarBox a:visited {
+      color: #CCCCCC; 
+      background-color: transparent;
+      } 
+    #rssSideBarBox a:active {
+      color: #920011;
+      background-color: transparent;
+      } 
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style>
+
+    
+<link rel="alternate" type="application/rss+xml" title="RSS" href="xml/rss.xml">
+<link rel="icon" href="images/UserLand/urlIcon.gif" type="image/ico">
+    <link rel="icon" href="images/UserLand/urlIcon.gif" type="image/ico">
+    <meta http-equiv="Expires" content="Mon, 01 Jan 1990 01:00:00 GMT">
+    <meta name="generator" content="UserLand Frontier 9.0.1">
+    </head>
+  <body>
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" style="background:#333 url(images/UserLand/ulLogoTopBG.gif) top left repeat-x;padding:0px;font-size:12px;font-family:Geneva, Arial, Helvetica, san-serif;">
+
+	<tr>
+
+		<td valign="top" width="145" nowrap>
+
+			<a href="http://www.UserLand.com"><img src="images/UserLand/ulLogoTop.gif" width="145" height="36" border="0" alt="UserLand Software"></a>
+
+			</td>
+
+		<td align="right" width="100%" style="padding:0px 15px 0px 0px;text-shadow: 2px 2px 3px #000;color:#FFF;" nowrap>
+
+			<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://www.userland.com/">Home</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="index.html">Manila</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://radio.userland.com/">Radio</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://www.userland.com/support/">Support</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a style="color:#FFF;font-weight:bold;text-decoration: none;" href="http://productnews.userland.com/">News</a>
+
+			</td>
+
+		</tr>
+
+	</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" width="10">
+        <img src="rack1/images/ManilaWebsite/manilaBannerleft.jpg" width="16" height="91" border="0" alt="">
+        </td>
+      <td valign="top" width="70%">
+        <h1 id="banner">
+          <a href="index.html" style="font-family:'Trebuchet MS',verdana, arial, sans-serif;color:#000;font-size:37px;font-weight:bold;">Manila</a><br />
+          </h1>
+        <div id="content">
+          <div></div>
+          <h2 class="title">Hosted Manila</h2>
+          
+<p>UserLand Software now offers <strong>Hosted Manila</strong>, a hosted, on-demand, software as a service version of our popular Manila web publishing and weblogging software application.  Now anyone can easily build and maintain a high-quality custom website without the need to learn HTML or complex Internet protocols.  Click <a href="hostedManilaPricing.html">here</a> for pricing information.</p>
+Hosted Manila is designed to meet the needs of:
+<ol><li>People wanting to use Manila but seeking a less expensive option to purchasing a full-powered and unlimited license
+<li>Users looking to deploy one or more <a href="editThisPage.html">websites that anyone can edit</a>
+<li>Smaller organizations that lack the resources to deploy and maintain their own web server 
+<li>Organizations for whom a hosted solution will prove less expensive than licensing and supporting a local Manila system
+<li>Customers that want to quickly deploy a Manila solution either on a test basis or to meet a project deadline</ol><p>
+
+UserLand's hosting solutions are flexible and completely customizable.  All hosting packages include the option to have your website hosted at your own domain via an easy-to-execute virtual domain hosting solution that we will help you to setup.  If your situation does not require a custom domain, then please consider trying ManilaSites, <b>UserLand's $99/year website/weblog hosting solution</b>.  <a href="http://www.manilasites.com/">Click here</a> to visit ManilaSites and create your own website for free 30 day trial period.<p>
+
+<b>The Advantages of Manila and More</b><p>
+
+Hosted Manila is available with all the <a href="features.html">features and functionality of regular Manila</a>.  The major difference is that Hosted Manila is served from our high-performance web servers instead of your own.  For many users, Hosted Manila will provide compelling advantages.  First, Hosted Manila users immediately and automatically benefit from all of the software updates and upgrades as they are released by UserLand.  Second, Hosted Manila relieves users from all of the costs and responsibilities of obtaining, installing and maintaining their own web servers. Third, Hosted Manila users have access to Expert Manila support and assistance making it easy for (i) new users get started with Manila, (ii) for existing users to make modifications and upgrades to their websites and (iii) for anyone to receive expert on-call assistance with troubleshooting problems when and if they arise.<p>
+
+<ul><li>No software to download
+<li>No server to install and maintain
+<li>No need to provide for a 24/7 connection to the Internet
+<li>No need to learn complicated HTML or remote hosting terms, procedures and protocols
+<li>No more dependence on your IT staff to make even simple changes to your website</ul><p>
+
+Because Hosted Manila can be delivered on a pay-as-you-go basis, UserLand can offer the service starting at prices lower than those charged for the software alone.  With custom hosted website packages <a href="hostedManilaPricing.html">starting as low as $299 per year</a>, it is now possible for anyone to create a high-impact, low-cost website with all the advantages and ease-of-use that has made Manila famous around the world. <p>
+
+Because Manila is used and managed via a web browser interface, anyone that you have assigned editorial permission can access and edit your Hosted Manila site from any location.  Hosted Manila is a pay as you go service that allows UserLand customers to tap into the virtually unlimited potential of Manila services.  As your organization grows and your demands increase, Hosted Manila will grow with you adding capacity to meet your needs.  Whether your need is one very large website or a community of hundreds of weblogs, our staff is ready to provide you with a turnkey website solution.<p>
+
+<b>Should You Consider Hosted Manila?</b><p>
+
+One of the great advantages of Manila as a web publishing and weblogging application is its extreme ease-of-use.  Virtually anyone can use Manila to create and edit web pages, weblogs or entire websites.  Still, it remains true that setting up and maintaining a dedicated web server requires technical expertise and resources not always available to individuals and organizations. <p>
+
+With Hosted Manila, the ease of use of having a web publishing application that requires no technical support is extended to having a web server infrastructure that requires no dedicated IT support staff.  By removing the burden of installing and running Manila on your own servers, we hope to create an opportunity for individuals and organizations with smaller budgets and fewer in-house technical resources to take control over their web presence by creating and maintaining their web content with Manila. <p>
+
+For many organizations, using Hosted Manila will make very good economic sense.  With Hosted Manila, there is no need to purchase or allocate your own server to run the application, you will not need to provide for 24x7 connectivity to the Internet and your IT staff will be relieved of the tasks of installing and maintaining the software.  As a hosted customer, you will also receive the benefits of all updates as soon as they are released.  Every customer's situation will vary, but Salesforce.com has been very successful in demonstrating the advantages and <a href="http://www.salesforce.com/us/products/tco.jsp">possible cost savings</a> of licensing software as a service.  <p>
+
+Hosted Manila is an option for many groups that want to implement a website or weblog solution quickly.  At any time, users of Hosted Manila can transition their service to their own dedicated server running an independently licensed Manila application. <p>
+
+<b>Hosting by UserLand</b> <p>
+
+UserLand Software is the developer and owner of the Manila software application.  We are constantly improving the product, expanding the feature set and upgrading Manila's reliability.  All of UserLand's own systems run on Manila and Frontier and our staff has more experience than anyone in running high-performance Manila websites.  In addition, UserLand maintains a dedicated customer support desk and professional services group to answer questions and provide support to our customers.  <p>
+
+Hosted Manila customers also gain easy access to UserLand's Expert Manila service.  With Expert Manila, UserLand's expert web administrators can directly assist site owners with setting up and making periodic changes to their websites.  Because Hosted Manila sites reside on UserLand's servers, our technicians can easily access and make design or content changes for website owners and assist with trouble-shooting whenever the situation requires.  New Manila users and those less technically inclined will be amazed to see how quickly and inexpensively our Expert Manila technicians can manipulate Manila websites and deliver exactly the solution requested. <p>
+
+<b>Pricing</b><p>
+
+Pricing for Hosted Manila services depends entirely on the end-user's requirements.  Basic system packages for websites or weblogs requiring no setup assistance or professional services include: <p>
+
+<ul><li>$99 per year for a single <a href="http://www.manilasites.com/">ManilaSite</a> subdomain website or weblog (<i>e.g.</i> www.manilasites.com/yoursitename)
+<li>$299 per year for a Hosted Manila Small Business Edition website and discussion group
+<li>$499 per year for Hosted Manila Enterprise Edition website and discussion group
+<li>$1099 and up per year for Virtual Manila Server - your own full-powered, hosted Manila application permitting the creation of very large multidomain websites and/or a community of hundreds of weblogs</ul><p>
+
+<a href="hostedManilaPricing.html">Click here</a> to read more about our standard Hosted Manila packages.  If you would like to discuss your Manila hosting needs, please begin by filling out and returning <a href="contactUs.html">this form</a>.<p>
+
+<p><a href="http://manila.userland.com/discuss/msgReader$381"></a><p>
+
+          </div>
+        <div id="footer">
+          <p><a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a><br />
+          <br />
+          Copyright 2026 <a href="http://www.userland.com/">UserLand Software</a><br>
+          <b>Membership:</b> <a href="http://login.userland.com/signUp">Join Now</a> : <a href="http://login.userland.com/">Login</a></p>
+          </div>
+        </td>
+      <td valign="top" width="30%" id="links">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td class="tagline" width="100%" valign="top">
+              Enterprise Class Website and Weblog Publishing System
+              </td>
+            <td valign="top" width="5">
+              <img src="rack1/images/ManilaWebsite/manilaNavTopBG.jpg" width="8" height="100" border="0" alt=""></td>
+            </tr>
+          </table>
+        <div class="linksPadding">
+          <div id="navcontainer">
+            <ul id="navlist">
+              <li><a href="index.html" class="navigatorLink">Manila Home</a></li><li><a href="getMoreWithManila.html" class="navigatorLink">Manila Features</a></li><li><a href="download.html" class="navigatorLink">Download Manila</a></li><li><a href="faq.html" class="navigatorLink">FAQ</a></li><li><a href="http://frontier.userland.com/userGuide" class="navigatorLink">User Guide</a></li><li><a href="discuss.html" class="navigatorLink">Discussion Forum</a></li><li><a href="support.html" class="navigatorLink">Support</a></li><li><a href="http://productnews.userland.com/newsItems/viewDepartment$Manila" class="navigatorLink">Manila News</a></li>
+              </ul>
+            </div>
+          Search Manila: 
+
+<form action="http://www.google.com/custom" method="get"><input maxLength="255" size="13" name="q"> <input type="submit" value="Search" name="sa"> <input type="hidden" value="AH:center;AWFID:901e54b48f490ab5;" name="cof"> <BR /><input type="hidden" CHECKED value="manila.userland.com" name="sitesearch"> </form>
+          <div id="calendar"><table align="center"><tr><td></td></tr></table></div><br></div>
+        </td>
+      </tr>
+    </table>
+<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+</script>
+<script type="text/javascript">
+_uacct = "UA-1446677-2";
+urchinTracker();
+</script>
+    </body>
+  </html>

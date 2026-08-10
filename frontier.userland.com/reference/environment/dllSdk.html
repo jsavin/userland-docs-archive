@@ -1,0 +1,297 @@
+<html>
+  <head><title>Writing Frontier DLLs</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="twoClickSearchingViaUserCallbacks.html" title="Two Click Searching Via User Callbacks">Prev</a> | <a href="userTalkGrammar.html" title="UserTalk Grammar">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">environment</a></font></td></tr></table></p>
+                    <h2>Writing Frontier DLLs</h2>
+                    <p><p><b>Note</b>
+<p>This page needs updating: it describes the DLL interface as of Frontier 5.0. Changes since then include additions to the interface and support for Macintosh DLLs. Nevertheless, much of the information on this page is still very useful. <i>PBS 5/10/99</i>
+<p><b>Download</b>
+<p>Download the Frontier External DLL SDK:
+<p><a href="http://www.scripting.com/downloads/ExtDLL.zip">http://www.scripting.com/downloads/ExtDLL.zip</a>
+<p><b>How to call DLLs from scripts</b>
+<p>Scripts call DLLs with the dll.call verb.
+<p>Syntax:
+<p><code>dll.call (pathToDLL, procedureName, param1, param2,... param16)</code>
+<p>The pathToDLL parameter is a string or filespec specifying the location on disk of the DLL file.
+<p>The procedureName parameter is a string specifying the exported procedure in the DLL that the script would like to call. This name is case sensitive.
+<p>The param1, param2, etc. parameters is zero or more (maximum is 16) parameters to be passed to the DLL's procedure.
+<p><b>Example</b>
+<p><code>dialog.alert (dll.call ("C:\\Frontier\\DLLs\\extdll.dll", "UpperCase", "my text string"))</code>
+<p>When you run this script with the sample DLL (extdll.dll) you get an alert dialog with the string "MY TEXT STRING."
+<p><b>How to create a Frontier DLL</b>
+<p>Creating a DLL extension for Frontier has only a few restrictions and requirements -- otherwise it's just like writing any DLL for Windows 95 or NT. This document assumes you are familiar with writing DLLs.
+<p>There are four steps to create a function you can call from Frontier:
+<p><ol><li>Include the header file FDllCall.h which is included with the ExtDLL SDK.
+<p><li>Write the code needed to perform the operation or operations you want. This will include using the parameter information block described later as well as the Frontier callback routines.
+<p><li>Create procedure entries in your resource file. These allow Frontier to validate how many parameters there are.
+<p><li>Make entries in the definitions file. This allows Frontier to dynamically link to the module. (The use of the .DEF file varies with the build environment: check your compiler documentation for details.)</ol>
+<p>Before going into detail on the steps above, it will be helpful to know how Frontier loads and calls DLLs.
+<p><b>How Frontier calls DLLs</b>
+<p>When the dll.call verb is called, Frontier performs the following steps in order:
+<p><ul><li>Frontier parses the parameter list.
+<p><li>Frontier calls LoadLibrary with the string specified in the first parameter in the dll.call verb. If this fails, a language error is set and the function returns.
+<p><li>Once the library is loaded, Frontier calls FindResource and LoadResource to get the "ProcInfo" resource (described later). If this fails, the library is freed and the functions returns.
+<p><li>Once the resource is loaded, Frontier calls GetProcAddress with the name of the procedure specified in the second parameter in the dll.call verb. Iff this fails, the library is freed and the functions returns.
+<p><li>After getting the procedure address, Frontier parses the resource looking for the procedure name, then gets the return type, parameter count, and type list for the procedure. If the procedure name is not found, the library is freed and the functions returns.
+<p><li>Frontier then validates the parameter count and attempts to coerce the parameters into the specified types. If this fails, the library is freed and the functions returns.
+<p><li>The parameters are then copied into memory and the addresses placed in the tydllparamblock structure. The callback table is then populated (this is done each time an external procedure is called to ensure that no other external procedure has corrupted the table) and the procedure called.
+<p><li>Once the procedure returns, the error condition or result is handled, the library is freed, and the function returns.</ul>
+<p>It is important to note that the DLL does not stay loaded and the procedure call is surrounded by a LoadLibrary and a FreeLibrary -- unless the DLL is a "stay-resident" DLL.
+<p><b>Stay-resident DLLs</b>
+<p>Beginning with Frontier 5.0b5, DLLs can be loaded and unloaded. Use dll.load (pathToDLL) to load a DLL, and dll.unload (pathToDLL) to unload a DLL.
+<p>Another verb, dll.isLoaded (pathToDLL), returns true if a DLL is already loaded, false if not.
+<p>Stay-resident DLLs are <i>not</i> loaded and unloaded every time they are called.
+<p><b>Writing the external Frontier procedure</b>
+<p>The procedure called by Frontier must have a prototype conforming to the following (defined in FDllCall.h):
+<p><pre>typedef boolean (xCALLBACK * tyDLLEXTROUTINE)
+&nbsp;&nbsp;&nbsp;&nbsp;(tydllparamblock * data, XDLLProcTable * proctable);</pre>
+<p>The tydllparamblock structure shown below contains pointers to each of the parameters, but it is important to treat them as constant value type parameters. This is because the parameters passed to your DLL by Frontier are copies which are disposed of upon return from the procedure.
+<p>Currently Frontier supports string and integer parameters (integers are long 32 bit values).
+<p>The return value from the procedure is a boolean indicating success or failure of the procedure. The result of the procedure is stored back in the tydllparamblock structure. If the result is a string, the address of the string (from memory allocated through the Frontier callback) is stored in the resultdata field of the tydllparamblock structure.
+<p><pre>typedef struct tydllparamblock {
+&nbsp;&nbsp;&nbsp;&nbsp;long ctparams;
+&nbsp;&nbsp;&nbsp;&nbsp;long paramdata [maxdllparams];
+&nbsp;&nbsp;&nbsp;&nbsp;long paramsize [maxdllparams];
+&nbsp;&nbsp;&nbsp;&nbsp;long resultdata;
+&nbsp;&nbsp;&nbsp;&nbsp;long resultsize;
+&nbsp;&nbsp;&nbsp;&nbsp;unsigned char errormessage [256]; // c string on pc, p string on mac
+&nbsp;&nbsp;&nbsp;&nbsp;} tydllparamblock;</pre> 
+<p>The ctparams field specifies the number of parameters, and the parameter data is stored in the paramdata array. The paramsize array specifies the size of or length of each parameter. The resultdata and resultsize should be filled in by the externall DLL procedure. If the procedure fails it should fill in the errormessage string and return false.
+<p>Because a DLL acts on behalf of the calling application, it is important to use the Frontier callbacks when performing certain functions, including memory allocation. The callbacks also provide full access to the object database.
+<p>The second parameter to the externall dll procedure is the XDLLProcTable which specifies the procedures exposed by Frontier. Below is the XDLLProcTable structure:
+<p><pre>typedef struct tyXDLLProcTable {
+&nbsp;&nbsp;&nbsp;&nbsp;Handle (xCALLBACK *xMemAlloc) (long sz);
+&nbsp;&nbsp;&nbsp;&nbsp;Handle (xCALLBACK *xMemResize) (Handle m, long sz);
+&nbsp;&nbsp;&nbsp;&nbsp;char * (xCALLBACK *xMemLock) (Handle m);
+&nbsp;&nbsp;&nbsp;&nbsp;void (xCALLBACK *xMemUnlock) (Handle m);
+&nbsp;&nbsp;&nbsp;&nbsp;void (xCALLBACK *xMemFree) (Handle m);
+&nbsp;&nbsp;&nbsp;&nbsp;long (xCALLBACK *xMemGetSize) (Handle m);
+&nbsp;&nbsp;&nbsp;&nbsp;odbRef (xCALLBACK *xOdbGetCurrentRoot) ();
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbNewFile) (hdlfilenum);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbOpenFile) (hdlfilenum, odbRef *odb);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbSaveFile) (odbRef odb);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbCloseFile) (odbRef odb);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbDefined) (odbRef odb, odbString bspath);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbDelete) (odbRef odb, odbString bspath);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbGetType)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbString bspath, OSType *type);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbCountItems)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbString bspath, long *count);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbGetNthItem)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbString bspath, long n, odbString bsname);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbGetValue)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbString bspath, odbValueRecord *value);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbSetValue)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbString bspath, odbValueRecord *value);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbNewTable)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbString bspath);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xOdbGetModDate)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbString bspath, unsigned long *date);
+&nbsp;&nbsp;&nbsp;&nbsp;void (xCALLBACK *xOdbDisposeValue)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(odbRef odb, odbValueRecord *value);
+&nbsp;&nbsp;&nbsp;&nbsp;void (xCALLBACK *xOdbGetError) (odbString bs);
+&nbsp;&nbsp;&nbsp;&nbsp;odbBool (xCALLBACK *xDoScript)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(char * script, long len, odbValueRecord *value);
+&nbsp;&nbsp;&nbsp;&nbsp;} XDLLProcTable;</pre>
+<p>The ODB functions are defined in the ODB Engine documentation. The memory procedures are self-explanatory and must be used when dealing with Frontier.
+<p>The final callback is xDoScript, which takes a script in the form of a text string, its length, and an odbValueRecord for the result. (Remember that these are addresses to procedures.) The C syntax for calling one is shown below.
+<p><code>stringHandle = (*(proctable->xMemAlloc)) (len);</code>
+<p><b>Procedure Entries in the Resource File</b>
+<p>This is a very important step in the process -- it allows Frontier to perform parameter checking.
+<p>The resource type must be of type RT_RCDATA (integer value 10) and be of string id "ProcInfo," as shown below for the sample extdll.rc.
+<p>Program errors, including failures in Frontier, can occur if the format is not followed. Every line and procedure must be separated by a NULL, and the end of the data must have two NULLs. A semicolon indicates the start of a comment which will extend to the next NULL -- i.e. the remainder of the line.
+<p>Each Frontier-visible procedure must have its own line which starts out with the return type and parameter types listed. The supported types are I for integer (a long value), S for string, and V for void (used only for the return type when the procedure has no result).
+<p>In the example below, the procedure UpperCase has a result value of S (a string) and a single parameter of type S (string). The procedure Counter has no parameters and a return type of  nteger.
+<p><pre>#include <windows.h>
+ProcInfo RT_RCDATA
+BEGIN
+"; This is a comment to describe your library\0" ,
+"SS UpperCase ;Uppercase the string\0",
+"I Counter ;Count the next number\0",
+"\0\0"
+END</pre>
+<p><b>Make entries in the definitions file</b>
+<p>Definition files may or may not be needed by your compiler, but it usually doesn't hurt to include them and provide your project with a clear list of Frontier-visible procedures. The example below is taken from extdll.def.
+<p><pre>EXPORTS
+UpperCase
+Counter</pre>
+<p>Note that there are no ordinal numbers since Frontier references these functions purely by the procedure name as specified in the dll.call verb.
+<p><b>Where DLLs should be stored</b>
+<p>By convention, DLL files should be stored in a folder called "DLLs" that's inside the Frontier folder. Though you don't have to follow all the conventions and advice described below, this one is important: we want to make it as easy as possible for Frontier users to know what's where and why.
+<p>Just as it's common to store UCMDs and their glue scripts in the system.extensions folder, this is where DLL glue scripts should be stored. (Though exceptions can be made in the case of a DLL's being part of a larger set of scripts.)
+<p>An example: you've got a DLL called myDLL.dll. You'd create a new table at system.extensions.myDLL and store your glue scripts there.
+<p>If you DLL has a procedure called "MyProcedure," your glue script might be at system.extensions.myDLL.myProcedure.
+<p>The script might look like this:
+<p><pre>on myProcedure (myString)
+&nbsp;&nbsp;&nbsp;&nbsp;local (dllPath)
+&nbsp;&nbsp;&nbsp;&nbsp;dllPath = myDLL.getPath ()
+&nbsp;&nbsp;&nbsp;&nbsp;return (dll.call (dllPath, "MyProcedure", myString))</pre>
+<p>The system.extensions table is one of several special tables: Frontier will allow you to short-cut the path to any object stored in that table. So, to call your script from any other script, you'd type:
+<p><code>myDLL.myProcedure ("This is a string.")</code>
+<p>There's no need to type the entire system.extensions.myDLL.myProcedure path.
+<p>The example myProcedure glue script calls another script, myDLL.getPath, before it calls the DLL. The myDLL.getPath script does two things: it returns the path to the DLL file, and it writes the file to disk if it's not there.
+<p>Here's what that script might look like:
+<p><pre>local (folder, f)
+folder = file.folderFromPath (frontier.getProgramPath ())
+folder = folder + &quot;DLLs\"
+file.sureFolder (folder)
+f = folder + "myDLL.dll"
+if not file.exists (f)
+&nbsp;&nbsp;&nbsp;&nbsp;file.writeWholeFile (f, myDLL.data.dll)
+return (f)</pre>
+<p>For this to work, you should have a copy of myDLL stored at myDLL.data.dll. Here's an example script showing you how to do that, how to import a DLL file from your hard drive into Frontier:
+<p><pre>local (f = "C:\\Program Files\\DevStudio\\MyProjects\\myDLL\\debug\\myDLL.dll")
+local (s)
+s = file.readWholeFile (f)
+if not defined (myDLL.data)
+&nbsp;&nbsp;&nbsp;&nbsp;new (tableType, @myDLL.data)
+myDLL.data.dll = s
+setBinaryType (@myDLL.data.dll, 'DLL ')</pre>
+<p>Just change the names and file path to match your information. Run the above script before you ship.
+<p>If you follow the above suggestions, you don't need to ship a separate DLL file, just the table at system.extensions.myDLL. Anytime myDLL.myProcedure is called, your scripts will ensure that the DLL file exists on disk in the right place.
+<p>You might also want to check in your glue script that it's being called on the appropriate platform. Insert these lines near the beginning of your script:
+<p><pre>if (sys.os () != "WinNT") and (sys.os () != "Win95")
+&nbsp;&nbsp;&nbsp;&nbsp;dialog.alert ("Can't call myProcedure because it's
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;not implemented on this platform.")
+&nbsp;&nbsp;&nbsp;&nbsp;return (false)</pre>
+<p>Of course, the best case is when your DLL is also implemented as a UCMD. Then your glue script would check what platform Frontier is running in, and call either the DLL or UCMD as appropriate. You can then ship the same Frontier object to Windows and Macintosh users.
+<p><b>How DLLs differ from UCMDs</b>
+<p>In some ways, DLLs are like <a href="http://www.ranchero.com/frontier/ucmds/">UCMDs</a> on the Macintosh.
+<p>DLLs have full access to Frontier's object database through the ODB Engine API: they can read from and write to the database, and can call Frontier scripts.
+<p>"Stay-resident" DLLs can be loaded and unloaded at will.
+<p>Also unlike UCMDs, DLLs are separate, external files.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$1181"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="twoClickSearchingViaUserCallbacks.html" title="Two Click Searching Via User Callbacks">Prev</a> | <a href="userTalkGrammar.html" title="UserTalk Grammar">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">environment</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, May 10, 1999 at 12:19:50 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

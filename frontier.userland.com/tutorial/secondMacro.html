@@ -1,0 +1,205 @@
+<html>
+  <head><title>Your Second Macro: Loops, Scope, and Strings</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="firstMacro.html" title="Your First Macro">Prev</a> | <a href="thirdMacro.html" title="Your Third Macro">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Tutorial</a></font></td></tr></table></p>
+                    <h2>Your Second Macro: Loops, Scope, and Strings</h2>
+                    <p><p><b>String processing</b>
+<p>This macro is going to get just your first name from the value at user.prefs.name.
+<p>It will do that by getting everything up to the first space. You'll see two ways of doing it, the hard way and the easy way.
+<p><b>The hard way</b>
+<p>Create another script in the #tools table called myFirstName. It should look like this:
+<p><pre>on myFirstName ()
+&nbsp;&nbsp;&nbsp;&nbsp;local (s, i)
+&nbsp;&nbsp;&nbsp;&nbsp;local (adr = @user.prefs.name) //the address of the name
+&nbsp;&nbsp;&nbsp;&nbsp;for i = 1 to sizeOf (adr^) //loop through every character in the name
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;local (ch = adr^ [i]) //get the i'th character of the name
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if ch == ' ' //is this a space character?
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;break //break out of this loop
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;s = s + ch //add the character to s
+&nbsp;&nbsp;&nbsp;&nbsp;return (s) //return the first name to the caller</pre>
+<p><b>Walk-through</b>
+<p>The first line is the handler. The second line declares two local variables, s and i. The third creates a variable named adr that contains an address, @user.prefs.name. Note the use of // -- this means that a comment starts here.
+<p><center><table border=1 cellpadding="5" cellspacing="0" width=75% bgcolor="#000000"><tr><td bgcolor="#F5F5DC">
+<p><b>What is a comment?</b>
+<p>A comment is some text inside a script that doesn't get executed. It's there for humans to read.
+<p>The reason to use comments is you might look at a script you wrote a year ago and not remember exactly what it's doing or how it does it. If you've included good comments, it'll be easy to understand.
+<p>The other reason is that sometimes someone else will want to look at one of your scripts. They might not have any idea how the script works -- unless you include comments that describe how the script works.
+<p>Including comments is a good idea, even if you don't think you'll forget how the script works, even if you don't think someone else will ever look at your script -- because the odds are you your comments will be useful at a later date.
+<p></td></tr></table></center>
+<p>The fourth line is the top statement in a loop. When you want an action to be performed repeatedly, use a loop. There are various kinds of loops: one of the most common is a "for" loop.
+<p>The way this kind of loop works: in the first pass, the variable is equal to 1. The second time it's equal to 2. The third time it's equal to 3. And so on.
+<p>The loop stops after i is equal to sizeOf (adr^). The expression sizeOf (adr^) means -- what is the size of the value whose contents are pointed to by the address that adr equals.
+<p>In other words, how many characters are in the string at user.prefs.name.
+<p>A loop can also break when it sees the break statement -- there is such a statement a few lines down. Sometimes you want to break a loop early, before it reaches the condition for terminating (in this case, that's sizeOf (adr^)).
+<p>In Frontier, everything under a loop is indented one level. Since a script is a type of outline, you can expand and collapse and re-organize as in outlines.
+<p>The first line inside the loop creates a variable local to that loop. It's scope is the loop.
+<p><center><table border=1 cellpadding="5" cellspacing="0" width=75% bgcolor="#000000"><tr><td bgcolor="#F5F5DC">
+<p><b>What does scope mean?</b>
+<p>It means where a variable is valid. A local variable declared inside a loop is valid only in that loop. It can't be seen -- it doesn't exist -- outside that loop. A local variable declared at the top of a script can be seen anywhere inside the script. It's scope is the entire script. An object in an object database can be seen by any script -- it's scope is global. User.prefs.name, for instance, is global: any script can see it.
+<p></td></tr></table></center>
+<p>That local variable -- ch (short for character) -- is set to equal one character, the character at position i in the string user.prefs.name. If your name is Bull Mancuso, the first time through ch is equal to B. The second time through it's equal to u. And so on.
+<p>The next line is an if statement, otherwise known as a conditional. If ch is a space -- if ch == ' ' -- then execute the line indented one line to the right. Otherwise, go on to the next statement at the same level.
+<p><center><table border=1 cellpadding="5" cellspacing="0" width=75% bgcolor="#000000"><tr><td bgcolor="#F5F5DC">
+<p><b>Why the double equals sign?</b>
+<p>If you're checking to see if something is equal to something else, use the == sign.
+<p>If you're setting something to be equal to something else, use the = sign.
+<p>The first case is an equality check, the second case is an assignment. Those are different things: one's a question, the other's an action.
+<p>That's why you use == sometimes and = other times, because they mean different things.
+<p></td></tr></table></center>
+<p>If ch is a space, then the next line is a break statement. That means: break out of this loop now, don't keep looping.
+<p>If the break statement is executed, then the next line executed is the return statement that appears right after the loop.
+<p>If the break statement is not executed -- if ch isn't a space yet -- then add ch to the variable s.
+<p>If your name is Bull Mancuso, here's what happens. The first time through the loop, s equals B. The second time, add a u to s, so s equals Bu. Then add the two l's, one at a time, so s equals Bull.
+<p>Finally, a space is encountered. In this case, break out of the loop.
+<p>The variable s equals Bull, and that's what's returned. Your first name probably isn't Bull -- so whatever your first name is gets returned.
+<p>This is an example of string processing: you've started with a string, the value at user.prefs.name, and returned a different string that's derived from that string.
+<p><b>The easy way</b>
+<p>Luckily, Frontier provides a verb for this. That whole script could be re-written this way:
+<p><pre>on myFirstName ()
+&nbsp;&nbsp;&nbsp;&nbsp;return (string.nthField (user.prefs.name, ' ', 1))</pre>
+<p>Look it up in DocServer: <a href="http://docserver.userland.com/string/nthField">http://docserver.userland.com/string/nthField</a>
+<p><b>Walk-through</b>
+<p>Before the script returns, it first executes (evaluates) what's inside the parentheses.
+<p>The string.nthField verb takes three parameters: the string to process, the field delimiter, and the number of the field to get.
+<p>In this case, the first parameter is your name. The second parameter is a space character, and the third parameter is 1.
+<p>This means: get me everything up to the first space.
+<p>This same script could be written with variables, if it makes it easier to follow:
+<p><pre>on myFirstName ()
+&nbsp;&nbsp;&nbsp;&nbsp;local (s)
+&nbsp;&nbsp;&nbsp;&nbsp;s = string.nthField (user.prefs.name, ' ', 1)
+&nbsp;&nbsp;&nbsp;&nbsp;return (s)</pre><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$284"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="firstMacro.html" title="Your First Macro">Prev</a> | <a href="thirdMacro.html" title="Your Third Macro">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Tutorial</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:04:47 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

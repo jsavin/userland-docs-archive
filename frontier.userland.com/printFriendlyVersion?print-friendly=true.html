@@ -1,0 +1,31 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+	<head><title>Print-Friendly versions of Manila pages</title>
+	</head>
+	<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#800080" alink="#FF0000">
+		<blockquote>
+			<font size="+3"><b><a href="news/2004/06/14.html">UserLand Frontier</a></b></font><hr><br>
+			<h2>Print-Friendly versions of Manila pages</h2>
+			<br><br>A common feature on news sites is print-friendly versions of their articles and pages. These pages have a less complex template with simpler colors and fewer graphics -- they're designed to be printed. Manila includes a built-in feature to allow you to have this on all the pages in your Manila site.<br><br>
+<b>The printFriendlyLink macro</b><br><br>
+	To add a link to a print-friendly version of pages in your site, use the printFriendlyLink macro. You can put it in your template or in particular stories.<br><br>
+	Use it like this: &#123;printFriendlyLink ("Print-friendly version of this page")&#125; -- where the text in quotes is anything you want it to be. You can even make it an image if you want, as in &#123;printFriendlyLink (pictureRef ("somePicture"))&#125;.<br><br>
+<b>Viewing print-friendly pages</b><br><br>
+	If you want to view a print-friendly version of a page on someone else's Manila site, and they're not using the printFriendlyLink macro, you can still view a print-friendly version.<br><br>
+	Just take the URL and add ?print-friendly=true to the end of it.<br><br>
+	For instance, a URL like http://www.server.com/ would become http://www.server.com/?print-friendly=true.<br><br>
+	If there already are search args -- if there already is a ?xxx in the URL, add a &print-friendly=true to the end of the URL.<br><br>
+	For instance, a URL like http://www.server.com/?a=6&foo=yes would become http://www.server.com/?a=6&foo=yes&print-friendly=true.<br><br>
+	Here's the <a href="printFriendlyVersion%3Fprint-friendly=true.html">print friendly version</a> of this page.<br><br>
+<b>Notes</b><br><br>
+	You can edit the printer-friendly template on the Advanced Prefs page, just below the Home Page Template form.<br><br>
+<b>See also</b><br><br>
+	Macros.UserLand.Com: <a href="http://macros.userland.com/basic/printFriendlyLink">printFriendlyLink</a><br><br><p>
+
+
+			<hr>
+			<br>
+			This is a <a href="http://manila.userland.com/">Manila</a> site.
+			</blockquote>
+		</body>
+	</html>

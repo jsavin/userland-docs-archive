@@ -1,0 +1,217 @@
+<html>
+  <head><title>Narrative of a Rendering</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Narrative of a Rendering</h2>
+                    <p><b>For reference</b><p>
+
+For advanced work it is useful to know the narrative of the process 
+whereby a page is built; this averts mistakes, and orients you when 
+exploring or debugging. As a beginner you don't need to know what's going on behind the scenes, but when you become an advanced Frontier webmaster you may find this useful. You can skip this page now if you want -- it will still be here when you want to come back to it.<p>
+
+<b>General Questions</b><p>
+
+<b>Where are the scripts?</b><p>
+
+If you edit the menubar at system.menus.menubar, take a look at the scripts attached to the Web menu. (Highlight a menu item and click the Zoom button.) Most of those scripts call html.something.<p>
+
+<b>Where are the html scripts?</b><p>
+
+They're at system.verbs.builtins.html. It's a big table: there are many scripts.<p>
+
+<b>What's the difference between previewing a page and publishing a page?</b><p>
+
+Selecting Preview Page or Publish Page sends a page through the same process. The difference is where the page is written to to disk.<p>
+
+<b>Publish Page</b><p>
+
+Suppose you select a page and choose Preview Page or Publish Page.<p>
+
+The menu script calls html.commands.previewPage or html.commands.releaseRenderedPage.<p>
+
+All that html.commands.previewPage does is set a flag saying that this is a preview. It then calls html.commands.releaseRenderedPage.<p>
+
+<b>html.commands.releaseRenderedPage</b><p>
+
+This script finds out which page we want to build. It calls html.buildObject which builds the page. When it returns, it calls html.ftpText which writes the page to disk. Finally it shows you the page in your browser.<p>
+
+<b>html.buildObject</b><p>
+
+This script is where most of the work is done. It starts by getting the page data table ready. It empties it out or creates a new one as necessary.<p>
+
+Then it calls html.buildPageTable, which reads directives and prefs and creates the entries in the page data table.<p>
+
+Then, if your site has a #filters table containing a firstFilter script, that script is called.<p>
+
+Then the script locks the page data table with a semaphore before calling html.tenderRender, which runs the directives embedded in the page.<p>
+
+Next this script ensures that the location on disk of this page has been set up properly, based on #ftpSite and any directives in the page itself.<p>
+
+Then if your site has a #filters.pageFilter script, that gets called.<p>
+
+Now comes the fun part: the page gets built.<p>
+
+First the page's template is read into a local variable. Any directives in the template are processed.<p>
+
+Then the content of the page is placed in the same local variable, replacing the {bodytext} tag.<p>
+
+Macros and glossary look-ups are then processed via a call to html.processMacros. This is where your macro scripts are evaluated and items in double-quotes are replaced with glossary entries. (Or left alone when there is no matching glossary entry.)<p>
+
+Then html.buildObject fixes up relative (glossPatch) links, so that links to pages within your site are always relative. It calls another macro -- html.data.standardMacros.glossaryPatcher -- to do this job. (In 5.1, this macro is now implemented in C, but the old script code is still there if you want to see what's happening.)<p>
+
+If the page has a #pageHeader attribute (as opposed to a {pageHeader...} macro call), then this is built next.<p>
+
+If you're rendering on a PC, you probably have #addLineFeeds set to true. This simply converts line feeds from cr to cr/lf feeds.<p>
+
+If this is a fat web page, then the fat information is next added at the end of the page, after the closing html tag.<p>
+
+Before html.buildObject returns, we run the script at #filters.finalFilter if there is one.<p>
+
+<b>Back to html.commands.releaseRenderedPage</b><p>
+
+As stated above, this script next writes the page to disk by calling html.ftpText. Finally, it shows you the page in your browser.<p>
+
+That's it, in a nutshell. You can go through these scripts yourself if you like.<p>
+
+If you've learned how to use Frontier's debugger, create a script with one line:<p>
+
+<pre>
+html.commands.releaseRenderedPage \
+   (@websites.samples.randomStuff)
+</pre><p>
+
+Step into that script and see where it leads you. Be prepared to spend some time at this: a fair amount of code is being executed every time you build a page. But the quick narrative above should provide a good background.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1154"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, December 4, 1997 at 12:11:53 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

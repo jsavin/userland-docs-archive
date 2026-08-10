@@ -1,0 +1,323 @@
+<html>
+  <head><title>How to Write Inetd Servers</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>How to Write Inetd Servers</h2>
+                    <p><b>What's inetd?</b><p>
+
+Inetd is a framework for writing tcp servers in Frontier.<p>
+
+Read <a href="storyReader$1140.html">Using the Inetd Web Server</a> for a practical introduction to inetd
+and its built-in http server.<p>
+
+<b>Server basics</b><p>
+
+A tcp server is a lot like a Frontier script: it receives some data, does
+some things in response to the data, then returns data.<p>
+
+With Frontier 5 and inetd, a tcp server actually <i>is</i> a Frontier script.<p>
+
+<b>Example http server</b><p>
+
+At user.inetd.config.http.daemon is an example server. You can jump there
+now to check it out. It's a script.<p>
+
+Every inetd server takes one parameter, the address of a table that
+contains several items.<p>
+
+Every server's script should be called "daemon," which is another word for
+server.<p>
+
+So, the first line of every server looks like this:<p>
+
+<pre>
+on daemon (adrparams)
+</pre><p>
+
+You may change the name of the parameter if you like in your own servers,
+but "adrparams" (for "address of the parameters table") is a common name.
+If someone else looks at your script, they'll know at a glance what type of
+parameter the script expects.<p>
+
+<b>What the table contains</b><p>
+
+The adrparams parameter points to a table that contains five items:<p>
+
+ <center>
+<table border=0 cellpadding=4 cellspacing=0>
+	<tr>
+		<td><b>Parameter</b></td>
+		<td><b>Value</b></td>
+	</tr>
+	<tr bgcolor="#F5F5F5">
+		<td>client</td>
+		<td>the ip address of the client making the request</td>
+	</tr>
+	<tr>	
+		<td>ready</td>
+		<td>always set to true</td>
+	</tr>
+	<tr bgcolor="#F5F5F5">
+		<td>refcon</td>
+		<td>always 0</td>
+	</tr>
+	<tr>
+		<td>stream</td>
+		<td>the id number of the tcp stream</td>
+	</tr>
+	<tr bgcolor="#F5F5F5">	
+		<td>request</td>
+		<td>the entire incoming tcp request</td>
+	</tr>
+</table>
+</center><p>
+
+Inetd takes care of reading the request for you. That makes it easy for
+you, the server writer -- you don't need to know anything about Frontier's
+tcp verbs.<p>
+
+<b>What do you do with the request?</b><p>
+
+The example http server hooks up to the CGI Framework. It parses the
+request, creates a table of CGI parameters which it finally passes to
+webserver.handler, which is the entry point for the CGI Framework.<p>
+
+(Frontier is a cross-platform scripting engine: that same CGI Framework
+runs on Macs, and is called via Apple events from web servers such as
+WebSTAR and Quid Pro Quo.)<p>
+
+<b>Returning data to the client</b><p>
+
+The CGI Framework then returns a web page to the http daemon script, which
+the http daemon script then returns to inetd.<p>
+
+Then inetd returns the data to the client.<p>
+
+How does the http daemon script return data? With a return statement, just
+like any other script.<p>
+
+Just as you don't need to do any tcp scripting to read the incoming
+request, you don't need to do any tcp scripting to return the request. All
+that is taken care of for you by inetd.<p>
+
+<b>Returning data yourself</b><p>
+
+But perhaps you want, for some reason, to return the data to the client
+yourself. You can. That's why in the parameters table there's a stream id.
+Your server script can write directly to the client, if you like.<p>
+
+Will you ever want to do this? Probably not. But it's there as added
+flexibility, just in case. You'll need to use the tcp verbs to return the
+data. You can look at how inetd does it if you want to check out an example
+script: jump to inetd.supervisor to see how inetd returns data to the
+client.<p>
+
+If you do return data to the client yourself, be sure that when you return
+to inetd you return an empty string. The last line of your server script
+would look like:<p>
+
+<pre>
+return ("")
+</pre><p>
+
+<b>How do I configure my server?</b><p>
+
+You will want to specify what port your server listens on, what the number
+of maximum connections is, and whether or not to startup when Frontier
+starts up.<p>
+
+Every server is stored in a table with its daemon script and configuration
+preferences.<p>
+
+You can name your server whatever you want. The name should be descriptive,
+and it shouldn't have the same name as another server running on your
+machine. The name doesn't have anything to do with the functionality, it's
+just for you and Frontier to be able to refer to it.<p>
+
+The name of the server is the name of the table. If you've named your
+server "myServer," you'd create a table at user.inetd.config.myServer.<p>
+
+Inside that table you must have a script called "daemon" -- that's your server.<p>
+
+It should also have an entry called "port" that specifies the port to
+listen on. (The port is a number.) Make sure don't have another server,
+Frontier or otherwise, listening on the same port as your new server.<p>
+
+Another entry called "count" specifies the maximum number of connections
+you want to handle at once. Inetd is multi-threaded, and you should code
+your server so that it's thread-safe. In other words, use semaphores to
+control access to global items when you need to. Other than that, you don't
+need to worry about the threading: that's handled for you.<p>
+
+Another entry called "startup" should be set to true or false, depending on
+whether or not you want your server started up when Frontier starts up. If
+it's true, your server will automatically startup when Frontier is launched.<p>
+
+You can put other preferences specific to your server in that table, if you
+like. But the above items are required by inetd: they have to be there.<p>
+
+<b>Technical note: the queue</b><p>
+
+If you set your "count" (maximum simultaneous connections) to 10, for
+instance, you get a little leeway. Frontier maintains an additional queue
+of 5 incoming requests. So if you set your count to 10, it will take 16 --
+count + queue + 1 -- requests arriving at the same time before any client
+gets a busy signal.<p>
+
+You could set your count higher, if you like, but beware of setting it too
+high. Experimentation will show you how high to set your count for a given
+server.<p>
+
+<b>Starting and stopping your server</b><p>
+
+To start your server, run this script:<p>
+
+<pre>
+inetd.startOne (@user.inetd.config.myServer)
+</pre><p>
+
+To stop it, run this script:<p>
+
+<pre>
+inetd.stopOne (@user.inetd.config.myServer)
+</pre><p>
+
+To stop all inetd servers, run this script:<p>
+
+<pre>
+inetd.stop ()
+</pre>
+<p><a href="http://frontier.userland.com/discuss/msgReader$170"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

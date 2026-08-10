@@ -1,0 +1,252 @@
+<html>
+  <head><title>Site Structure</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="directory/7708.html" class="navigatorLink">Directory</a><p><a href="searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Site Structure</h2>
+                    <p><br><br>The Site Structure area is where you can create a kind of map between virtual folders or files and actual Messages. This feature can be used to complement Manila's built-in system for assigning URLs to Stories, Message and Pictures. <br><br>
+	Standard Manila URLs look like these:<br><br>
+		<ul>
+		<li><code>http://yourdomain.com/discuss/msgReader$123</code>
+		<li><code>http://yourdomain.com/stories/storyReader$123 </code> 
+		<li><code>http://yourdomain.com/pictures/viewer$123</code>
+		</ul>
+These URLs, combined with Shortcuts and Navigation, are often all that's needed on a site. In cases where more meaningful or memorable URLs are needed, the Site Structure feature is the answer.<br><br>
+<b>Redirects<a name="redirects">&nbsp;</a><a href="siteStructure.html#redirects" title="Permanent link to 'Redirects' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Manila's site structure feature also supports redirects which are specified in the following formats:<br><br>
+	<code>&lt;redirect pathname="pathToRedirectFrom" url="http://www.example.com/" /></code><br><br>
+	<code>&lt;redirect pathname="pathToRedirectFrom" url="/pathWithinMySite" /></code><br><br>
+<b>A Simple Example<a name="aSimpleExample">&nbsp;</a><a href="siteStructure.html#aSimpleExample" title="Permanent link to 'A Simple Example' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The example below shows a simple Site Structure.<br><br>
+		<blockquote>
+		<code>
+		&lt;hierarchy> <br>
+			&lt;story pathname="faq" msgNum="3"/> <br>
+			&lt;story pathname="feedback" msgNum="2"/> <br>
+			&lt;/hierarchy>
+		</code>
+		</blockquote>
+		This effectively tells Manila to act as follows:
+		<ul>
+		<li>If a browser asks for "/faq", show Message number 3
+		<li>If a browser asks for "/feedback", show Message number 2
+		</ul>
+	If our example site were located at <code>http://192.168.0.1/</code>, the Site Structure above would enable the following URLs:<br><br>
+		<ul>
+		<li><code>http://192.168.0.1/faq</code> (display Message number 3 as a Story)
+		<li><code>http://192.168.0.1/feedback</code> (display Message number 2 as a Story)
+		</ul>
+<b>Site Structure XML<a name="siteStructureXml">&nbsp;</a><a href="siteStructure.html#siteStructureXml" title="Permanent link to 'Site Structure XML' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The Site Structure is created with a simple XML document. There's one XML element, <code>&lt;hierarchy></code>, that contains all of the structure information. It begins with a <code>&lt;hierarchy></code> tag and ends with a <code>&lt;/hierarchy></code> tag. If more than one <code>&lt;hierarchy></code> element appears, all but the first one are ignored.<br><br>
+	Inside the <code>&lt;hierarchy></code> element, you can have the following elements:<br><br>
+		<ul>
+		<li><code>&lt;story></code>
+		<li><code>&lt;category></code>
+		<li><code>&lt;description></code>
+		</ul>
+	A <code>&lt;story></code> element maps a file name to a particular Message, while a <code>&lt;category></code> element maps a directory name to a set of Messages. You can have as many <code>&lt;story></code> and <code>&lt;category></code> elements as you need, and <code>&lt;category></code> elements can be nested (appear inside on another). If a <code>&lt;description></code> element appears inside a <code>&lt;story></code> element, Manila will use it when building automatic Story lists.<br><br>
+	A <code>&lt;story></code> element can work with only one tag by using a  closing "<code>/</code>" before last angle bracket (e.g., <code>&lt;story/></code>). If there's a <code>&lt;description></code> element inside the <code>&lt;story></code>, then a closing <code>&lt;/story></code> tag is required instead. All <code>&lt;category></code> elements need a closing <code>&lt;/category></code> tag, and <code>&lt;description></code> elements must be closed in the same way. <br><br>
+	A <code>&lt;story></code> describes a virtual file using the following format:<br><br>
+		<blockquote>
+		<code>
+		&lt;story name="abc" pathname="def" msgnum="xyz"/>
+		</code>
+		</blockquote>
+		<ul>
+		<li><code>name</code> Optional text describing the Story (with or without spaces)
+		<li><code>pathname</code> The virtual name of the Story (no spaces,  with or without an extension such as ".html")
+		<li><code>msgnum</code> The number of the Message to display (Story or Picture)
+		</ul>
+	A <code>&lt;category></code> describes a virtual folder using the following format:<br><br>
+		<blockquote>
+		<code>
+		&lt;category name="abc" pathname="def" msgnum="xyz"> <br>
+		... <br>
+		&lt;/category>
+		</code>
+		</blockquote>
+		<ul>
+		<li><code>name</code> Optional text describing the Category (with or without spaces)
+		<li><code>pathname</code> The virtual name of the Category (no spaces)
+		<li><code>msgnum</code> The optional number of the Message (Story or Picture) to display as a default page for the folder
+		</ul>
+	A <code>&lt;description></code> adds explanatory text (displayed in automated Story lists built by Manila) in this format:<br><br>
+		<blockquote>
+		<code>
+		&lt;story name="abc" pathname="def" msgnum="xyz"> <br>
+		&lt;description> <br>
+		This is a great story! <br>
+		&lt;/description> <br>
+		&lt;/story>
+		</code>
+		</blockquote>
+<b>Reserved Names<a name="reservedNames">&nbsp;</a><a href="siteStructure.html#reservedNames" title="Permanent link to 'Reserved Names' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Manila reserves certain names for its own use, so it's best to avoid using any of the following for a top level Category or Story:<br><br>
+		<ul>
+		<li><code>2002</code> (and any other past calendar year the site was in use)
+		<li><code>accessControl</code>
+		<li><code>admin</code>
+		<li><code>aggregator</code>
+		<li><code>bulletins</code>
+		<li><code>comments</code>
+		<li><code>default</code>
+		<li><code>directory</code>
+		<li><code>discuss</code>
+		<li><code>downloadDiscussTheme</code>
+		<li><code>downloadMySite</code>
+		<li><code>downloadTheme</code>
+		<li><code>editHomePage</code>
+		<li><code>faq</code>
+		<li><code>feedback</code>
+		<li><code>gems</code>
+		<li><code>mail</code>
+		<li><code>member</code>
+		<li><code>newsItems</code>
+		<li><code>picture</code>
+		<li><code>pictures</code>
+		<li><code>prefs</code>
+		<li><code>profiles</code>
+		<li><code>random</code>
+		<li><code>search</code>
+		<li><code>slides</code>
+		<li><code>stats</code>
+		<li><code>stories</code>
+		<li><code>wap</code>
+		<li><code>xml</code>
+		</ul>
+<b>XML Syntax Errors<a name="xmlSyntaxErrors">&nbsp;</a><a href="siteStructure.html#xmlSyntaxErrors" title="Permanent link to 'XML Syntax Errors' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When there's a syntax error in your XML, Manila returns the form with the error shown above it. No changes are made to the Site Structure when this happens. The most common errors include unnecessary or missing <code>&lt;/story></code> and <code>&lt;story/></code> tags, leaving out the closing <code>&lt;/category></code> tag and omitting the <code>&lt;hierarchy></code> element.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$10874"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Wednesday, August 10, 2005 at 6:13:15 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

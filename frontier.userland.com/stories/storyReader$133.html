@@ -1,0 +1,219 @@
+<html>
+  <head><title>Website Management Transition to Frontier 5</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Website Management Transition to Frontier 5</h2>
+                    <p>If you do web work in Frontier 4, here are the most important changes in version 5. <p>
+
+You won't need to make these changes in your sites until you want to build those sites with Frontier 5. You may not want to do that right away. It might be a good idea to re-learn Frontier through the <a href="http://www.scripting.com/frontier5/tutorials/web/">Website Tutorial</a>.<p>
+
+You might have missed some things the first time around, and it's the most gentle way to learn how the new website framework is organized. A copy of the tutorial website is included in the Frontier 5 download.<p>
+
+Everywhere possible, in creating Frontier 5, the goal has been to improve things  without requiring changes to existing websites. However, some things were worth changing. This page explains the changes and how they may impact your web work in the Frontier environment.<p>
+
+<b>user.websites moves to root.websites</b><p>
+
+user.websites was a document tree, unlike all the other sub-tables of root.user, it was not just preference settings and add-ons. <p>
+
+In some roots most of the content of the root was in this table. It deserved to be promoted to the top level of the object database.<p>
+
+Now in Frontier 5, the root.websites table is the control panel for your Frontier-based web work. <p>
+
+<b>html.data.page moves</b><p>
+
+In Frontier 5, you can no longer refer to the attributes of the page currently being built through html.data.page. Instead, you'll usually refer to them through an address, html.data.adrPageTable. <p>
+
+Where you say html.data.page.xxx, substitute html.data.adrPageTable^.xxx.<p>
+
+Macros and script-generated pages must use html.data.adrPageTable to access the pagetable. We've modified all the UserLand-supplied macros to work this way. If you supply macros to others, you'll have to modify them this way to work with 5.0. See html.data.standardMacros for examples of how to do it.<p>
+
+Why did this change? We want to use Frontier's website framework to generate pages dynamically running behind web servers and other TCP-based applications. Since several pages can be rendered at the same time in this model, we wanted to change the architecture to make it more efficient. <p>
+
+Frontier 4 had support for threaded rendering, but it would lock out all other renderers for the entire duration of the page build. It was thread-safe, but in a brute-force way. In 5.0 it works much better.<p>
+
+<b>websites.["#data"]</b><p>
+
+Most of the time most people will be rendering pages in the foreground. When we're doing foreground rendering we *always* store the page attributes in a new table called websites.["#data"].<p>
+
+You might want to bookmark this table for debugging. You get a lot of information about the build process looking at what's left in this table after building a page.<p>
+
+<b>Parameters for filter scripts</b><p>
+
+All filter scripts now take a single parameter -- the address of the page table. <p>
+
+Instead of referring to html.data.page, you can access the page attributes, in filter scripts, thru this parameter. If you used to access html.data.page.xxx, now you refer to adrPageTable^.xxx.<p>
+
+When you make a new website using the New Website command in the Web menu, we automatically create a set of Frontier 5-compatible filter scripts. You'll find the source for these scripts in html.data.newSiteTemplate.<p>
+
+This will likely be the number one support question for people transitioning from Frontier 4 to Frontier 5. Why don't the filter scripts run! This is probably the reason why.<p>
+
+<b>Built-in support for background images</b><p>
+
+You can now specify an image name in a #background directive, and a relative URL will be generated and the image will be written to disk. It works much like the imageRef macro, in that you don't specify a path and you leave off the file extension.<p>
+
+<b>New HTML menu</b><p>
+
+The HTML menu makes the most common html tags available from Frontier's menubar. It works with outlines, scripts, and wp-text objects.<p>
+
+<b>Dangling semaphores</b><p>
+
+Semaphores locked by a process that terminates in an error don't have to be unlocked by the script.<p>
+
+<b>No more workarounds</b><p>
+
+In previous versions we tried to work around kernel bugs. We're not doing that anymore, we fixed the kernel bugs.<p>
+
+<b>A new filter</b><p>
+
+There's a new filter, firstFilter. It's called after the pagetable is initialized. You can add new values to the table, or modify other values based on external conditions. <p>
+
+<b>Specifying URLs in a #ftpSite table</b><p>
+
+When URLs appear in a #ftpSite table they may begin with http://, file:///, whatever. In fact, we recommend that you do so. If they don't, we'll insert http:// in front.<p>
+
+<b>Rendering from odb cells only</b><p>
+
+In 5.0, all pages are rendered from cells in the object database. In Frontier 4 we could also render text from the frontmost window in BBEdit. But even the <a href="http://www.scripting.com/bbedit/">BBEdit suite</a> didn't use this feature.<p>
+
+It was vestigial, made the suite more complex, added a layer that wasn't doing anything. When I was first implementing suites.html I thought this was going to be important. It didn't turn out that way. It was easier to get the text into an odb cell first and then render it.<p>
+
+<b>The toys have moved</b><p>
+
+If you have written scripts that called scripts in suites.toys you'll need to modify them to get them to work in Frontier 5.<p>
+
+See <a href="storyReader$129.html">Cleanup of suites.toys</a> for details.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$133"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, August 23, 1999 at 5:38:53 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

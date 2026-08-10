@@ -1,0 +1,287 @@
+<html>
+  <head><title>Website Management Changes in Frontier 5</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Website Management Changes in Frontier 5</h2>
+                    <p><p><b>#addLinefeeds.</b>
+<p>If you're working on Windows, you might want to turn this on.
+<p>It makes your source viewable with Notepad and other editors that require CRLF to end lines.
+<p><b>#ftpSite.folder can be a script</b>
+<p>If so, the value that the script returns is the folder that the page is rendered to.
+<p>Useful if a site needs to be rendered on different OSes with different naming conventions.
+<p>Or if you need to compute the file path based on time or other conditions.
+<p><b>#includeMetaGenerator controls whether a generator meta tag is added.</b>
+<p>&lt;meta name="generator" content="Frontier 5.0 WinNT"&gt;
+<p>Please, if possible, leave this turned on. We'd like to be able to easily identify Frontier-generated sites.
+<p><b>#isFatPage, default false. Most pages aren't fat.</b>
+<p>Grandfather-in support for old preference, noHintsInHeader.
+<p>Build the fatpage comment out of reach of html.processMacros.
+<p><b>#logMacroErrors</b>
+<p>If true, macro errors are inserted into user.html.macroErrors.
+<p><b>#metaDescription, #metaKeywords, #metaAuthor, #metaEquivRefresh.</b>
+<p><b>#useImageCache</b>
+<p>Caches height and width of images. Doesn't write images to disk if they already exist.
+<p>Default is false.
+<p><b>Change renderObject behavior in macro calls.</b>
+<p>It now runs the text thru html.processMacros.
+<p>html.buildObject calls a new routine, html.tenderRender (cute name!).
+<p><b>Glossary entries that contain macros</b>
+<p>If a glossary entry begins with { and ends with } we run it thru html.processMacros.
+<p>See websites.samples.testNewFeatures for an example.
+<p><b>html.commands.newSite</b>
+<p>Vastly simplified.
+<p>It prompts for the name of the site, not the address of the site.
+<p>It's created as a sub-table of root.websites.
+<p>We copy html.data.newSiteTemplate to the new location.
+<p>Then fill in the fields of the ftpSite table.
+<p>Websites initialized with the newSite command are easier to make self-contained
+<p>&nbsp;&nbsp;&nbsp;&nbsp;and thus easier to share.
+<p><b>html.data.standardMacros.imageRef</b>
+<p>When an image object has a binary type of "gif" or "jpg", add the proper suffix.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The code was checking for 'GIFf' and 'JPEG' only. These are Mac file types.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The newly supported types are Windows file types.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This is why we were seeing extension-less graphics on scripting.com.
+<p>Support #images in addition to images table.
+<p>Takes an optional parameter -- glossRef
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Takes an optional "glossref" parameter.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Makes it easy to wrap an image in a link, from the glossary structure.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It can be a hard-coded link or a glossPatch.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;html.data.standardMacros.imageRef
+<p>Other new optional parameters:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;name, id, losrc, rollsrc (for dhtml roll-overs), vspace, height, and width.
+<p><b>html.data.standardMacros.pageFooter</b>
+<p>No longer build the fatpage comment in this macro.
+<p><b>html.data.standardMacros.pageHeader</b>
+<p>Moved some of its functions into other macros that can also be called from the #pageHeader attribute.
+<p><b>html.data.standardMacros.metaTags</b>
+<p>Review of META tag functionality.
+<p>We were directly referencing user.html.prefs.includeMetaCharset
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed it to call html.getPref. This allows this to be an attribute of a website.
+<p>Any attribute that begins with "meta" will be added as a meta tag.
+<p>Meta attributes can be scripts.
+<p>If a meta attribute begins with "metaEquiv," the meta type is "http-equiv."
+<p>You can call this script from your #pageHeader attribute.
+<p>It's also called from the pageHeader macro.
+<p><b>html.data.standardMacros.bodyTag</b>
+<p>This was moved from inside the pageHeader macro and enhanced.
+<p>The pageHeader macro calls this: you can also put a call inside your #pageHeader attribute.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call it like this: {bodyTag ()}
+<p>It automatically handles background images for you, by calling html.data.standardMacros.bgImageRef.
+<p><b>html.data.standardMacros.bgImageRef</b>
+<p>Generates a relative URL to a background image and writes the image to disk.
+<p>This is called whenever you use the pageHeader macro.
+<p>You will not generally need to call this macro directly: the bodyTag macro calls this macro.
+<p><b>html.getPagePref</b>
+<p>Allows you to get an attribute of a page other than the one that's being built.
+<p>Takes two parameters, the name of the pref and the address of the page.
+<p><b>html.getImageData</b>
+<p>Utility script for getting data about an image.
+<p>Useful for custom image-handling macros. Also called by imageRef and bgImageRef macros.
+<p>Returns a table containing: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;url
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Relative URL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;path
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Path to file on disk.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;adrImage
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The address of the image in the odb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;macFileType
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mac file type.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;suffix
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;".gif" or ".jpg"
+<p>&nbsp;&nbsp;&nbsp;&nbsp;height
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The actual height of the image.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;width
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The actual width of the image.
+<p><b>html.runDirective</b>
+<p>Had to change the implementation.
+<p>Old method: build a script that's an assignment statement.
+<p>New method: evaluate the expression and assign into the pagetable field.
+<p>The old method for constructing an address won't work for non-global tables.
+<p>I don't believe this will break anything, please correct me if this is wrong!
+<p><b>Macros that generate glossary refs</b>
+<p>If the result of a macro begins with " and ends with " we pass it thru html.refGlossary.
+<p>See html.data.processMacrosCallback
+<p><b>Move the call to the finalFilter script so it really is after all processing.</b>
+<p>We were still doing some stuff after the call, like fixing glossPatches.
+<p><b>New filter script -- firstFilter</b>
+<p>It's called after the page table has been initialized.
+<p>You can add or delete items, or otherwise set up the build process.
+<p><b>New macro: html.data.standardMacros.frontierLogo</b>
+<p>Generates a link to the Frontier logo GIFs stored on www.scripting.com.
+<p><a href="../news/2004/06/14.html"><img src="http://www.scripting.com/logos/logoWinNT.gif" height=38 width=150 border=0></a>.
+<p>When you include this we'll be able to track traffic on Frontier sites, according to development platform.
+<p><b>New macro: html.data.standardMacros.glossSub</b>
+<p>Written by Matt Neuburg, posted to the Frontier-Central list.
+<p>It takes two parameters, the name of a glossary entry and text to appear in the link.
+<p>It does the string processing to replace the normal text in the link with the text you specify.
+<p><b>New macro: html.data.standardMacros.platformLink</b>
+<p>Generates a link to the operating system that a web page was built on.
+<p>Here's a call: <a href="http://www.microsoft.com/ntworkstation/">Windows NT</a>.
+<p>Optional boolean parameter, includeVersion, to include the OS version in the result.
+<p>Here's a call: <a href="http://www.microsoft.com/ntworkstation/">Windows NT</a> v5.2.3790.
+<p><b>Relative glossary references include the file extension.</b>
+<p>Changed the way they're generated in two places:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;html.addPageToGlossary
+<p>&nbsp;&nbsp;&nbsp;&nbsp;html.buildGlossary
+<p>Now for the hard part... updating html.data.standardMacros.glossaryPatcher
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It's hard because we have to support old glossPatch's too.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;OK, it wasn't that complicated. Onward!
+<p><b>string.iso8859encode</b>
+<p>Now takes a second parameter, the address of a table to use for character translations.
+<p>If you want Mac translations, use html.data.iso8859.mac
+<p>For Windows translations, use html.data.iso8859.win.
+<p>Or cook your own table.
+<p>See <a href="storyReader$161.html">Testing the ISO-8859 Filter on Windows</a>.
+<p><b>Tighter code in html.refGlossary</b>
+<p>There was replicated code on linking to pages based on the name of the page.
+<p>I combined the branches for looking at normalized, versus non-normalized names.
+<p>It should be a little faster and smaller now.
+<p><b>websites.["#prefs"]</b>
+<p>Preference settings for websites, new table, websites.["#prefs"].
+<p>When we're building the page table, we walk out from the object being built.
+<p>Add all the sub-items of #prefs tables to the page table, 
+<p>With the normal override, if something's already defined, we don't redefine it.
+<p>This does two cool things...
+<p>&nbsp;&nbsp;&nbsp;&nbsp;1) You can hide attributes under a single #prefs table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;2) It makes user.html.prefs look weak, I'll store all my prefs in the website.
+<p>html.getPref doesn't need to change.
+<p><b>See also</b>
+<p><a href="storyReader$133.html">Website Management Transition</a>,
+<p><a href="storyReader$147.html">Goodbye #glossPatch!</a>
+<p><a href="storyReader$157.html">The New #pageHeader Attribute</a>.
+<p><a href="storyReader$133.html">Website Management Transition</a>.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$132"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

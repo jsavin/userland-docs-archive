@@ -1,0 +1,211 @@
+<html>
+  <head><title>Static Rendering Case Study</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Static Rendering Case Study</h2>
+                    <p><b>Overview</b><br><br>
+	This is a case study: how I set up inessential.com, an existing Manila site, for static rendering.<br><br>
+	Inessential.com is a fairly typical Manila site, a weblog with a home page that gets updated multiple times per day. It also has a few stories and of course back issues of the home page.<br><br>
+	It was being served as a dynamic Manila site on a Windows NT server running Frontier. The goal was to move inessential.com to a static server running Apache. I already had a server running Apache, accessible via file-sharing (thanks to Samba), so I didn't need to set up a static server.<br><br>
+	I'm both the server manager and the managing editor of the site -- so this document is of interest to both server managers and editors. It describes not only how to set up static rendering on your server but also how to work on a site that is rendered to a static server.<br><br>
+	Since this is a case study, some of my solutions won't apply to you. For instance, you may be rendering to a WebSTAR or IIS server instead of Apache. Nevertheless, the issues that I faced remain the same, only your solutions may change. Kowing what the issues are is the first step.<br><br>
+	Also: I'm leaving out the places where I stopped to fix bugs in the feature itself. Since part of the point of the process was to find and fix bugs, I naturally did so. However, knowing what I found and fixed isn't actually helpful, so I'll leave those details out.<br><br>
+<b>What is static rendering?</b><br><br>
+	If you're a managing editor or a server manager, see <a href="../reference/manila/staticRendering/introduction.html">What Is Static Rendering?</a> for an overview of the feature.<br><br>
+	If you're a server manager, also see <a href="../reference/manila/staticRendering/serverSetup.html">How to Set Up Static Rendering for Manila Sites</a> for instructions on enabling static rendering on your server and dealing with special cases.<br><br>
+<b>Planning</b><br><br>
+	With static rendering you have two sites, two servers, and two URLs. One for the Manila version, one for the static version.<br><br>
+	In the simplest, most common scenario, the Manila server needs to be able to access the static server via file-sharing.<br><br>
+	I decided that the static version of my site would be inessential.com and the Manila version would be editorial.inessential.com. The static version gets the shorter URL because that's where I want people to go, that's the machine I want to handle the bulk of the hits.<br><br>
+	I already had a static server -- LinuxPPC, Apache, Samba -- set up on my LAN, and it was already accessible via file-sharing. So I could skip setting up a static server. (If you don't have a static server already set up, you'll find that there are many choices. They all have their strengths and weaknesses. I like Apache because it's inexpensive, very stable, fairly easy to administer, runs well on older hardware, is fairly easy to connect to Windows machines, is very flexible -- and should I need to extend it, there is a wealth of options available. I also run WebSTAR servers on my LAN and like those too, but for other reasons.)<br><br>
+	I made a to-do list that looked something like this:<br><br>
+	<ul><li>Deal with DNS.<br><br>
+	<li>Set up a virtual host in Apache.<br><br>
+	<li>Set up the Manila server for static rendering.<br><br>
+	<li>Set up the Manila site for static rendering.<br><br>
+	<li>Render the Manila site.<br><br>
+	<li>Deal with broken links -- existing links to pages on inessential.com don't end with .html, but now that it's on a static server they should end with .html.</ul><br><br>
+<b>Steps I skipped</b><br><br>
+	Any change like this means a transition -- the site may be confusing, links may not work, readers may encounter problems.<br><br>
+	I was concentrating on the technical aspects of changing an existing site, and I wanted to see how quickly it could be done. So I skipped a couple steps that, in retrospect, I should have done early in the process.<br><br>
+	The first step would have been simple: alert my readers. I could have put a note on the home page explaining that a change was in progress and that any problems encountered would be cleared up soon.<br><br>
+	The second step would have been to deal with DNS issues. While the DNS change for inessential.com was propagating, most people requesting inessential.com went to the wrong server -- they went to the old server. I could have made a dummy site, mapped it to inessential.com, and added a #redirect to editorial.inessential.com. Since editorial.inessential.com was a new name, it would have propagated much more quickly. For you this probably won't be an issue, the Manila site will probably be in the same place on the same server -- but I had to copy the Manila site to a third server.<br><br>
+	Luckily, even though I didn't do either of those things, problems during the transition were fairly minimal. I got no reports from my readers. That doesn't mean there weren't problems, of course -- just that I didn't hear about them. So it's a good idea not to skip these steps.<br><br>
+<b>Dealing with DNS</b><br><br>
+	The first thing I did was edit the DNS for inessential.com. I mapped inessential.com to the Apache server, and added editorial.inessential.com, mapped it to a Manila server.<br><br>
+<b>Copying the Manila version of the site</b><br><br>
+	This is a step you probably won't have to take -- but I copied the Manila source of inessential.com from its then-current Manila server to another Manila server. (Why? Because the Manila version of inessential.com ran on the same machine that serves root updates for Manila. I couldn't add the static rendering feature to that machine without releasing it to all users, and it wasn't ready for release yet. Obviously that won't be an issue for you.)<br><br>
+	This other server is what the DNS entry for editorial.inessential.com got mapped to.<br><br>
+	After making the copy on the third server, I used the Server menu to change the site URL for the Manila site and map it inside Frontier to editorial.inessential.com. So editorial.inessential.com -- the Manila version of the site -- was then live and working.<br><br>
+	I should have, at this point, done a #redirect on the original server from inessential.com/* to editorial.inessential.com/*.<br><br>
+<b>Setting up a virtual host in Apache</b><br><br>
+	First I created the directory on the server where the static site will be rendered. Then I edited Apache's configuration file and re-started the http daemon.<br><br>
+	Whatever static server you'll be using, if you haven't set up virtual hosts before, or forget how, consulting the documentation for your static server is a good idea. That's what I did.<br><br>
+<b>Setting up the Manila server for static rendering</b><br><br>
+	I opened up the Control Panel in my browser for the Manila server. I did the normal steps for setting up static rendering on that server. I turned the feature on, and chose a base directory and URL for static rendering. I chose something reasonable, even though I knew I'd be changing the prefs for this particular site.<br><br>
+	See <a href="../reference/manila/staticRendering/serverSetup.html">How to Set Up Static Rendering for Manila Sites</a> for more information about setting up static rendering in the Control Panel.<br><br>
+<b>Setting up the Manila site for static rendering</b><br><br>
+	I next set up the site itself for static rendering, by following the steps in <a href="../reference/manila/staticRendering/introduction.html">What Is Static Rendering?</a><br><br>
+	I enabled it for this site, and turned on both automatic rendering and the Render this Page button, since I wanted to test both.<br><br>
+	The folder and URL calculated by Manila were wrong. In the Control Panel, I had set the base URL as http://static2.userland.com/, which meant the base URL for the static version was to be http:\/static2.userland.com/inessential/ -- luckily it's easy to set up special cases for Manila sites. One can over-ride the calculated URL and base folder or both.<br><br>
+	In Frontier itself, I opened up the Manila site, expanded the #newsSite table, expanded the staticSite table, and expanded the #ftpSite table. I edited the folder and changed the URL to http://inessential.com/.<br><br>
+<b>Testing rendering</b><br><br>
+	Next I went to the Admin page on editorial.inessential.com and rendered the entire site. It worked! Pages were rendered to disk, in the right places, and they were served by the static server.<br><br>
+	Then I tested automatic rendering, tested the Render this Page button, to make sure it all worked as expected. Tested Manila Express, to make sure the home page got re-rendered when using Manila Express.<br><br>
+	Testing is always a good idea, this way you can make sure you've got everything set up correctly.<br><br>
+<b>Broken links</b><br><br>
+	In an ideal world, this site would have been using the static rendering feature from the beginning. Then any links pointing to the site would work. But now I had the issue of existing links being broken.<br><br>
+	The problem, in a nutshell, was that Manila sites don't take an .html suffix at the end of requests. But on the static server .html suffixes are required.<br><br>
+	So, for instance, an existing link to http://inessential.com/linux/frontierunderwine would break -- the link needs to be http://inessential.com/linux/frontierunderwine.html.<br><br>
+	The chances of getting people with existing links to update all their links being nil, I decided to handle the problem on my end.<br><br>
+	Were I using WebSTAR as the static server, I'd just use RAW redirect files to handle the minus-.html requests. I'd write a script to automate the creation of these files. Were I using IIS -- well, I'm not sure what I would have done. Possibly written an ISAPI filter DLL. (Ugh -- surely there's an easier way, I just don't happen to know it.)<br><br>
+	Since I was using Apache, I knew I could use .htaccess files and specify redirects in there. First I gave permission to the directory my site is in so it would be allowed to use .htaccess files. Then I wrote a script that created an .htaccess file and set up redirects for all the site structure pages.<br><br>
+	I had the problem of dealing with calendar pages -- with help from people who know more about regex than I do, I came up with a rewrite rule that handled those cases. I revised my .htaccess-creator script to add the rewrite rule to my .htaccess file. (See the Make .htaccess File sample script -- coming soon.)<br><br>
+	Now: no more broken links.<br><br>
+<b>Getting the hang of workflow</b><br><br>
+	At first the workflow was a little hard to get used to -- but then the /editHomePage feature was added. Now I've got a bookmark that takes me to an editing form for my home page. When I click Post Changes, the static version of the home page is re-rendered automatically, and it opens in my browser.<br><br>
+	Since my site is a weblog, this does most of what I need.<br><br>
+	One thing I expected was that I'd have trouble knowing the difference at a glance between a static page and a Manila-served page. This was never an issue -- the presence of absence of the Editors only links at the top of the page alerts me immediately.<br><br>
+	I've also got bookmarks for the static home page and the Manila home page, so I can get to either site quickly and find the page I'm looking for.<br><br>
+<b>Summary</b><br><br>
+	This sounds like lots of steps, but the second time you do this it's easier. For instance, once you've set up the Manila server for static rendering, you don't need to do it again.<br><br>
+	If you've solved the problem of broken links for one site, hopefully you used a script to do it, and you can re-use that script for the next site.<br><br>
+	If you host many sites that do static rendering, then setting up virtual hosts, dealing with DNS, and so on will become second nature to you (if they're not already).<br><br>
+<b>Notes about caching</b><br><br>
+	I'm using Internet Explorer 5 for Windows and I have it set to check pages every time. If you don't have your browser set that way, sometimes you'll see an old version of a page. It's a good idea, when working with Manila sites in general, to turn off caching in your browser. Some browsers, unfortunately, allow you to set that pref but don't respect it -- IE 4.5 for Macintosh is one such browser. I've found Netscape for Macintosh to be better about not caching. (In fact, I set the cache size to 0 in Netscape for Macintosh.)<br><br>
+	Furthermore, some static servers maintain a cache. It wasn't a problem with my copy of Apache, but were I using WebSTAR I'd either turn off WebSTAR caching or write a script that flushes the cache periodically or whenever a page is rendered to the WebSTAR server.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$3498"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, March 28, 2000 at 2:48:32 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

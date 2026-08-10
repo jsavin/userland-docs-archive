@@ -1,0 +1,292 @@
+<html>
+  <head><title>Working with AppleScript</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">macintosh</a></font></td></tr></table></p>
+                    <h2>Working with AppleScript</h2>
+                    <p>We've done a lot of work to make Frontier easier for people with an AppleScript background. It's simpler now, because you can continue to use the AppleScript editing and debugging tools you already know. And we've moved many of the barriers out of the way.<p>
+
+This page has all the information you need to start working in Frontier. When and if you're ready for more, there are links that show you how to dive in deeper. But if you stay just with the features on this page, you will get many of the benefits listed in the following section.<p>
+
+<b>Why run AppleScripts in Frontier?</b><p>
+
+<ol>
+<li>AppleScripts can access Frontier's full verb set. Think of Frontier as a giant collection of debugged and documented and compatible OSAXen.<p>
+
+<li>Since Frontier is a fully PowerPC native environment, all its built-in verbs are also native. That means that text and other CPU-intensive operations run much faster on newer machines; up to 45 times faster. It's a major difference for web applications that process lots of text. <p>
+
+<li>AppleScripts can access data stored in Frontier's object database. It's fully native too, unlike the Macintosh OS. This can mean dramatically improved performance for scripts that assemble text and data from lots of different sources. <p>
+
+<li>AppleScripts are integrated into Frontier website building features. Macros can be written in AppleScript. Dynamic pages can be built by AppleScripts. <p>
+
+<li>Your scripts run in a multithreaded environment. This is especially important for CGI scripts running behind a web server such as WebStar. Frontier is the only environment that allows fully threaded AppleScript CGI execution.
+</ol><p>
+
+<b>Getting Started</b><p>
+
+Launch Frontier. Enter your name, organization and initials into the customization dialog. Click on OK. <p>
+
+Open the Workspace table by choosing Workspace from Frontier's Open menu. You'll see a table that looks something like this:<p>
+
+<center>
+<img src="../../frontierImages/initialworkspace.gif" height="121" width="322" border=0>
+</center><p>
+
+If you don't have a script called "hello" in your workspace table, you can create it. Choose "New Script" from the Table menu. Call it "hello" when prompted. Make it look like the below:<p>
+
+<center>
+<img src="../../frontierImages/helloworkspace.gif" height="136" width="318" border=0>
+</center><p>
+
+Tip: to choose AppleScript over UserTalk, click in the bottom of the window, to the left of the horizontal scroll bar. That's a pop-up menu that lets you choose your language.<p>
+
+Click in the run button and a Hello World dialog appears.<p>
+
+<b>Creating a new script</b><p>
+
+Choose the New Script command from the Table menu again.<p>
+
+Another script window opens. Choose AppleScript from the language pop-up. Enter a simple six-line script:<p>
+
+<center>
+<img src="../../frontierImages/workspacetest.gif" height="196" width="560" border=0>
+</center><p>
+
+The first line is a comment. Enter the line and then choose Toggle Comment from the Outliner menu in Frontier's menu bar. As you would expect, comment lines are not processed by the compiler. <p>
+
+This second line reads an object database location in the user.prefs table called name, and copies it to a local variable named username. Then the script displays a dialog asking for the user's name, copies the result back into a local, and then stores the result in the object database. The next time you run the script it will reflect the new value.<p>
+
+Now would be a good time to save changes. To do so, simply choose Save from the File menu. To run the script, click on the Run button in the window. You may get a syntax error, if so, an error info window will appear:<p>
+
+<center>
+<img src="../../frontierImages/workspaceerror.gif" height="116" width="365" border=0>
+</center><p>
+
+If you click on the Go To button in this window, it will take you to the line that contained the error.<p>
+
+<b>Scripts calling other scripts</b><p>
+
+One of the advantages of storing your AppleScripts in the workspace table is that you can easily build libraries of re-usable scripts. Let's build such a script.<p>
+
+Create a new script called circumference in the workspace table using the New Script command in the Table menu, as described above.<p>
+
+Enter the script as below, using the Return key to create a new line; using the Tab key to indent, and shift-Tab to outdent:<p>
+
+<center>
+<img src="../../frontierImages/circumferencescript.gif" height="161" width="368" border=0>
+</center><p>
+
+The script has now become part of the vocabulary of all scripts running in the Frontier environment.<p>
+
+You can call it from any other script by saying workspace.circumference (12), for example. <p>
+
+You can try it out from Frontier's Quick Script window. Choose Quick Script from the Open Menu, type the text as shown below, and click on the Run button.<p>
+
+<center>
+<img src="../../frontierImages/runcircumference.gif" height="110" width="361" border=0>
+</center><p>
+
+You can call this script from any other script that runs in the Frontier environment.<p>
+
+When you see a call to a script and want to jump to its definition, hold down the Command key and double-click on its name. Frontier will open the window containing the definition of the script. This can help you figure out what a script does.<p>
+
+<b>Built-in verbs</b><p>
+
+Frontier has a lot of built-in verbs, and you can call any of them from your AppleScripts. Basically, if the Macintosh Operating System has a way of doing something, we usually have a simplified interface accessible thru Frontier. <p>
+
+To see a list of all the verbs in Frontier, visit the "Frontier 5 Verbs" website.<p>
+
+<b>Editing scripts</b><p>
+
+Even though Frontier's built-in script editor offers the advantage of outline-oriented script editing for AppleScripts, we can't offer debugging features for AppleScripts, and we don't have any way of browsing AppleScript terminology resources. <p>
+
+Fortunately there are several AppleScript editors that solve these problems well, and even better, they support an Apple Event interface that allows them to edit scripts that live in other environments.<p>
+
+Here's how you do it with Late Night Software's Script Debugger:<p>
+
+<ol>
+<li>Click on the script in the workspace table to highlight it.<p>
+
+<li>Choose Edit with App from Frontier's Main menu.<p>
+
+<li>Choose the Script Debugger app from the standard file dialog. You'll only need to do this once, Frontier will remember the location of the editor.<p>
+
+<li>After you have debugged the script and are satisfied with the result, choose Save from Script Debugger's File menu. The changed script will be saved in its location in Frontier's object database.
+</ol><p>
+
+Calls to Frontier built-in verbs will appear in |pipes|. This is because the AppleScript interpreter doesn't understand Frontier's dot syntax for object database cell addresses. <p>
+
+You don't need to use pipes when you're editing the scripts in Frontier, because we automatically insert them for you. Script Debugger doesn't do this, so you'll see the pipes there, and when you save the scripts into Frontier the pipes will still be there. The scripts will still run correctly.<p>
+
+To edit the script in Frontier, check out "Chapter 7" of the User's Guide. It explains how to use the script editor. Or read the "Outliner Crib-Sheet" page which gives you a quick overview of Frontier's outliner script editor.<p>
+
+<b>The AppleScripts sub-menu</b><p>
+
+Check out the AppleScripts sub-menu of Frontier's Main menu. It contains three commands:<p>
+
+<ol>
+<li>Load AppleScript... presents a standard file dialog that allows you to choose an AppleScript file to load into Frontier's object database. The script is loaded into the Workspace table in Frontier.<p>
+
+<li>Load a Folder... presents a dialog allowing you to choose a folder. All the AppleScript files in the folder are loaded into a sub-table of the Workspace table.<p>
+
+<li>Load an OSAX... presents a standard file dialog that allows you to choose a Scripting Addition file. It's loaded into the system.extensions table in Frontier. Before loading an OSAX, be sure the name of the file is an "identifier", meaning that its name contains no blanks, and only contains alphabetic and numeric characters.<p>
+
+This command is necessary if you want to call an OSAX function from a UserTalk script. AppleScripts running in Frontier can access OSAXes in the usual way, type the name of the verb and parameters as you would in any other script editor.
+</ol><p>
+
+<b>Other places to add scripts</b><p>
+
+You can write agent scripts that run in the background, scripts that run when Frontier starts up and shuts down, you can add scripts to Frontier's menu bar, CGI scripts that run behind a web server, scripts that run in response to an incoming Apple Event, scripts that run every hour on the hour, or every night at 2AM. All these options are available from the New Script dialog, discussed above.<p>
+
+<b>Workspace and beyond</b><p>
+
+The workplace table is a nice sandbox for learning how Frontier can make your AppleScripts more powerful and run more quickly. When you're ready to branch out, let Frontier's built-in Navigators guide you thru the other features of the Frontier system. Here's what a Navigator looks like:<p>
+
+<center>
+<img src="../../frontierImages/mainnavigator.gif" height="141" width="291" border=0>
+</center><p>
+
+When you choose an item from the popup menu in a Navigator window, the explanation changes. When you click on Go There, the table opens. The Navigator window stays open. More information is at "The Importance of Navigators" page.<p>
+
+<b>Where to go</b><p>
+
+When you're ready for more Frontier, check out the <a href="../../stories/storyReader$1045.html">Explorer's Guide to Frontier</a>, the second chapter of the Frontier User's Guide. <p>
+
+For more information on editing scripts with Script Debugger, check out the "Editing AppleScripts using Script Debugger" page.<p>
+
+Mason Hale wrote an essay shortly after switching from AppleScript to Frontier's built-in UserTalk language. It's an interesting perspective for anyone who's hitting the power limits on AppleScript's runtime environment. See "Mason compares AppleScript and Frontier".<p>
+
+For more info on the Open Scripting Architecture, see the "UserTalk Everywhere" page.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1035"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">macintosh</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, January 8, 1998 at 12:20:14 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

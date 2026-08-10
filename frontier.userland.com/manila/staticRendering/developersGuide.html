@@ -1,0 +1,174 @@
+<html>
+  <head><title>Developer's Guide to Static Rendering</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="caseStudy.html" title="Static Rendering Case Study">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">What Is Static Rendering?</a></font></td></tr></table></p>
+                    <h2>Developer's Guide to Static Rendering</h2>
+                    <p><b>Overview</b><br><br>
+	The Manila static rendering feature allows for more than just simple creation of static pages from Manila websites.<br><br>
+	You can customize how the site is rendered.<br><br>
+	You can do multiple renderings of the same Manila site -- for instance, you could do a normal rendering, a print-friendly rendering, and a high-graphics rendering.<br><br>
+	Or you can render pages to a static server -- but the pages could contain PHP or .asp code that runs on the static server. (Which then isn't really a static server,  though we still call it that to distinguish it from a Manila server.)<br><br>
+	Any of these customizations requires some knowledge of Frontier's website framework. If you haven't learned the website framework yet, a good place to start is with the tutorial that accompanies Frontier.<br><br>
+<b>Where the static site exists</b><br><br>
+	In a Manila site that does static rendering, the static version of the site exists as kind of a shadow site within the Manila site. It's stored in the #newsSite table, in a staticSite subtable.<br><br>
+	If you take a look at it, you'll see that it looks much like a traditional website framework site. It is a traditional website framework site, with just a few differences:<br><br>
+	It's managed by Manila. The filters call Manila scripts. The pages inside the static site are placed there by Manila. It lacks a template and a glossary because it uses the template and glossary of the parent site (the Manila site).<br><br>
+<b>Customizing static rendering</b><br><br>
+	Say, for instance, you want to change how your static site is rendered. Perhaps you don't want to share the template with the Manila site.<br><br>
+	Here's what you do:<br><br>
+	Edit the firstFilter script in the #filters table for the static site. Currently it just calls manilaSuite.staticRendering.filters.firstFilter. Instead, make your firstFilter a copy of manilaSuite.staticRendering.filters.firstFilter. Comment out the lines (in your copy) that refer to the Manila template.<br><br>
+	Then, in the static site, create a #template object and edit it, add &#123;bodytext&#125; and other macros as needed.<br><br>
+	Now, when you render a page in this site via Manila, the static site will be rendered through your custom template.<br><br>
+	Note: there's nothing you need to change in manila.root, you're just customizing the static version of a Manila site.<br><br>
+	You can change lots of other details about how static pages are rendered by doing similar customization. The firstFilter script is one of the major keys. Another important key is the #prefs table for your static site.<br><br>
+<b>Creating multiple renderings</b><br><br>
+	You can create multiple static sites, each one rendered differently. Start by copying the staticSite table in the #newsSite table of your Manila site. Call it staticSitePrintFriendly. Then change some things about it -- starting with where it gets rendered, so your experimental copy doesn't over-write the normal static rendering. (In other words, edit the #ftpSite in staticSitePrintFriendly.)<br><br>
+	You might, for instance, create a very plain template with no graphics in order to build a print-friendly version. (See the &quot;Customizing static rendering&quot; headline above.)<br><br>
+	Manila won't build this alternate version for you automatically -- but it's easy to tell Manila to build the site.<br><br>
+	To render the entire site, call manilaSuite.staticRendering.utilities.renderWholeSite (adrManilaSite, adrStaticSite).<br><br>
+	The first parameter is the Frontier address of the Manila site, something like @myFirstSiteManilaWebsite. The second parameter is the address of your static site, something like @myFirstSiteManilaWebsite.["#newsSite"].staticSitePrintFriendly.<br><br>
+	To render just a specific page in the print-friendly site, call manilaSuite.staticRendering.renderPage (relativePath, adrManilaSite, adrStaticSite).<br><br>
+	relativePath is a slash-delimited path to the page you want to render. It's relative to the site itself. For instance, to render the home page, relativePath would be "/"; to render a page in the calendar, it might be "/2000/03/21"; to render a site structure page, it might be "/favorites/bands/camperVanBeethoven."<br><br>
+	adrManilaSite and adrStaticSite are the same as with the call to renderWholeSite, they're the addresses of the Manila site and the static site, respectively.<br><br>
+	You can create as many different static renderings as you want.<br><br>
+<b>Including PHP or .asp (etc.) code</b><br><br>
+	Imagine that in the static version of your site you want to embed some code that pulls some text out of an external database.<br><br>
+	In the Manila site, perhaps you don't need this, or you've written a macro to do it for you.<br><br>
+	You might change your macro that so it does one thing when running inside a Manila site -- but when running in a static rendering context, instead it embeds code that runs on your chosen (not-so) static server.<br><br>
+	Your macro can call manilaSuite.staticRendering.isStaticRendering () to determine the context. If it's doing a static rendering, then the script returns true -- in which case your macro returns a block of PHP code or whatever.<br><br>
+	(Note: in order to use server-specific scripting languages, it's often necessary to use the correct suffix, .php3 or .nclk or .asp or .shtml or whatever. You can change the suffix for your static site by editing it in the #prefs table of your static site.)<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$3499"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="caseStudy.html" title="Static Rendering Case Study">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">What Is Static Rendering?</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, March 28, 2000 at 12:10:41 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

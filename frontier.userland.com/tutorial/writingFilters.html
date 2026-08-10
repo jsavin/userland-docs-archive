@@ -1,0 +1,168 @@
+<html>
+  <head><title>Writing Filters</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="fourthMacro.html" title="Your Fourth Macro">Prev</a> | <a href="writingOutlineRenderers.html" title="Writing Outline Renderers">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Tutorial</a></font></td></tr></table></p>
+                    <h2>Writing Filters</h2>
+                    <p><p><b>What are filters?</b>
+<p>Filter scripts act on the page at various times during the rendering process. You can sometimes do things with filters that are difficult to do with macros. For instance, you might want to replace every occurence of a word with another word. Or you might want to send email somewhere every time a certain page is rendered. And so on.
+<p><b>The #filters table</b>
+<p>Look inside the #filters table in the tutorial website. There are three scripts: finalFilter, firstFilter, and pageFilter. Note that each script takes one parameter, adrPageTable, the address of the page table.
+<p><b>firstFilter</b>
+<p>This script runs after the page table has been initially built but before directives in the page have been added to the page table. The page has not yet been rendered.
+<p><b>pageFilter</b>
+<p>This script runs after directives have been gathered from the page and added to the page table.
+<p>The page has not had the template added to it yet, and no macro processing has yet happened.
+<p>By default, this filter calls html.addPageToGlossary to add the current page to the glossary for this site.
+<p>To access the text of the page before it's been rendered, refer to adrPageTable^.bodyText.
+<p><b>finalFilter</b>
+<p>This filter is called last, after the page has been entirely rendered. The rendered text of the page is in the page table: refer to adrPageTable^.renderedText.
+<p><b>Writing a simple filter</b>
+<p>Open the finalFilter script. A simple filter will replace every occurence of the word foo with the word bar.
+<p>Edit the script to look like this:
+<p><pre>on finalFilter (adrPageTable)
+&nbsp;&nbsp;&nbsp;&nbsp;local (s = adrPageTable^.renderedText) //get the rendered text into s
+&nbsp;&nbsp;&nbsp;&nbsp;s = string.replaceAll (s, "foo", "bar") //replace all occurences of foo with bar
+&nbsp;&nbsp;&nbsp;&nbsp;adrPageTable^.renderedText = s //replace rendered text with s
+&nbsp;&nbsp;&nbsp;&nbsp;return (true) //filters always return true</pre>
+<p><b>Walk-through</b>
+<p>The first and last lines in a filter script should never change. Filters always take the address of the page table as a parameter, and they always return true.
+<p>The local declaration sets the variable s to the contents of the rendered text, which are stored in the page table.
+<p>The next line calls string.replaceAll -- <a href="http://docserver.userland.com/string/replaceAll">http://docserver.userland.com/string/replaceAll</a> -- to replace all occurences of foo with bar in s.
+<p>The next line sets the rendered text equal to the contents of s.
+<p>That's it -- any time a page in this site has the word foo, the filter will change that to bar. You can try it out: edit one of the pages in the tutorial site to include the word foo, preview the page, and verify that it now says bar where you typed foo.
+<p>Since web pages are strings, the string verbs are very useful in filter scripts. DocServer has lots of pages on the string verbs: <a href="http://docserver.userland.com/string/">http://docserver.userland.com/string/</a><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$275"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="fourthMacro.html" title="Your Fourth Macro">Prev</a> | <a href="writingOutlineRenderers.html" title="Writing Outline Renderers">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Tutorial</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:04:47 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

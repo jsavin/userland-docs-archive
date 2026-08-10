@@ -1,0 +1,180 @@
+<html>
+  <head><title>How Manila Communicates with a Search Engine</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="searchingMultipleSites.html" title="Searching Multiple Sites">Prev</a> | <a href="featureOverview.html" title="Search Engine Differences">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">searchEngine</a></font></td></tr></table></p>
+                    <h2>How Manila Communicates with a Search Engine</h2>
+                    <p><p><b>Overview</b>
+<p>This technote describes how a new or changed page is sent from a Manila site a search engine for indexing.
+<p><b>Manila site setup</b>
+<p>A Manila site must have its searching prefs set up, via the Searching page in the site prefs section. The defaults in this section are usually acceptable if your search engine server is a Frontier server. You will need to specify the IP address or domain name of the search engine server.
+<p>The search engine server may be the same machine that's hosting the Manila site, but it doesn't have to be. All communication from the Manila site to the search engine server is via XML-RPC, using the <a href="../../stories/storyReader$242.html">Search Engine XML-RPC interface</a>.
+<p><b>Callbacks</b>
+<p>When a message is added in Manila, the callbacks in the config.mainResponder.callbacks.addMessage callbacks table are called.
+<p>When a message is edited in Manila, the callbacks in config.mainResponder.callbacks.editMessage are called.
+<p>These callbacks are called by mainResponder.discuss.addMessage and mainResponder.discuss.postEditedMessage.
+<p>In each table is a script called manila. If it's a new message, manilaSuite.callbacks.newStoryCallback is called. If it's a changed message, manilaSuite.callbacks.changedStoryCallback is called.
+<p>These scripts are very similar. In fact, there is a fair amount of common code that will be factored out in the future. In the meantime, you can learn what happens by looking just at one of them.
+<p><b>manilaSuite.callbacks.newStoryCallback</b>
+<p>This script does two main things:
+<p><ol><li>It sends email notification of a new story, if that's how the prefs are set up.
+<p><li>It calls a script which sends the page to the search engine server, if the prefs say to.</ol>
+<p>Before calling the script which handles communicating with the search engine server, it first checks to be sure that:
+<p><ul><li>The site has searching prefs.
+<p><li>The search prefs specify that the site should be indexed.
+<p><li>A non-empty domain name or IP address of the search engine server has been specified.</ul>
+<p>If all the above is true, then the script calls manilaSuite.search.threadedIndex, passing it the address of the new message's table in discussion group storage.
+<p><b>manilaSuite.search.threadedIndex</b>
+<p>This script launches a new thread and returns right away, so the page being built isn't delayed while Manila gathers the page information that it sends to the search engine server.
+<p>The script that is launched in the new thread is manilaSuite.search.indexMessage.
+<p><b>manilaSuite.search.indexMessage</b>
+<p>This is the script that does the bulk of the work. It takes the address of a message table in discussion group storage, packages up the information in a table, and sends the information to the search engine server via asynchronous XML-RPC.
+<p>First it gets the address of the Manila site. To do so, it looks in the prefs table in the #discussionGroup table. The prefs table should contain an adrMsgReader element that is the address of the msgReader page for this site. If it fails to get the address, the error is logged in the guest database log, in the Manila Search Engine Indexer Errors table.
+<p>Then it checks to be sure the message wasn't deleted. If it has been deleted, it doesn't get indexed.
+<p>Then it gets the title, text, creation date, and last modification date from the message table. From the Manila site it gets the site name and site URL. Any errors are logged.
+<p>Then the script gets the URL of the page. It might be just a discussion group message, or a story with a storyReader$ URL. It might be in the site structure, or it might be in the calendar structure of the site. The order of preferred URLs is: calendar structure, site structure, storyReader$, msgReader$, from most preferred to least preferred.
+<p>If it's only a message -- if it only has a msgReader$ URL -- then it gets indexed only if the Manila site searching prefs specify that discussion group messages are to be indexed as well as stories.
+<p>Then the script gets information about the search engine server from the Manila site. It gets the port, domain name or IP address, RPC path, and the name of the XML-RPC procedure to call.
+<p>The second-to-last thing the script does is actually send the page to the search engine server via asynchronous XML-RPC.
+<p>Finally, the script logs the fact that a page was sent to the search engine server to be indexed. The information is stored in the guest database log, in the Manila Search Engine Indexer table.
+<p>That's it.
+<p><b>Troubleshooting</b>
+<p>If you don't think your Manila pages are being sent to your search engine server, even though you set up prefs in Manila and your search engine server appears to be functioning, try these things first.
+<p><ul><li>Make sure the adrMsgReader item in #discussionGroup.prefs is correct. It must be a valid address, the address of the msgReader page in your Manila site.
+<p><li>Make sure you have config.mainResponder.callbacks.addMessage and config.mainResponder.callbacks.editMessage tables, and that each of those contains a script called manila. Make sure that those scripts call manilaSuite.callbacks.newStoryCallback and manilaSuite.callbacks.changedStoryCallback, respectively.
+<p><li>Open your log and look at the table for Manila Search Engine Indexer and Manila Search Engine Indexer Errors. Those will tell you exactly what's going on.
+<p><li>Check your user.betty.queueOutgoing table. If there are problems communication with the search engine server, your XML-RPC messages will gather here. Manila gives an XML-RPC message just two chances to get to the search engine server, otherwise it deletes the XML-RPC message. This is so busy servers with lots of content don't get bogged down.</ul><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$2848"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="searchingMultipleSites.html" title="Searching Multiple Sites">Prev</a> | <a href="featureOverview.html" title="Search Engine Differences">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">searchEngine</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, August 20, 2002 at 4:37:31 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

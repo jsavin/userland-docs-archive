@@ -1,0 +1,924 @@
+<html>
+  <head><title>Frontier 5.1 Change Notes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Frontier 5.1 Change Notes</h2>
+                    <p><p><b>These are the changes to Frontier since 5.0.1.</b>
+<p>Root changes are listed first, then <a href="storyReader$1060.html#appchanges">app changes</a>.
+<p><b>Root Changes</b>
+<p>batchExporter.batchExport
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Add file suffixes on Windows -- Macs too if pref is set.
+<p>bbsite.data.virginSite [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed prefs: autoParagraphs, clayCompatibility, and activeURLs. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;To use these fixed prefs, delete your table at websites.bbSite. 
+<p>eudora.attachFiles [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Small address bug fix. 
+<p>FinderMenu.getSelectionList [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Bug fix -- wasn't returning a list of filespecs, now it is. 
+<p>netEvents.listenThread [Mac] 
+<p>netEvents.listenStream [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Changed thread.sleepFor (0) to sys.systemTask (), 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;at the suggestion of Alan German. 
+<p>op.outlineToList 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optional flPreserveBlanks parameter. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Preserves blank lines. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>suites.droplet.exportFile [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed small address bug. 
+<p>suites.FilemakerLib [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Most scripts now take an optional reportError parameter. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It defaults to false, but when it's true the script returns a scriptError 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;when it fails instead of simply returning false. 
+<p>suites.people 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.scripting.com/frontier5/people/">http://www.scripting.com/frontier5/people/</a> 
+<p>suites.webEdit
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Collaborative software for website teams.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.scripting.com/frontier5/howTos/webEdit.html">http://www.scripting.com/frontier5/howTos/webEdit.html</a>
+<p>system.menus.helpMenu [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Bring web browser to front. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Open local copies of Website and Scripting tutorials. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added menu items. 
+<p>system.menus.helpMenu [Win] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Open local copies of Website and Scripting tutorials. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added menu items. 
+<p>system.menus.menuBar [Mac] 
+<p>system.menus.menuBar [Win] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;In the Web menu one can now start and stop Frontier's http server and set its port. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New Page... item added to Web menu -- create a page with a title. 
+<p>system.menus.scripts.dbSearch 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fix for running out of memory on Macs. 
+<p>system.menus.scripts.jumpCommand 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't add to jumplist if address is already in permanent jump list. 
+<p>system.menus.scripts.openHelpPage 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Open a Help Menu page. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The page may be local -- if so, find it and open it. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If not found, open it on the web. 
+<p>system.menus.scripts.serverMenuItem 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Menu formula item for starting and stopping Frontier's web server. 
+<p>system.startup.startupScript 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Set default browser on Windows at startup. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Empty user.inetd.listens table on startup. 
+<p>system.verbs.builtins.betty 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/18/98: code clean-ups. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;4/27/98: avoid table assignment error. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The name "betty" refers to the new server architecture for 5.0.2. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The name will stay with us, in the form of a new built-in table, even as the project becomes part of
+<p>&nbsp;&nbsp;&nbsp;&nbsp;the flow of the Frontier update process. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Long live Betty! 
+<p>system.verbs.builtins.date.versionLessThan 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This version fixes a bug where, for example, 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;a version 5.0.2b2 would be greater than version 5.0.2. 
+<p>system.verbs.builtins.dll 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Glue scripts. 
+<p>system.verbs.builtins.export.addToLog 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Re-set target. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Allow for optional "notes" parameter. 
+<p>system.verbs.builtins.export.card.doExport 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Append ".ftds" for desktop scripts on Macs is pref is set. 
+<p>system.verbs.builtins.export.commands.export 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Prepend parent table address to exported items on Windows. 
+<p>system.verbs.builtins.export.importFolder 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Had never been updated for Frontier 5 or Windows. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It could only read from the resource fork. Oops. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed the first parameter, the address of the table we're going to import into. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This never worked, because it depended on the folder name being the same as the table name. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This can't be true due to limits in the file systems. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Instead, we use the address that's stored in each of the files. 
+<p>system.verbs.builtins.export.sendFolder 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;If a folder or file name contains a forward-slash, change it to a hyphen. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;We were only checking for backslash, but Frontier/Win sees a forward-slash as special too. 
+<p>system.verbs.builtins.export.sendToDesktop 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Updated for Frontier 5. 
+<p>system.verbs.builtins.fatPages 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/23/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Handle importing odb desktop scripts. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fatPages.importFatFile now doesn't open the object for editing. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Better memory handling. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Rebuilds Suites submenu when Suite is imported. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Factored out some duplicate code. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Typo in fatPages.getFromFile fixed 4/27/98. 
+<p>system.verbs.builtins.file.getEndOfFile 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New verb. 
+<p>system.verbs.builtins.file.getPathChar 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now kernelized. 
+<p>system.verbs.builtins.file.getPosition 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New verb. 
+<p>system.verbs.builtins.file.getSpecialFolderPath 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added Temporary Items support on Windows. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/25/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug when volume was "" and folder was "Temp" (on Windows). 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>system.verbs.builtins.file.setPosition 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New verb. 
+<p>system.verbs.builtins.file.sureFilePath 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimized. 
+<p>system.verbs.builtins.file.sureFolder 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimized. 
+<p>system.verbs.builtins.file.volumeFromPath 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Adds the path character on Windows. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.volumeFromPath (frontier.getProgramPath ()) 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;D:\
+<p>system.verbs.builtins.file.writeWholeFile 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Open file before writing and closing. 
+<p>system.verbs.builtins.Frontier.clickers.["type????"] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Free local variable memory. 
+<p>system.verbs.builtins.Frontier.clickers.typeTEXT 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/23/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Text files fix: when opening an already-open plain text file, 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;just bring the window to front. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call fatPages.fileIsFat. 
+<p>system.verbs.builtins.Frontier.version 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5.1
+<p>system.verbs.builtins.html.addPageToGlossary 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Avoid possible name collisions -- removed with adrpagedata statement. 
+<p>system.verbs.builtins.html.buildObject 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Only empty the pagetable if it's the statically allocated one, websites.["#data"]. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This allows the websiteFramework responder to fill the pagetable with all the info about the
+<p>&nbsp;&nbsp;&nbsp;&nbsp;HTTP request. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Small optimizations and bug fixes. 
+<p>system.verbs.builtins.html.buildOnePage 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call file writer startup script. 
+<p>system.verbs.builtins.html.buildPageTable 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The gather-directives loop is now kernelized. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Allow for rendering objects that are local variables. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Check for trailing slash in url. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Various optimizations. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Respects useKernelCode pref. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Provide check for type of tools and glossary entries. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Support for the website framework responder. 
+<p>system.verbs.builtins.html.callFileWriterShutdown 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call file writer shutdown script. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/23/98: Now preview-savvy. 
+<p>system.verbs.builtins.html.callFileWriterStartup 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call file writer startup script. 
+<p>system.verbs.builtins.html.cleanForExport 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now a kernel call. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Takes optional adrPageTable param. 
+<p>system.verbs.builtins.html.commands.importWebsite 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixes error when no windows are open or frontmost window doesn't have an address in the odb. 
+<p>system.verbs.builtins.html.commands.loadImageFile 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Works as expected when the current selection is an item in an #images table. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Cosmetic change: added colon to end of prompt. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/25/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Don't innerCase name if the name doesn't contain spaces. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>system.verbs.builtins.html.commands.newPage 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Create a new page with a title. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Called from Web menu. 
+<p>system.verbs.builtins.html.commands.newSite 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Add trailing slash to site URL. 
+<p>system.verbs.builtins.html.commands.releaseRenderedPage 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Prompt for website name if nothing is selected. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Bring browser to front if user.webBrowser.bringToFrontOnPreview is true. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call file writer startup script. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Prevent the publishing of #templates, nil objects, #tools objects, and so on. 
+<p>system.verbs.builtins.html.commands.releaseTable 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When a table has been published, either 1) open the default page in the browser, or 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;2) open the last rendered page if Frontier doesn't know which page was the default. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;No more "finished publishing" dialog in Frontier. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Prevent the publishing of the #prefs table, #glossary table, and so on. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Uses new fileWriters scripts. 
+<p>system.verbs.builtins.html.data.logMacroError 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Logs macro errors. Called from kernel. 
+<p>system.verbs.builtins.html.data.newSiteTemplate.["#filters"] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed first-char-enlarging from new site filter. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Also normalized parameter as adrPageTable. 
+<p>system.verbs.builtins.html.data.processMacrosCallback 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calls html.cleanForExport with adrPageTable param. 
+<p>system.verbs.builtins.html.data.standardMacros.bgImageRef 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Ignores background image directives that contain a / character 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;or that end with a .gif or .jpg suffix. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns "" when an empty background is specified. 
+<p>system.verbs.builtins.html.data.standardMacros.bodyTag 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/3/98: added support marginheight and marginwidth. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/3/98: Got rid of the extra space that sometimes appeared before the attributes in the body tag. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Support onload and onunload parameters. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;To use in your scripts, use two new directives: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;#onload 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;#onunload 
+<p>system.verbs.builtins.html.data.standardMacros.embedStyleSheet 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Embed a named style sheet (from within a #styleSheets table) 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;in a page. Call from the pageHeader attribute. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optional param is the name, default is default. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Rendered stylesheets are cached by mod date. 
+<p>system.verbs.builtins.html.data.standardMacros.frontierLogo 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now points to <a href="http://www.scripting.com/frontier5/">http://www.scripting.com/frontier5/</a>, as it should. 
+<p>system.verbs.builtins.html.data.standardMacros.glossaryPatcher 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Kernel verbs. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Respects useKernelCode pref. 
+<p>system.verbs.builtins.html.data.standardMacros.glossSub 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added support for optional anchor param. 
+<p>system.verbs.builtins.html.data.standardMacros.imageRef 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added optional class parameter. 
+<p>system.verbs.builtins.html.data.standardMacros.linkNext 
+<p>system.verbs.builtins.html.data.standardMacros.linkPrev 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/21/98: Find whole words, not substrings. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fix bugs with case-sensitivity and addresses containing brackets. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calls html.getPath. 
+<p>system.verbs.builtins.html.data.standardMacros.linkStyleSheet 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Create a link to an external style sheet. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Also: render the style sheet and write to disk. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't write to disk if the file exists and is up-to-date. 
+<p>system.verbs.builtins.html.data.standardMacros.metaTags 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fix so that unwanted paragraph tags shouldn't get accidentally generated. 
+<p>system.verbs.builtins.html.data.standardMacros.navbar 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Generalized macro for creating text-based navbars. 
+<p>system.verbs.builtins.html.data.standardMacros.outlineSite 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now compatible with website framework responder. 
+<p>system.verbs.builtins.html.data.standardMacros.pageHeader 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't add javascript if javascript is "". 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See Jeff Willden's on the Frontier-Central list 4/18/98. 
+<p>system.verbs.builtins.html.data.standardMacros.spacePixels 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;4/27/98: fixed height/width transposition. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Use #spaceGif directive to specify your own space gif. 
+<p>system.verbs.builtins.html.data.textFileReaders 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Slight change to text file readers behavior. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Needed for ContentServer. 
+<p>system.verbs.builtins.html.expandURLs 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Expand URLs in a string. 
+<p>Glue script for kernel call. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Doesn't require a set-up pageTable. 
+<p>system.verbs.builtins.html.fileWriters 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/21/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bug fixes. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calls html.getSiteFolder for getting the folder of a site. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Table of scripts that write files. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Handle case when ftpsite.folder is a script. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/20/98: Call html.getSiteTable to get address of ftpSite. 
+<p>system.verbs.builtins.html.ftp 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;ftp uploads. 
+<p>system.verbs.builtins.html.ftpText 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Write the text of the page. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now shorted to call html.writeFile. 
+<p>system.verbs.builtins.html.getFileName 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Send adrObject parameter to html.normalizeName. 
+<p>system.verbs.builtins.html.getFileWriterStorage 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Get the address of the file writer storage table for the current thread. 
+<p>system.verbs.builtins.html.getImageData 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call html.writeFile. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Allow for: nested images tables and an alternate name for images tables. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Two new prefs: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;imageFolderName = name of images folder and #images table. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;imageFolderSubtables = true to allow searching in subtables. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/17/98: broke grandfathering of "images" table -- now fixed. 
+<p>system.verbs.builtins.html.getOneDirective 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/21/98: Don't re-evaluate -- it's already done by the kernel. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/17/98: now calls html.runDirectives and html.runOutlineDirectives. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removes some code duplication. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Is now accurate. 
+<p>system.verbs.builtins.html.getPagePref 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;4/12/98: call html.getPref when the page is the current page. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/3/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small optimizations and bug fixes. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Now runs in average 1 to 3 ticks on my machine. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/17/98: major clean-up of this code. 
+<p>system.verbs.builtins.html.getPath 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/21/98: Compatible with .wsf responder. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can handle table as adrSource. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/17/98: Revised for performance -- now much faster. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Calculates a URL between any two odb pages. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Generates relative or fully-qualified URLs, depending on the presence of an #ftpSite table. 
+<p>system.verbs.builtins.html.getPref 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now a kernel call. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't assume that the page table is at websites.#data. 
+<p>system.verbs.builtins.html.getSiteFolder 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns the actual path of the site's folder. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Handles case when folder is a script. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Handles case when ftpSite.folder isn't defined. 
+<p>system.verbs.builtins.html.getWebsitesFolder 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call frontier.getProgramPath rather than frontier.getFilePath. 
+<p>system.verbs.builtins.html.init 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Add a few new prefs. 
+<p>system.verbs.builtins.html.inResponder 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Return true if running inside the website framework responder. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Pass adrPageTable as parameter. 
+<p>system.verbs.builtins.html.loadImageFile 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Only convert to innerCase name if filename contains spaces. 
+<p>system.verbs.builtins.html.menu.addHtmlTag 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Update the window: avoid the weird wp display bug. 
+<p>system.verbs.builtins.html.menu.insertMacro 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Common script for inserting macros. 
+<p>system.verbs.builtins.html.menu.theMenu 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Table submenu. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added Font item to Format submenu. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added div and span tags to Part submenu. 
+<p>system.verbs.builtins.html.normalizeName 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New optional parameter: adrObject -- so we can handle names 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;that come from objects other than the one being rendered. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Normalize folder names. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Speed boost: 4/13/98. 
+<p>system.verbs.builtins.html.processMacros 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/22/98: Now takes optional adrPageTable parameter. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now a kernel call. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Includes comments regarding modifying this script for double-byte language support. 
+<p>system.verbs.builtins.html.refGlossary 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Changed html.normalizeName call to string.dropNonAlphas: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Same result in this context, better performance. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Support for the website framework responder. 
+<p>system.verbs.builtins.html.runDirective 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now a kernel verb. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Respects useKernelCode pref. 
+<p>system.verbs.builtins.html.runDirectives 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now a kernel verb. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Respects useKernelCode pref. 
+<p>system.verbs.builtins.html.runOutlineDirectives 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now a kernel verb. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Respects useKernelCode pref. 
+<p>system.verbs.builtins.html.tenderRender 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When rendering tables, don't center them, and add a cellpadding of 3. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;For sub-items that are tables, if it contains one item, say "1 item" instead of "1 items". 
+<p>system.verbs.builtins.html.utilities.renderStyleSheet 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Renders a three-level outline as a style sheet. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Caches the rendered outlines. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Doesn't write to disk if the copy on disk is up-to-date. 
+<p>system.verbs.builtins.html.writeFile 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Abstracted file writer script. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Handle case when ftpsite.folder is a script. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/23/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Store flPreview flag in temp fileWriter storage, 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;so shutdown script can see if this was a preview. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Don't rely on the pagetable still being set up when shutdown is running. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>system.verbs.builtins.inetd 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/21/98: fixed adrScript/adrScript^ typo in inetd.supervisor. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Reviewed and cleaned up. 
+<p>system.verbs.builtins.op.findNext 
+<p>Optional wholeWords parameter, defaulting false. 
+<p>Change was needed here because next and prev html macros 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;would sometimes find substrings. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;
+<p>system.verbs.builtins.pict.pictToPicture [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed small address bug. 
+<p>system.verbs.builtins.search.replace 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Doesn't take a parameter -- fixed the glue. 
+<p>system.verbs.builtins.semaphore 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Glue for semaphore verbs. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;semaphore.lock 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;semaphore.unlock 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;semaphore.unlockAll 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;You should use the semaphore verbs instead of the semaphores verbs. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Note no trailing s.) 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>system.verbs.builtins.string.dropNonAlphas 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now a kernel call. 
+<p>system.verbs.builtins.string.getRandomPassword 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Generate a random password numchars long. 
+<p>system.verbs.builtins.string.innerCaseName 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Crashing NT bug fixed. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Handle names with trailing spaces without error. 
+<p>system.verbs.builtins.string.parseAddress 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Glue for the string.parseAddress verb. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;string.parseAddress ("ralph.foo.[\"#bar"]") 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"ralph", "foo", "#bar"} 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;string.parseAddress (@html.buildOnePage) 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"system", "verbs", "builtins", "html", "buildOnePage"} 
+<p>system.verbs.builtins.table.getSelection 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Returns a list of addresses of what's selected. 
+<p>system.verbs.builtins.table.gotoAddress 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Rationalized. Rare bug with oddly-named tables fixed. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;It should now select the address in all cases -- 4/27/98. 
+<p>system.verbs.builtins.table.surePath 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Modified to use string.parseAddress. 
+<p>system.verbs.builtins.table.tableContains 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/21/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use parentOf instead of string manipulation. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;More reliable, will work with guest databases. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed a bug caused by addresses sometimes having "root." at the beginning, sometimes not. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed case-sensitivity bug. 
+<p>system.verbs.builtins.tcp 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Kernel calls instead of NetEvents calls for Macintosh. 
+<p>system.verbs.builtins.webserver 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/23/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fix unwanted %2Fdefault/ redirections. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/21/98: 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Removed calls to webserver.init. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Added re-direction for requests that lack a slash. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Responder conditions can be scripts. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Handles default responder default path transparently. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;webserver.init creates empty realms table. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Removed init flag. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/18/98: Major changes... 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This code has been reviewed and heavily revised. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ODB and file responders are now the same, the default responder. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can take addresses in place of responder tables or responder methods. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The website framework responder handles images. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.scripting.com/frontier5/betty/">http://www.scripting.com/frontier5/betty/</a> 
+<p>system.verbs.builtins.xml 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;XML verbs. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/18/98: added xml.convertToDisplayName. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Converts a serialized name to a display name. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<p>system.verbs.globals.callScript 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Glue script. 
+<p>system.verbs.traps.OHIO.init [Mac] 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fix for droplets: reference to system.menubars changed to system.menus.sharedMenus. 
+<p>user.html.renderers.cadillac 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Speed boosts. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fix for truncation caused by greater than 255 character lines. 
+<p>webBrowser.callBrowser 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Use dll.call verb instead of phased-out callDll verb. 
+<p>webBrowser.data.ddeDLL 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Uses user.webBrowser.ddeInst instead of user.ddeInst 
+<p>webBrowser.getDefaultBrowser 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;5/23/98: Use file.findApplication ("htm") on Windows. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Remove work-around code. 
+<p>webBrowser.getFrontWindowSource 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Switched call to NetEvents to tcp.httpClient call. 
+<p>webBrowser.isRunning 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Don't rely on user.webBrowser.currentid. 
+<p>webBrowser.openURL 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Now Netscape/Windows re-uses browser windows too. 
+<p>webBrowser.quit 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Be sure browser is running and Frontier knows the app id.
+<p><b><a name="appchanges">App changes</a></b>
+<p>XML Framework
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New XML verbs for compiling, de-compiling, and storing XML structures.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Implemented xml verbs in the kernel.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;xml.compile/xml.decompile round trip is some 20x faster than previous script version.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed xml.getAddressList silent failure.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If something other than the address of a table is passed to this verb, an appropriate error is generated.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This bug/fix applies to all xml verbs that take table parameters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed xml.addValue, xml.addTable.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If one of more items have been deleted from the table, new items are serialized properly.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug putting addresses in lists.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;More generally, there was a remaining bug getting the full path of a table item, if a local table was assigned to a global, or vice-versa.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This bug lead to a failure in xml.getAddressList, as called from betty.rpc.client.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;xml.compile no longers truncates values greater than 255 characters.
+<p>TCP verbs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;TCP verbs are now native on Macintosh, no longer using NetEvents.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved tcp.writeStream's handling of large data.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;But problems sending large items (> 512K or so) over a slow (56K baud) connection remain.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tcp.myAddress no longer requires DNS services.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Host no found" errors are no longer generated by this verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved tcp error message text.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It's more clear when a DNS error has occured.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Both platforms share the same tcp error messages now.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed tcp.closeStream.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The verb no longer fails with "Can't close stream because TCP/IP error code -51 - Internal error, refnum error".
+<p>&nbsp;&nbsp;&nbsp;&nbsp;tcp.openStream no longer fails for certain names.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Specifially, names where tcp.addressToName (tcp.nameToAddress ()) would fail.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"www.scripting.com" was among the fail cases.
+<p>Website Framework
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved html publishing performance.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kernelized html.processMacros.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No more html.data.processMacrosCallback.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Macros are evaluated directly. Errors go to the new html.data.logMacroError script if that preference is enabled.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The verb calls back to html.refGlossary directly for glossary expansion.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kernelized html.getPref.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kernelized html.cleanForExport.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kernelized string.dropNonAlphas.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;html.iso8859filter is faster
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Memory is managed more efficiently.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kernelized html.runDirective, html.runDirectives, and html.runOutlineDirectives.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Kernelized html.data.standardmacros.glossaryPatcher.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Speeds rendering of pages that use the glossPatch facility.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added optional adrPageTable parameter to html.processMacros.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If provided, it must be the third parameter; plainProcessing must be included too.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If not provided, processMacros defaults to html.data.adrPageTable if it exists, otherwise to @websites.["#data"].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added html.expandURLs verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Does the activeURLs processing from html.processMacros.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed html.processMacros activeURL handling. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'&' is now recognized as a legal URL character.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Implemented html.buildPageTable kernel operation.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The kernel implements a subset of the existing functionality.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New glue wraps all existing functionality around the kernel call.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Import Website crash.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This was related to the file.fileFromPath bugs.
+<p>Implemented callScript (name, paramlist, context = nil) global kernel verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The first parameter is a string representing the address of a script in the database.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The second parameter is a list containing the parameters to be passed to the script.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Currently, named parameters are not supported by this verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The third, optional, parameter the address of a table to be used as the context to run the script in.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;All values in the table are global to script being called.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;All errors thrown from the called script can be caught in a caller's try statement.
+<p>Memory and performance optimizations
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Performance improvements.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Return and assignment statements have less overhead.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List addition and subtraction operations are much faster.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String and list addition operations are optimzed to += internally when possible.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String.processhtmlmacros does less copying and handle resizing.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Major performance boost for lists and outlines (speeds rendering).
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimized several string and wp verbs for speed and memory.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.replace
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.replaceAll
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.insert
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.length
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.nthChar
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.countWords
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.countFields
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.lastWord
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.patternMatch
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string.davenetMassager
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;wp.setText
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;wp.insert
+<p>&nbsp;&nbsp;&nbsp;&nbsp;wp-text object memory leak fixed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimized string coercion memory usage.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;string (adr^) will no longer leave adr^ loaded in memory if it wasn't already there.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;system.menus.scripts.dbSearch can now remove local assignment, and just say:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if string.lower (string (adrcell^)) contains lowerSearchFor
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed slow, memory intensive process when deleting huge tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The deletion is virtually instantaneous now.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimized memory usage for string subtraction.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When assigning result back to the same string.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimized memory usage for sizeOf, typeOf and defined.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;They no longer require a copy to be made of values passed in.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The common case: if defined (adr^) uses less memory and is faster.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimizations for string.xxx and other verbs now apply to dereferenced address values.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For example, typeOf (adr^) no longer makes a temp copy of the item pointed to by adr.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Along with optimizations of the other verbs in this release, rootUpdates can now be opened in a 6M partition on the Mac.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved target.set performance.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When targetting a local object, target.set is faster than before.
+<p>Language optimizations
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added one more language execution optimization.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For optimized verbs, string literals are handled more efficiently.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Since string literals are usually small, the results of this change are minor.
+<p>Display and user interface fixes
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed some table display bugs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed table display bug when resizing column.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When in edit mode, the active text if reposisioned properly.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed column guide 2click positioning.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Clicking on guide after Name column accounts for all expanded items.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Clicking on guide after Value column sizes the Kind column to fit.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed About window on second monitor.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It no longer reverts to the main monitor every time it's opened.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.scripting.com/frontier5/bugs/app/Aboutwindowbugs/Aboutonsecondmonitor.html">http://www.scripting.com/frontier5/bugs/app/Aboutwindowbugs/Aboutonsecondmonitor.html</a>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed cmd-click display bug when in edit mode.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;While in edit mode, option-cmd-click to set a breakpoint would appear to lose most recent typing.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A similar problem could occur when cmd-clicking to select another headline.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added font optimization.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On systems with many fonts, typing might be faster now.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed dragging move crashing bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Moving an item named "test" to the same level as its parent, also named "test", and choosing "Replace" yeilds the error:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Can't move "test" here because it would replace its ancestor.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed "recursive table" bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Would occur when making an assignment such as "new (tabletype, @scratchpad.[""])"
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating an item with an empty name is now an error in all cases.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You might create such an item by using this directive: # "foo". This now produces the error:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Can't create item "websites.#data." because "" is an illegal name."
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Minimized windows are restored automatically when appropriate. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When selecting a mimized window from the Window menu,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or calling "edit", "window.bringToFront", or other window verbs,
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the window is restored.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed wp.insert display bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New text on the line would overwrite the old text, leaving garbage display.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This bug also affected search.replace and search.replaceAll, and the matching Find & Replace dialog operations.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed outline display when changing font/size.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When in edit mode, changing the outline font or size could leave garbage displayed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The bug applied to outline, script, and menubar outlines.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dialog.notify doesn't use Chicago font. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Card objects that specify "Chicago" now use the current system font.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is not possible to set "Chicago" specifically when it's not the system font.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved dragging move logic to avoid accidental moves.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No move will occur if the mouse hasn't moved from its original location.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This avoids unintentional moves when clicking to the right of a headline to expand or collapse.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed table display bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug where the frame around the table contents would fail to draw when zooming a table open.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved zooming logic for edit verb, titlebar popups.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;edit (x.y), where y is a scalar value, will not display "y" in a parent table of "x" unless "y" is already expanded in that table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If x.y.z is in an open window, cmd-clicking the titlebar and selecting "x" will always open "x" in its own window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved Quit behavior.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Windows are brought to the front before the user is prompted to save them.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the user Cancels any Save? prompt, the Quit operation is stopped.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Compile button enabling bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Toggling a breakpoint with cmd-option-click won't cause the Compile button to become disabled.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed File menu and Window menu enabling
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When no windows are open, Save and Revert are enabled and operate on the current root.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug where all of the items in the Windows menu would be disabled.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug displaying lists of addresses in table windows.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Garbage characters are no longer displayed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The two-pixel vertical shift appears to be gone, but this needs confirmation.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed editMenu.setBold bug after calling search.find.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Text would not be set to bold.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bug affected any editMenu.setStyle verb after calling search.find or any wp verb that moved the cursor.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Option-shift-menu selection.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The option-shift-menu selection feature works if the Shift key is pressed after the mouse is clicked in the menubar.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(The 5.0 feature is that the menubar script is opened, and the menubar window is left hidden.)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Cleaned up cmd-2clicking in tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cmd-2clicking a table item will zoom it consistently when there's a multiple selection.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed 2-pixel row offset when displaying lists in tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The bug would appear, or not, depending on the font of the table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed disappearing Error Info window bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sometimes, the Error Info window should just flash for a moment on the screen, disappearing too quickly for it to be read.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Another fix: Error Info no longer disappears when a listener script is called. [Mac]
+<p>Crashing bugs fixed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Kind popup menu crash. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The bug as with string-to-filespec coersion, when an invalid path was provided.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Error Info crashing bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When pressing and holding the Go To button to popup the call stack...
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Crash would occur if the stack contained a script that was a local value.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed crashing bug in list addition.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Would occur when adding a non-list value to an existing list.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed paste crash, after copying an empty wptext selection.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed array assignment crashing bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Problem cases included adrTable^.[label] =  adrTable^.[label] + value, where adrTable^.[label] was a list.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed "random" crash. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There was no clear set of steps to produce this, but it will no longer crash in the same situation.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed crashing bug displaying certain tables. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This would cause a "User Breakpoint" while displaying a table value.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed multithreaded window handling bug [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Could occur when multiple threads tried to open the same window.
+<p>COM support
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Frontier can now be called from any OLE Automation container, including Visual Basic.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See <a href="http://www.scripting.com/frontier5/com/">http://www.scripting.com/frontier5/com/</a> for more details.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added SAFEARRAYs support to the COM interface.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Incoming SAFEARRAYs are converted to lists and tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Modified the handling of certain requests so that Python can use the Frontier COM Server.
+<p>Table verbs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added table.getSelection ().
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns a list of addresses of the selected items in the target table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed table.goto and table.gotoName bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Both verbs now work when multiple headlines are selected.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;table.goto always returns true.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It used to return false if a scroll didn't occur when moving the cursor.
+<p>Semaphore verbs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Cleaned up semaphore.lock.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The record used as the semaphore data is no longer malformed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There isn't a null character at the end of the name of the "who" element.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added semaphore.unlock feature.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the semaphore name is the empty string, <b>all</b> semaphores owned by the current thread are unlocked.
+<p>Printing fixes
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Printing in general is no longer broken.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Printing outlines works on both platforms.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Table printing has glitches; Kind column is sometimes cut off.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed crash when printing [Mac].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A new bug 5.0.1. Would occur every time.
+<p>Date verbs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed date.getCurrentTimeZone. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Offset includes current daylights savings setting.
+<p>String verbs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Added string.parseAddress verb.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Parses a dotted address string, returning a list of names.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For example: string.parseAddress ("x. [\"y in the middle"].z")
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"x", "y in the middle", "z"}
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed string.innerCaseName (<a href="http://dave.editthispage.com/myNameIsDaveWiner">Dave Winer</a>) crash.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The bug was related to assigning to an array item.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;string.wrap handles cr-lf line endings.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;All linefeeds are removed; line endings of the returned text are cr-only.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Unix-style, lf-only line endings are still not handled properly.
+<p>Outline (op.*) verbs.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed op.getRefCon (and behavior change).
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lists and records work when stored in refcons. No more errors on retrieval.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When a window-based type is stored in a refcon, op.getRefCon gets the actual object, not a packed binary version.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed op.deleteSubs when subs were expanded.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Used to lead to an "expansion count error" alert.
+<p>File verbs
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Optimized file.read, file.write.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Both verbs manage memory more carefully.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved opening large text files.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Somewhat less memory is required. When memory is depleted, Frontier beeps instead of hanging or crashing.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Kernelized file.getPathChar.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The low-level routine could be a bottleneck.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed file.exists for volumes. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file.exists no longer returns true for non-existent drives, like "z:".
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed file.getVersion crash. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Binary version information is used if the string version isn't available.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed file.isBusy. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The verb used to always return false.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed file.freeSpaceOnVolume [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Could return bogus values in some cases.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed file.move [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Would crash when moving a folder into another folder, if a trailing pathseparator was included.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed file.fileFromPath, file.folderFromPath [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There were a number of fail cases in these verbs that would break other file operations or cause crashes.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;file.readLine handles UNIX line endings.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lines ending in cr, cr/lf, or just lf are all handled.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Line endings can be intermixed in a file.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Linefeeds that immediately follow returns are ignored.
+<p>New script profiling feature.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;script.startProfile (sliced)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Starts the profiler.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If sliced, each objects time does not include time spent in other scripts that it calls.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Otherwise, times include the total duration of all calls.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;script.stopProfile (adrTable)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Stops the profiler. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If adrTable is not nil, profile data is assigned to a table at that address and is then reset.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Otherwise, profiling is just stopped, but can be resumed.
+<p>DLL Support.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;DLL verbs are now supported on the Macintosh.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Lists and Records to be passed as parameters and returned as results.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;New DLL callback function xCoerce.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This is a new callback procedure that uses Frontier's ability to coerce from one type to another.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The parameters are an odbValueRecord containing the value you want coerced and the second
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parameter is an odbValueType which specifies the desired type.  The result is in the original
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;value record and the procedure returns true if it could coerce to the type specified and false if not.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;DLL memory leak fixed.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There was a memory leak for DLL's every time the xOdbGetCurrentRoot callback was used.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This is now fixed and does not require any changes to current DLL code.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dll.call handles error strings correctly [Mac].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It used to mangle the strings, interpreting them as C strings.
+<p>UCMDs support.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Call MakeDataExecutable to ensure that dynamic 68K emulator can work properly.
+<p>Improved odb error handling.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed error handling of certain odb operations.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Prevents silent failures, in particular when trying to save a corrupt database.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Improved error reporting when unpacking tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When an error occurs unpacking a table, the name of the item being unpacked is reported. For example:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Error unpacking 'abortStream': Can't unpack outline because unexpected data was encountered."
+<p>Fix bug where overnight tasks would stop running after a few days.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Problem would occur after 2-3 days of continuous operation on the PC, 4-5 days on the Mac.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;No only overnight tasks, but all agents would stop running.
+<p>Assertion failure fixes and changes.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed "tryError undefined" bug, and related assertion failures.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Would occur with certain tcp verb errors on the Mac.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixes "Assertion failed in file langevaluate.c, at line 876" running verifyURL.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fixes "Assertion failed in file langevaluate.c, at line 900" running tcpcmd.http.checkHTTPurl.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed assertion failure in threads.c, line 344 [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When opening a file by 2clicking in the Explorer.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed assertion failure in langhash.c, line 272.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Could occur in any heavily multithreaded script environment.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Removed assertion in osacomponent.c.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On line 217. This assertion failure appeared to have been innocuous.
+<p>Frontier file-handling fixes.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Save as Runnable for new script windows. [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;File type is actually FTds, the correct type for desktop scripts.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed Save As for plain text files.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The resulting file is also of type 'TEXT', not 'FTwp'.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed "folder doesn't exist" error [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When saving an Untitled file object.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed error handling when saving a file-based window.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In particular, errors opening the file are reported and handled.
+<p>Fixed problems storing local addresses in lists.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;More generally, addresses of items within local tables have full dotted paths to the parent table.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Conversely, dotted paths can now be resolved to items nested in local tables.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This fixes the xml.getAddress problem illustrated by xml.examples.bugShow.
+<p>Find & Replace bug fixes, enhancements.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Find & Replace dialog handles r and t for cr and tab.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Replace All reports action taken -- "xxx replacements made." [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug where searches would get stuck when a match was found in a menubar script [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug where searches would fail silently when the system.compiler.kernel table was encountered.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug where cntl-F after an initial Find would open a second Find window. [Win]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed search.reset return value -- always true, not false.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Fixed bug where a successful search in a hoisted outline would force a dehoist.
+<p>Fixed "this" in local scripts.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Local stript stack frames no longer contain their own, local "this" value.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;"this" always points to the global script object that contains the running script.
+<p>Fixed wptext Replace All bug.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When a match was found at the very end of the text, hundreds or thousands of replacements would be made.
+<p>system.temp is never stored to disk.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This is now handled in the kernel. Adding items to the temp table no longer contributes to root size or fragmentation.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;system.startup.startupscript can omit "initialize system.temp" code that empties the temp table.
+<p>Fixed a search.replaceAll bug in wptext objects.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Pressing Replace All in the Find & Replace window could miss occurances if Wrap Around was enabled.
+<p>Find & Replace Dialog [Mac]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;The Find & Replace Dialog window appears in the Windows menu.
+<p>Fixed problem faced by saveWindow callback scripts.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;During the execution of system.callbacks.saveWindow, file-based windows are properly defined.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Prior to this release, they would not appear in the system.compiler.files table, so verbs like window.getFile would fail.
+<p>Improved nameOf verb. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;For existing items, nameOf returns preserves the name's true case.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;nameof (root.scrATChpad)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"scratchpad"
+<p>&nbsp;&nbsp;&nbsp;&nbsp;However, if a name is specified alone, i.e. without a parent table, case is not preserved.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;nameof (scrATChpad)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"scrATChpad"
+<p>Removed 10-level table depth limit.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Limit applied when unpacking a table into memory, notably when opening a fat page file.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Limit also would come into play when deleting table objects.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This fix will resolve a number of crashes and other bugs we've been seeing loading deep xml tables.
+<p>Removed literal string length limit.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Quoted string literals are no longer limited to 255 characters.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;scratchpad.x = evaluate ("\"" + string.filledstring (" 1 2 3 4 5 6 7 8 9 0", 50) + """).
+<p>Fixed silent failure of "fixed" [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Coercion to fixed is not supported under Windows. The verb now
+<p>&nbsp;&nbsp;&nbsp;&nbsp;generates a "not implemented on this platform" error.
+<p>Fixed floating point-to-string coercion [Win].
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Trailing zeros are now removed after the first decimal place.
+<p>Fixed window.setSize integer overflow. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;window.setSize (window.frontmost (), infinity, infinity) now works.
+<p>Don't return "id" as a string4 value. [4.x bug]
+<p>&nbsp;&nbsp;&nbsp;&nbsp;When converting a string4 to the name of an objectModel constant, "id" is no longer returned.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$1060"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, August 16, 1998 at 7:21:02 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

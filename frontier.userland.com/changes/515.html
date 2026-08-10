@@ -1,0 +1,309 @@
+<html>
+  <head><title>Frontier 5.1.5 Change Notes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="516.html" title="Frontier 5.1.6">Prev</a> | <a href="514.html" title="Frontier 5.1.4">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table></p>
+                    <h2>Frontier 5.1.5 Change Notes</h2>
+                    <p>These are the changes to Frontier in 5.1.5, since the last release (5.1.4).<p>
+
+The two main sets of changes in 5.1.5 are enhancements to Frontier's webserver and bug fixes for guest databases.<p>
+
+<b>Faster, more reliable serving </b><p>
+
+Overall threading performance was improved. Threads start up more quickly and cooperate more effectively. Threading during tcp operations in particular has been improved on both Mac and Windows. <p>
+
+On the Mac, tcp.writeStream can handle very large blocks efficiently, chunking internally in a hightly threaded fashion. The problem where a client of a Mac server would get a broken connection error at the end of a large download is fixed. On Windows, accepting an incoming listen is more efficient, and DNS operations are more asynchronous. Overall server performance is significantly enhanced on both platforms. <p>
+
+Fixed crashes and long pauses when quitting a server. On the Mac, TCP listens are terminated much more quickly. <p>
+
+Fixed tcp stream maintenance bug. Tcp.listenStream could fail, and other problems could occur, after many streams had been opened and closed. <p>
+
+Fixed tcp.addressEncode silent failure. Tcp.dns.getdomainname ("www.scripting.com") no longer fails without generating an error. The new error message is: Can&Otilde;t encode &Ograve;www.scripting.com&Oacute; as an IP address because it isn&Otilde;t in the form &Ograve;0.0.0.0&Oacute;. <p>
+
+Improved core data management routines for outline and window data structures. This should improve overall server reliability. <p>
+
+<b>Guest Databases </b><p>
+
+Fixed problems with the search command in guest databases. Disk-based scalar values no longer report "eof" and other database access errors. <p>
+
+When you close a guest database, any menus that you have installed from that database are removed from the menubar. This fixes the crash when quitting, if a guest database is open and has a menubar installed. <p>
+
+Fixed bug assigning table objects from guest databases. If the source table was not loaded into memory, and contained large binary values, bogus "Out of Memory" or database access errors would occur. Also fixed bug a similar bug assigning table objects <em>into</em> a guest database. After assigning a local table into a guest database and saving that database, attempting to load any window-based object from within that table would yield miscellaneous database access errors. <p>
+
+Window titles of objects in guest databases no longer include the full path of the database file. This make the titles easier to read, and reinforces the fact that the global scope includes the root level of all open databases. The popup menu of parent tables produced by right-clicking in a window's titlebar no longer omits the root table of guest databases. <p>
+
+Fixed bug opening the About window when a guest database is frontmost. The window's position, font and size are now restored correctly. <p>
+
+Fixed Kind popup menu bug. In a table belonging to a guest database, attempting to convert a string into a wptext or an outline would generate the error: "Can't compile this script because of a syntax error". <p>
+
+Reduced the overhead of assignments into non-local tables when many databases are open. <p>
+
+Fixed a bug where an assignment could fail to dirty a database's parent window. This could explain any remaining cases where a counter or some other value in a guest database would be lost, even after a clean exit. <p>
+
+<b>Faster saving </b><p>
+
+Improved database save performance. Saving after adding, modifying or replacing many objects can be many times faster now. Saving after indexing a web site benefits greatly from this change. (There are isolated cases where a save may be slightly slower now, but in most cases save times are much better.) <p>
+
+<b>Kernel verb updates and fixes</b><p>
+
+Added new parameters, return values to fileMenu.new and fileMenuOpen. Both verbs now accept an optional "hidden" parameter, and return the address of the newly opened object. <p>
+
+Fixed fileMenu.close bug, where the script would fail silently when
+closing a guest database. Window.close exhibited the same behavior, and is
+also fixed.<p>
+
+Added two new optional parameters to op.find: wholewords and casesensitive. Both values default to their respective user.prefs.search values. op.findNext is now a direct call to op.find. Neither verb modifies the user.prefs.search table. <p>
+
+Fixed table.goto bug. The verb would fail silently if the cursor could not be moved to the specified row. <p>
+
+Fixed file.getPosition bug. Calling file.getPosition after file.setPosition or file.read no longer produces incorrect results. <p>
+
+Fixed crash after renaming an Untitled window with window.setTitle. A new, renamed window now retains its original address, @["Untitled-#"], and can be referred to by that address or the window title, if different. <p>
+
+Fixed a string.urlDecode bug. If the input string contained a % that didn't have two more characters following it, an assertion failure would result. <p>
+
+Implemented string.padWithZeros in the kernel. This verb is called frequently enough to that any speed gain is worthwhile. <p>
+
+Fixed crashing bug in html.runOutlineDirectives when many threads are running. <p>
+
+Fixed window.hide bug. If the window was frontmost, no window would be activated in its place. This could interfere various internal and external operations, including msg updating in the About window. [Windows only.]<p>
+
+<b>Miscellaneous app fixes</b><p>
+
+Running a menu script no longer causes the menubar to dim on the Macintosh. A time-consuming command like Publish Table no longer prevents the Outliner or other menus from being used while it's running. However, care must now be taken to not inadvertantly run the same command twice concurrently. <p>
+
+The Database Stats window now updates incrementally as the various statistics are calculated. It's easier to interrupt the calculations while they're in progress. When the release list is non-empty, those bytes are no longer reported as being "orphaned". Also, on Windows, the last two lines of the stats display are no longer truncated.<p>
+
+Fixed window.dbStats bug, where a negative number of bytes would be
+reported as "Orphaned" when guest databases were open.<p>
+
+Fixed bug where the QuickScript window would fail to respond to keyboard input. Often referred to as the "deaf QuickScript" bug, it could affect any window that was just opened, when no other windows were open. <p>
+
+Fixed crash double-clicking on Frontier a second time in the Windows Explorer, before the first double-click had resulted in a complete launch of Frontier. <p>
+
+When opening a database, the entire free list is validated. If a problem is found, the condition is reported, and a Save a Copy is recommended. In the past, a damaged free list would generate "Disk Full" and other errors when opening the database, or during subsequent saves, making data recovery much more difficult. <p>
+
+Fixed bug assigning entire outline or script objects to variables. The copied outline object no longer loses the cursor position of the original. <p>
+
+Fixed closeWindow callback script crasher. A bad crash would occur if a user script deleted the object that was being closed. <p>
+
+Fixed crashing bug after closing or hiding all of Frontier's windows. Typing Home, End, Page Up or Page Down would crash instantly. <p>
+
+Fixed bug that would lead to the error "The version number of this database file is not recognized by this version of Frontier". It would occur after having crashed, trying to open a database created before the crash. Now, newly-created databases are valid whether or not they're ever saved. <p>
+
+Fixed crashing bug in string-to-date coercion, when the time part of the string was invalid. [Windows only.] <p>
+
+Fixed crashing bug saving wptext objects in a newly-unpacked table, in certain circumstances. This bug caused crashes on Nirvana. <p>
+
+Fixed crashing bug in string-to-date coercion, when the string was not a valid date. [Windows only.]<p>
+
+Fixed the Window NT clipboard bug, where Paste would stop working after
+a successfull Cut or Copy. The bug would occur only when certain other
+applications were running, including Programmer's File Editor.<p>
+
+Fixed bug where, after hiding the About window, choosing About Frontier
+could open a second copy of the window.<p>
+
+<b>Website framework changes</b><p>
+
+The Preview Page command would sometimes fail when a folder in the path to a page didn't exist. Now the entire path is created, by a call to file.sureFilePath. A change in html.writeFile fixed this bug.<p>
+
+Html.ftpTable now takes additional optional parameters: flDisplayInBrowser, adrPageTable, and the name of the template to use when publishing the table. See <a href="http://docserver.userland.com/html/ftpTable">http://docserver.userland.com/html/ftpTable</a> <p>
+
+The changed pages list at user.html.changedPages will now contain changed pages from guest databases. Html.addToChangedPages was changed.<p>
+
+Html.buildGlossary got a major rewrite, it now takes an optional filter script parameter, allowing customized utilities that rebuild glossaries. Improved error handling, new DocServer page.<p>
+
+If an imageRef macro in a guest database specifies a non-existent image, then html.getImageData would get stuck in a loop looking for the image. On some systems this would show up as semaphore expiration errors, on others this would simply cause Frontier to keep looking for the image. Html.getImageData has been fixed to eliminate this problem. Also: html.getImageData now does not write GIF files to disk when imageRef is called from a dynamic page.<p>
+
+html.tenderRender: fixed a problem that caused it not to work with the HALO renderer.<p>
+
+html.buildPageTable: when rendering a dynamic page, don't create the folder structure on disk for the object being published. Call file.sureFilePath only when rendering a static page.<p>
+
+html.buildObject: eliminated the bug where a dynamic page might return an error that it can't delete adrPageTable because it hasn't been defined. In a no-semaphores environment, it's entirely possible that html.data.adrPageTable hasn't been defined. So all "delete (@html.data.adrPageTable)" calls are now enclosed in a try.<p>
+
+html.getPath: fixed a bug that would sometimes cause the navbar macro (and similar macros) to sometimes use the wrong suffix for a page being linked to. <p>
+
+html.refGlossary: fixed a typo in generating an address while looking for objects at the same level with the same name. This typo contributed to crashes on Macs in pullstringvalue. When generating a link to an object by its name we now won't generate links to tables. It was always generating an incorrect link in previous versions, so this can't break websites.<p>
+
+html.data.standardMacros.navBar: Don't insert the font tags that were messing up the DHTML effects with MSIE. Allow color parameters to be of the form "#336699" so that colors other than those in system.verbs.colors can be used in navbars. Added support for ftp links. If an item begins with ftp://, it's an ftp link. Addresses in the navbar outline can now be relative to the root of the site -- as in manual.default rather websites.frontier5.manual.default. This is to make portable guest databases easier, so one doesn't have to add file paths to the addresses or worry about naming collisions. <p>
+
+<b>Root changes</b><p>
+
+Webserver.sendPartial did not work at all: now it works. It's a cross-platform, cross-server wrapper for returning partial data to the client. It works when Frontier is the server or when Frontier is running behind an external Mac server. It doesn't work when Frontier is running behind IIS: in that case, a scriptError is generated. <p>
+
+betty.rpc.client: fixed a problem that prevented it from working if the params list wasn't specified in the call. Also did a general code reorganization to make it cleaner at the top level, easier to follow and understand what it's doing. Added ticksToTimeOut and flShowMessages optional parameters.<p>
+
+Tcp.httpClient was updated to allow the use of a colon in the server name to specify the port. If no port is specified by the caller, or is encoded in the server string, we talk to port 80 on the server. <p>
+
+New DNS verbs: tcp.dns.getMyDomainName returns the domain name of the machine that Frontier is running on. Tcp.dns.getDottedId turns a domain name into a dotted id.<p>
+
+webserver.responders.admin.methods.any: Don't check the Host header when determining if the request is local, because the Host header may not be accurate. This fixes a security hole reported by Matthijs van Duin on the Frontier-Users list 11/11/98.<p>
+
+See: <a href="http://www.scripting.com/frontier5/security/adminResponder.html">http://www.scripting.com/frontier5/security/adminResponder.html</a><p>
+
+user.webserver.responders.echo: the echo responder was simplified, at the same time improving its appearance and making it more educational. But most important, this change makes it possible for sysops to change the implementation, disable it, or even delete the responder, without interfering with UserLand-supplied code. <p>
+
+webserver.echoResponder: this core script is called from the GET method handler in the new echo responder, coming in the next update. <p>
+
+Xml.getPathAddress travels thru an XML structure to find the object indicated by path. The path is slash-separated, much like a www URL. <p>
+
+Table.getRootAddress is a new verb. For objects in guest databases it returns the address of the root of the database containing the object whose address is provided. <p>
+
+table.inGuestDatabase: this verb takes one parameter, an address, and it returns true if the address points inside an existing guest database, false if it doesn't. Note: the verb doesn't check that the object is defined -- the address may point to a non-existent object in an existing guest database, the verb will return true. <p>
+
+Frontier.version: new version caches the version string in system.temp for a 4-to-1 performance improvement. It now returns the version string for the Frontier application. The root updates process has become distinct from the process of updating the Frontier application. We no longer have to update Frontier.version every time we do a major app release. <p>
+
+File.reveal is a new verb, works on both Windows and Mac. On the Mac it's exactly equivalent to Finder.reveal. It's new functionality for Windows users. <p>
+
+File.openFolder now works on Windows as well as on the Mac.<p>
+
+FileMenu.saveMyRoot is a new verb which saves the object database containing the address. It's useful for code that's running in a guest database. <p>
+
+string.ratio is a new verb that returns a string that represents a fraction. <p>
+
+string.typeToString turns an object database type, a four-character string, into something suitable for displaying to a user. We needed this for a web-based database browser, it may be useful in other similar applications. 
+date.timeString: new verb, returns a string representation of the time portion of the date. <p>
+
+string.stringToAddress is a new verb, turns a string with dots into a legal object database address if possible. <p>
+
+String.httpResultSplit is a new verb which breaks the result of an HTTP request into its components.<p>
+
+system.startup.startupScript: set Frontier.pathString by looking at the path to the Frontier application, not the path to the frontmost object database (which may be a guest database). Make sure proxy preferences are initialized.<p>
+
+SearchEngine.doSearch now doesn't rely on a site's #ftpSite to generate the form's action URL -- it uses the relative filename. Example: instead of using <a href="http://betty.userland.com/frontier/search.wsf">http://betty.userland.com/frontier/search.wsf</a>, use search.wsf. This fixes bugs reported 9/29/98 on the Frontier-Users list.<p>
+
+people.webAdmin.["#tools"].displayServiceGroups: fix for the People web-based admin script that displays the groups that have access to a service. It caused an error before: now it works fine.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1054"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="516.html" title="Frontier 5.1.6">Prev</a> | <a href="514.html" title="Frontier 5.1.4">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">Change Notes</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, December 29, 1998 at 1:43:57 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

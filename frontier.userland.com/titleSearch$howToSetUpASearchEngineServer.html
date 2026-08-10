@@ -1,0 +1,169 @@
+<html>
+  <head><title>How to Set Up a Search Engine Server</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="directory/7708.html" class="navigatorLink">Directory</a><p><a href="searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>How to Set Up a Search Engine Server</h2>
+                    <p><b>Overview<a name="overview">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#overview" title="Permanent link to 'Overview' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The mainResponder search engine consists of two main parts. One part is the search engine client, the machine that contains your websites and discussion groups. The other part is the search engine server, the machine that contains the search engine index and the search page.<br><br>
+	These two machines can be the same machine, or they can be separate machines.<br><br>
+	What follows is how to set up the search engine server.<br><br>
+<b>config.mainResponder.prefs<a name="configmainresponderprefs">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#configmainresponderprefs" title="Permanent link to 'config.mainResponder.prefs' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Set config.mainResponder.prefs.flSearchEngine to true -- this means that this machine is a search engine server.<br><br>
+	Set flAllowPublicSearchSubmissions to false if this machine is the same machine as the one that contains your websites. Set it to true if client and server are separate machines, or if there are multiple clients.<br><br>
+<b>Hourly task<a name="hourlyTask">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#hourlyTask" title="Permanent link to 'Hourly task' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Jump to user.scheduler.hourly. You should see a task named searchEngine with an address that points to mainResponder.search.server.indexStoredPages.<br><br>
+	If you want your search engine to index pages more frequently, you can move this task into the user.scheduler.everyMinute table.<br><br>
+<b>Search Engine Security<a name="searchEngineSecurity">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#searchEngineSecurity" title="Permanent link to 'Search Engine Security' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	If you've set config.mainResponder.prefs.flAllowPublicSearchSubmissions to true, that means that anyone can add to your search engine. However, you might want to limit this.<br><br>
+	You can add one or more scripts to the config.mainResponder.callbacks.searchEngineSecurity table. The easiest way to limit who can add to your search engine is by checking IP addresses, generating a scriptError when an XML-RPC message is received from a client that's not allowed to add to your search engine.<br><br>
+	A simple example security callback script might look like this:<br><br>
+	<code>if client != "209.181.141.35" and client != "209.181.141.36"<br>&nbsp;&nbsp;scriptError ("Can't index this page because it doesn't come from a trusted client.")</code><br><br>
+<b>Search page<a name="searchPage">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#searchPage" title="Permanent link to 'Search page' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	An example search page is provided for you, it's the default page in the search table in htmlInterfaces.root. It's expected that you will customize this website to look and work the way you want it to.<br><br>
+<b>config.mainResponder.urls.searchHome<a name="configmainresponderurlssearchhome">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#configmainresponderurlssearchhome" title="Permanent link to 'config.mainResponder.urls.searchHome' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	This should be set to the URL of your main search engine page.<br><br>
+<b>Index.root<a name="indexroot">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#indexroot" title="Permanent link to 'Index.root' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The search engine server stores its index in Index.root, which lives on disk in the ops folder. You don't need to create this index yourself, the search engine will do it for you.<br><br>
+	However, you may wish to add a user.databases entry for Index.root. f should be the path to the index on disk, openOnStartup should be true, runStartupScript should be false, supportsSubscribe should be false, and supportsIndexing should be false.<br><br>
+<b>Logging<a name="logging">&nbsp;</a><a href="titleSearch$howToSetUpASearchEngineServer.html#logging" title="Permanent link to 'Logging' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The search engine server maintains two logs, both stored in your daily duest database log.<br><br>
+	The Search Engine log stores information about what searches have been run, including the search string, the IP address of the browser that ran the search, and the number of matches for that search.<br><br>
+	You can view this log in your browser through logBrowser.root, through a URL such as <a href="http://localhost/logBrowser/searchEngine">http://localhost/logBrowser/searchEngine</a><br><br>
+	The Search Engine Indexer log stores information about the pages that have been indexed, including the client that sent the page to the server, the name and URL of the site, the title, and the URL of the page that's been indexed.<br><br>
+	You can view this log also, through a URL such as <a href="http://localhost/logBrowser/indexer">http://localhost/logBrowser/indexer</a><br><br>
+	(In the above URLs, substitute localhost with the IP address or domain name of your search engine server.)<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$215"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, April 7, 2002 at 2:04:49 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

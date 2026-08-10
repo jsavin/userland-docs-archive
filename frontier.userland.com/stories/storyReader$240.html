@@ -1,0 +1,1759 @@
+<html>
+  <head><title>Param Table Viewer</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Param Table Viewer</h2>
+                    <p><p><b><table border="1" cellpadding="3" cellspacing="0">
+	<tr bgcolor="white">
+		<td valign="top">activeURLs:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">adrMsgTable:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\ops\\discuss.root"].frontierWebsiteDiscuss.messages.["0000240"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">adrObject:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.stories.storyreader
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">adrObjectToServe:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">adrSiteRootTable:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">alink:</td>
+		<td valign="top" align="left"><font size="-1">
+			FF0000
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">autoParagraphs:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">background:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">bgcolor:</td>
+		<td valign="top" align="left"><font size="-1">
+			#DCDCDC
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">body:</td>
+		<td valign="top" align="left"><font size="-1">
+			&lt;body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000">
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">bodytext:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>&lt;p>&lt;b>{nestedTableDisplayer (html.getPageTableAddress ())}&lt;/b><p>
+
+&lt;p>&lt;a href="http://frontier.userland.com/discuss/msgReader$240">&lt;img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0">&lt;/a>
+</pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">calendar:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">cascadingStyleSheet:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>&lt;style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  &lt;/style></pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">clayCompatibility:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">client:</td>
+		<td valign="top" align="left"><font size="-1">
+			10.1.10.171
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">code:</td>
+		<td valign="top" align="left"><font size="-1">
+			200
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">cowSkullImage:</td>
+		<td valign="top" align="left"><font size="-1">
+			&lt;img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0">
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">day:</td>
+		<td valign="top" align="left"><font size="-1">
+			9
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">dayName:</td>
+		<td valign="top" align="left"><font size="-1">
+			Sunday
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">defaultFileName:</td>
+		<td valign="top" align="left"><font size="-1">
+			default
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">defaultMembershipGroup:</td>
+		<td valign="top" align="left"><font size="-1">
+			default
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">dhtmlMenu:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">directivesOnlyAtBeginning:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">discussionRoot:</td>
+		<td valign="top" align="left"><font size="-1">
+			frontierWebsiteDiscuss
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">docsLinks:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#prefs"].docsLinks
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">domainPath:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">dropNonAlphas:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">editingToolName:</td>
+		<td valign="top" align="left"><font size="-1">
+			HTML Tags
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">editorialMenu:</td>
+		<td valign="top" align="left"><font size="-1">
+			
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">enableSafeMacros:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">f:</td>
+		<td valign="top" align="left"><font size="-1">
+			C:\Frontier\Websites\frontierManilaSite\stories\storyReader
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">fileextension:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">fileWriter:</td>
+		<td valign="top" align="left"><font size="-1">
+			file
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">filters:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#filters"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">firstLine:</td>
+		<td valign="top" align="left"><font size="-1">
+			GET /stories/storyReader$240 HTTP/1.1
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flBasicBlogFirstFilterCalled:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flBasicBlogger:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flContentEditor:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flContentOnlyTemplate:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flContributingEditor:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flDgReadAccess:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flDiscussStoreImages:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flEditor:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flHtml:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flManagingEditor:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flPluginCustodyAvailable:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flPrintFriendlyTemplate:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flReadMessageAutoParagraphs:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flReadMessageExpandUrls:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flReadMessageProcessMacros:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flRender:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">flServerAdmin:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">fname:</td>
+		<td valign="top" align="left"><font size="-1">
+			storyReader
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">folderurl:</td>
+		<td valign="top" align="left"><font size="-1">
+			http://206.204.24.3/sampleRoots/
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">ftpSite:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#ftpSite"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">glossary:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#glossary"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">headerGraphic:</td>
+		<td valign="top" align="left"><font size="-1">
+			&lt;img alt="" border="0" 
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">headlineTextClass:</td>
+		<td valign="top" align="left"><font size="-1">
+			headlineText
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">hierarchy:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#hierarchy"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">hierarchyPath:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">homePageTemplate:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">host:</td>
+		<td valign="top" align="left"><font size="-1">
+			frontier.userland.com
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">imageextensions:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">images:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#images"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">indirectTemplate:</td>
+		<td valign="top" align="left"><font size="-1">
+			false
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">inetdConfigTableAdr:</td>
+		<td valign="top" align="left"><font size="-1">
+			user.inetd.config.http
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">isoFilter:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">javaScript:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>&lt;script language="JavaScript">
+  &lt;!-- Begin hiding from older browsers<p>
+
+  //End hiding-->
+  &lt;/script></pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">language:</td>
+		<td valign="top" align="left"><font size="-1">
+			english
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">languageTableAddress:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\apps\\mainResponder.root"].mainResponder.localization.languages.english
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">lastUpdate:</td>
+		<td valign="top" align="left"><font size="-1">
+			6/21/1999; 12:01:22 PM
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">lastUpdateString:</td>
+		<td valign="top" align="left"><font size="-1">
+			Monday, June 21, 1999 at 12:01:22 PM
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">leftMargin:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">legalTags:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#newsSite"].legalTags
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">link:</td>
+		<td valign="top" align="left"><font size="-1">
+			0000FF
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">mainLinks:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#prefs"].mainLinks
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">manilaFixer_accessControlledMessage:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">marginHeight:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">marginWidth:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">membershipBox:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>&lt;table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	&lt;tr bgcolor="black">
+		&lt;td>
+			&lt;table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				&lt;tr>
+					&lt;td valign="top" align="right" bgcolor="black">
+						&lt;font color="FFFFF0" size="-1">&lt;b>Members&lt;/b>&lt;/font>
+						&lt;/td>
+					&lt;/tr>
+				&lt;tr>
+					&lt;td valign="top" align="right" bgcolor="ivory">
+						&lt;font size="-1">
+							&lt;a href="http://login.userland.com/signUp">Join Now&lt;/a>&lt;br>
+							&lt;/font>
+						&lt;/td>
+					&lt;/tr>
+				&lt;tr>
+					&lt;td valign="top" align="right" bgcolor="ivory">
+						&lt;font size="-1">
+							&lt;a href="http://login.userland.com/">Login&lt;/a>&lt;br>
+							&lt;/font>
+						&lt;/td>
+					&lt;/tr>
+				&lt;/table>
+			&lt;/td>
+		&lt;/tr>
+	&lt;/table>
+</pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">menuTextClass:</td>
+		<td valign="top" align="left"><font size="-1">
+			navbarText
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">meta:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">method:</td>
+		<td valign="top" align="left"><font size="-1">
+			GET
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">month:</td>
+		<td valign="top" align="left"><font size="-1">
+			8
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">monthName:</td>
+		<td valign="top" align="left"><font size="-1">
+			August
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">myLinks:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#prefs"].myLinks
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">navigator:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#navigator"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">navigatorLinks:</td>
+		<td valign="top" align="left"><font size="-1">
+			<a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">newsSite:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#newsSite"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">now:</td>
+		<td valign="top" align="left"><font size="-1">
+			8/9/2026; 2:05:43 AM
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">objectNotFoundHandler:</td>
+		<td valign="top" align="left"><font size="-1">
+			return (manilaSuite.hierarchyPage ())
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">pageHeader:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>&lt;html>
+  &lt;head>[[title]]{title}&lt;/title>
+{meta} {cascadingStyleSheet} {javaScript} &lt;/head> {body}</pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">pageHeaderx:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#prefs"].pageHeaderx
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">path:</td>
+		<td valign="top" align="left"><font size="-1">
+			/stories/storyReader
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">pathArgs:</td>
+		<td valign="top" align="left"><font size="-1">
+			240
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">port:</td>
+		<td valign="top" align="left"><font size="-1">
+			80
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">postTime:</td>
+		<td valign="top" align="left"><font size="-1">
+			6/21/1999; 12:01:22 PM
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">prefsBasedBodyTag:</td>
+		<td valign="top" align="left"><font size="-1">
+			&lt;body bgcolor="#DCDCDC" text="000000" link="0000FF" vlink="800080" alink="FF0000">
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">readMessageBylineFormat:</td>
+		<td valign="top" align="left"><font size="-1">
+			default
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">ready:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">refcon:</td>
+		<td valign="top" align="left"><font size="-1">
+			80
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">renderedText:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">renderoutlinewith:</td>
+		<td valign="top" align="left"><font size="-1">
+			tutorialRenderer
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">request:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>GET /stories/storyReader$240 HTTP/1.1
+Host: frontier.userland.com
+Referer: http://frontier.userland.com/stories/default?s=661
+User-Agent: userland-docs-archive mirror (preservation; contact me@jakesav.in)
+Accept: */*
+Accept-Encoding: identity
+Connection: Keep-Alive<p>
+
+</pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">requestBody:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">requestHeaders:</td>
+		<td valign="top" align="left"><font size="-1">
+			<table width="100%"border="1" cellpadding="3" cellspacing="0">
+				<tr bgcolor="white">
+					<td valign="top">Accept:</td>
+					<td valign="top" align="left"><font size="-1">
+						*/*
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">Accept-Encoding:</td>
+					<td valign="top" align="left"><font size="-1">
+						identity
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">Connection:</td>
+					<td valign="top" align="left"><font size="-1">
+						Keep-Alive
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">Host:</td>
+					<td valign="top" align="left"><font size="-1">
+						frontier.userland.com
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">Referer:</td>
+					<td valign="top" align="left"><font size="-1">
+						http://frontier.userland.com/stories/default?s=661
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">User-Agent:</td>
+					<td valign="top" align="left"><font size="-1">
+						userland-docs-archive mirror (preservation; contact me@jakesav.in)
+						</font></td>
+					</tr>
+				</table>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">resourcesLinks:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#prefs"].resourcesLinks
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">responder:</td>
+		<td valign="top" align="left"><font size="-1">
+			default
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">responderAttributes:</td>
+		<td valign="top" align="left"><font size="-1">
+			<table width="100%"border="1" cellpadding="3" cellspacing="0">
+				<tr bgcolor="white">
+					<td valign="top">activeURLs:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">adrErrorHandler:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\apps\\Tools\\basicBlog.root"].BasicBlogSuite.errorHandler
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">alink:</td>
+					<td valign="top" align="left"><font size="-1">
+						FF0000
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">allowDirectoryListings:</td>
+					<td valign="top" align="left"><font size="-1">
+						false
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">allowScriptListings:</td>
+					<td valign="top" align="left"><font size="-1">
+						false
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">allowScriptsToRun:</td>
+					<td valign="top" align="left"><font size="-1">
+						false
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">autoParagraphs:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">background:</td>
+					<td valign="top" align="left"><font size="-1">
+						&nbsp;
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">bgcolor:</td>
+					<td valign="top" align="left"><font size="-1">
+						#DCDCDC
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">clayCompatibility:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">defaultDirectoryItems:</td>
+					<td valign="top" align="left"><font size="-1">
+						{"default.html", "default", "index.html", "index"}
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">defaultFileName:</td>
+					<td valign="top" align="left"><font size="-1">
+						default
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">defaultMembershipGroup:</td>
+					<td valign="top" align="left"><font size="-1">
+						default
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">directivesOnlyAtBeginning:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">discussionRoot:</td>
+					<td valign="top" align="left"><font size="-1">
+						frontierWebsiteDiscuss
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">docsLinks:</td>
+					<td valign="top" align="left"><font size="-1">
+						<pre>howtos.default HowTos
+http://www.scripting.com/frontier5/tutorials/web/ Website Tutorial
+http://www.scripting.com/frontier5/tutorials/scripting/ Scripting Tutorial
+html.default HTML Reference
+manual.default User's Guide
+http://docserver.userland.com/ DocServer
+xml.default XML
+betty.default Betty Webserver
+http://www.scripting.com/fatPages/ Fat Pages
+http://www.scripting.com/frontier5/menus/ Frontier Menus
+migrating.default Migrating from 4
+</pre>
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">dropNonAlphas:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">editingToolName:</td>
+					<td valign="top" align="left"><font size="-1">
+						HTML Tags
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">enableSafeMacros:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">fileextension:</td>
+					<td valign="top" align="left"><font size="-1">
+						&nbsp;
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">filters:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#filters"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">flDiscussStoreImages:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">flPluginCustodyAvailable:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">flRender:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">flRenderingCache:</td>
+					<td valign="top" align="left"><font size="-1">
+						false
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">folderurl:</td>
+					<td valign="top" align="left"><font size="-1">
+						http://206.204.24.3/sampleRoots/
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">ftpSite:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#ftpSite"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">glossary:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#glossary"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">headlineTextClass:</td>
+					<td valign="top" align="left"><font size="-1">
+						headlineText
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">hierarchy:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#hierarchy"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">homePageTemplate:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#homePageTemplate"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">imageextensions:</td>
+					<td valign="top" align="left"><font size="-1">
+						false
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">images:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#images"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">isoFilter:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">language:</td>
+					<td valign="top" align="left"><font size="-1">
+						english
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">leftMargin:</td>
+					<td valign="top" align="left"><font size="-1">
+						&nbsp;
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">link:</td>
+					<td valign="top" align="left"><font size="-1">
+						0000FF
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">mainLinks:</td>
+					<td valign="top" align="left"><font size="-1">
+						<pre>default Frontier 5 Home
+whatIsFrontier What is Frontier?
+http://www.userland.com/frontier/pricing.html Pricing
+http://ws3.scripting.com/download.frontier.fcgi Purchase
+http://www.userland.com/frontier/trial.html Try Frontier
+downloads.docs Download Docs
+outline Site Outline
+http://search.userland.com/ Site Search
+stories.default Stories
+http://www.scripting.com/ Scripting News
+</pre>
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">marginHeight:</td>
+					<td valign="top" align="left"><font size="-1">
+						&nbsp;
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">marginWidth:</td>
+					<td valign="top" align="left"><font size="-1">
+						&nbsp;
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">menuTextClass:</td>
+					<td valign="top" align="left"><font size="-1">
+						navbarText
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">myLinks:</td>
+					<td valign="top" align="left"><font size="-1">
+						<pre>Main Links
+	whatIsFrontier What Is Frontier?
+	downloads.default Download Frontier
+	outline Site Outline
+Documentation
+	downloads.docs Download Docs
+	tutorials Tutorials
+	http://www.scripting.com/docServer/ DocServer
+	http://www.scripting.com/fatPages/ Fat Pages
+	http://www.scripting.com/frontier5/webReference/ Web Reference
+	manual.default User's Guide
+	html.navbarMacro The NavBar Macro
+Special Topics
+	http://www.scripting.com/frontier5/xml/ XML
+	migrating.default Migrating from Frontier 4
+Related Sites
+	http://www.scripting.com/ Scripting News
+</pre>
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">navigator:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#navigator"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">newsSite:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#newsSite"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">objectNotFoundHandler:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#objectNotFoundHandler"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">pageHeaderx:</td>
+					<td valign="top" align="left"><font size="-1">
+						<pre>&lt;html>
+&lt;head>
+	&lt;title>{getHeaderTitle ()}{title}&lt;/title>
+	{metaTags ()}
+	&lt;/head>
+{bodyTag ()}
+</pre>
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">renderoutlinewith:</td>
+					<td valign="top" align="left"><font size="-1">
+						tutorialRenderer
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">resourcesLinks:</td>
+					<td valign="top" align="left"><font size="-1">
+						<pre>mailingLists Mailing Lists
+community.default Community
+http://www.scripting.com/frontier5/francais/ Fran&ccedil;ais
+year2000 Year 2000
+archives.default News Archives
+feedback Feedback/Bugs
+http://www.scripting.com/thea/ Galleria
+downloads.default Frontier 5.0.1
+</pre>
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">rightMenuClass:</td>
+					<td valign="top" align="left"><font size="-1">
+						rightMenu
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">rightMenuGutterWidth:</td>
+					<td valign="top" align="left"><font size="-1">
+						25
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">rightMenuWidth:</td>
+					<td valign="top" align="left"><font size="-1">
+						150
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">search:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#search"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">section:</td>
+					<td valign="top" align="left"><font size="-1">
+						Frontier 5
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">sectionDefault:</td>
+					<td valign="top" align="left"><font size="-1">
+						default
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">securityx:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#securityx"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">spaceGif:</td>
+					<td valign="top" align="left"><font size="-1">
+						space
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">startup:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#startup"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">suboutline:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#suboutline"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">template:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#template"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">templates:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#templates"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">text:</td>
+					<td valign="top" align="left"><font size="-1">
+						000000
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">toc:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#toc"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">tools:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#tools"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">topMargin:</td>
+					<td valign="top" align="left"><font size="-1">
+						&nbsp;
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">urls:</td>
+					<td valign="top" align="left"><font size="-1">
+						["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#urls"]
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">useImageCache:</td>
+					<td valign="top" align="left"><font size="-1">
+						true
+						</font></td>
+					</tr>
+				<tr bgcolor="white">
+					<td valign="top">vlink:</td>
+					<td valign="top" align="left"><font size="-1">
+						800080
+						</font></td>
+					</tr>
+				</table>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">responderTableAdr:</td>
+		<td valign="top" align="left"><font size="-1">
+			user.webserver.responders.default
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">responseBody:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">responseHeaders:</td>
+		<td valign="top" align="left"><font size="-1">
+			<table width="100%"border="1" cellpadding="3" cellspacing="0">
+				<tr bgcolor="white">
+					<td valign="top">Content-Type:</td>
+					<td valign="top" align="left"><font size="-1">
+						text/html
+						</font></td>
+					</tr>
+				</table>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">rightMenuClass:</td>
+		<td valign="top" align="left"><font size="-1">
+			rightMenu
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">rightMenuGutterWidth:</td>
+		<td valign="top" align="left"><font size="-1">
+			25
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">rightMenuWidth:</td>
+		<td valign="top" align="left"><font size="-1">
+			150
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">rssInfo:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#newsSite"].rssInfo
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">search:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#search"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">searchArgs:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">section:</td>
+		<td valign="top" align="left"><font size="-1">
+			Frontier 5
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">sectionDefault:</td>
+		<td valign="top" align="left"><font size="-1">
+			default
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">securityx:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>local (newUrl);
+on pathToNewUrl (path) {
+	local (lowerPath = string.lower (path));
+	if lowerPath beginsWith "/tree" or lowerPath beginsWith "/default" {
+		return ("")};
+	
+	local (adrPage);
+	path = string.replaceAll (path, "/", ".");
+	adrPage = "frontierSite" + path;
+	
+	if not defined (adrPage^) {
+		return ("")};
+	
+	if typeOf (adrPage^) == tableType {
+		if defined (adrPage^.default) {
+			adrPage = @adrPage^.default};
+		&#171;adrPage = @adrPage^.default
+		&#171;if not defined (adrPage^)
+			&#171;return ("")};
+	
+	return (adrToTreeNotation (adrPage))};
+on adrToTreeNotation (adr) {
+	&#171;Given an address, get the tree notation URL, if possible.
+	if not defined (adr^) {
+		return ("")};
+	
+	local (adrCache);
+	if not defined (temp.frontierSite) {
+		new (tableType, @temp.frontierSite)};
+	if not defined (temp.frontierSite.adrToDots) {
+		new (tableType, @temp.frontierSite.adrToDots)};
+	
+	adrCache = @temp.frontierSite.adrToDots;
+	if defined (adrCache^.[adr]) {
+		return (adrCache^.[adr])};
+	
+	local (adrTree = @frontierSite.["#toc"].structure);
+	local (adrFound);
+	
+	on searchSubItems (adrTable) {
+		local (i);
+		if adrFound != nil {
+			return};
+		for i = 1 to sizeOf (adrTable^) {
+			local (adrItem = @adrTable^ [i]);
+			if defined (adrItem^.subItems) {
+				searchSubItems (@adrItem^.subItems);
+				continue};
+			if defined (adrItem^.adr) {
+				if defined (adrItem^.adr^) {
+					if address (adrItem^.adr) == address (adr) {
+						adrFound = adrItem;
+						return}}}}};
+	
+	searchSubItems (adrTree);
+	
+	if adrFound == nil { //didn't find it
+		return ("")};
+	
+	local (url);
+	local (baseUrl = "http://frontier.userland.com/tree$");
+	local (nomad = adrFound);
+	loop {
+		url = string.popLeading (nameOf (nomad^), '0') + url;
+		nomad = parentOf (nomad^);
+		nomad = parentOf (nomad^);
+		if parentOf (nomad^) == adrTree {
+			break};
+		url = "." + url};
+	
+	adrCache^.[adr] = baseUrl + url;
+	
+	return (baseUrl + url)};<p>
+
+newUrl = pathToNewUrl (path);<p>
+
+if newUrl != "" {
+	if not defined (temp.frontierSite.hits) {
+		new (tableType, @temp.frontierSite.hits)};
+	if not defined (temp.frontierSite.hits.[path]) {
+		temp.frontierSite.hits.[path] = 0};
+	temp.frontierSite.hits.[path]++;
+	
+	responseBody = webserver.util.buildErrorPage ("302 FOUND", "Found the page.");
+	code = 302;
+	responseHeaders.location = newUrl;
+	responseHeaders.uri = newUrl;
+	scriptError (errMsg)};<p>
+
+return (true)</pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">siteName:</td>
+		<td valign="top" align="left"><font size="-1">
+			UserLand Frontier
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">siteRootFolder:</td>
+		<td valign="top" align="left"><font size="-1">
+			C:\Frontier\Websites\frontierManilaSite\
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">spaceGif:</td>
+		<td valign="top" align="left"><font size="-1">
+			space
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">startup:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre>local (adr = parentOf (this^));
+adr = @adr^.menu;
+temp.ds = adr;
+user.menus.fooMenu = adr</pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">stats:</td>
+		<td valign="top" align="left"><font size="-1">
+			<table width="100%"border="1" cellpadding="3" cellspacing="0">
+				<tr bgcolor="white">
+					<td valign="top">requestProcessingStarted:</td>
+					<td valign="top" align="left"><font size="-1">
+						36727318
+						</font></td>
+					</tr>
+				</table>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">stream:</td>
+		<td valign="top" align="left"><font size="-1">
+			7
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">subdirectoryPath:</td>
+		<td valign="top" align="left"><font size="-1">
+			stories\
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">suboutline:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#suboutline"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">tagLine:</td>
+		<td valign="top" align="left"><font size="-1">
+			Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">template:</td>
+		<td valign="top" align="left"><font size="-1">
+			<pre> &lt;div align="center">{editorialMenu}&lt;/div> 
+&lt;center>
+  &lt;table width="741" border="0" cellspacing="0" cellpadding="0">
+    &lt;tr>
+      &lt;td valign="top" background="http://static.userland.com/weblogsCom/images/scripting2weblogscom/leftBG.jpg">&lt;img src="http://static.userland.com/weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163">&lt;/td>
+      &lt;td valign="top" bgcolor="#FFFFFF">
+        &lt;table width="100%" border="0" cellspacing="0" cellpadding="0" background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          &lt;tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            &lt;td>&lt;img src="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0">&lt;/td>
+          &lt;/tr>
+        &lt;/table>
+        &lt;map name="Map">&lt;area shape="rect" coords="9,98,440,163" href="/">&lt;area shape="rect" coords="3,12,135,33" href="http://www.userland.com">&lt;/map> 
+        &lt;table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          &lt;tr>
+            &lt;td width="100%" valign="top">
+              &lt;table border="0" cellspacing="0" cellpadding="0">
+                &lt;tr>
+                  &lt;td>&lt;i>&nbsp;&nbsp;&nbsp;&lt;/i>&lt;/td>
+                  &lt;td>&lt;i>&lt;font size="-1">{tagLine}&lt;/font>&lt;/i> &lt;/td>
+                &lt;/tr>
+              &lt;/table>
+              
+              &lt;br>
+            &lt;/td>
+            &lt;td align="right" width="212" valign="top">&lt;img src="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12">&lt;/td>
+          &lt;/tr>
+        &lt;/table>
+        &lt;table width="100%" border="0" cellspacing="0" cellpadding="0">
+          &lt;tr align="right"> 
+            &lt;td>&lt;img src="http://static.userland.com/weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14">&lt;/td>
+          &lt;/tr>
+        &lt;/table>
+        &lt;table width="100%" border="0" cellspacing="0" cellpadding="0">
+          &lt;tr> 
+            &lt;td width="100" valign="top"> 
+              &lt;table width="100" border="0" cellspacing="0" cellpadding="7">
+                &lt;tr align="right"> 
+                  &lt;td>&lt;font size="-1">{navigatorLinks}&lt;/font>&lt;br>
+                    &lt;br>&lt;br>
+                    {membershipBox} 
+                    &lt;p> 
+                  &lt;/td>
+                &lt;/tr>
+              &lt;/table>
+            &lt;/td>
+            &lt;td bgcolor="#DDDDDD" width="1">&lt;img src="http://static.userland.com/weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            &lt;/td>
+            &lt;td width="100%" valign="top"> 
+              &lt;table width="100%" border="0" cellspacing="0" cellpadding="7">
+                &lt;tr> 
+                  &lt;td>
+                    &lt;p>{hierarchyPath}&lt;/p>
+                    &lt;h2>{title}&lt;/h2>
+                    &lt;p>{bodytext} &lt;/p>
+                    &lt;p>
+                    &lt;p>{hierarchyPath} 
+                  &lt;/td>
+                &lt;/tr>
+              &lt;/table>
+            &lt;/td>
+          &lt;/tr>
+        &lt;/table>
+      &lt;/td>
+      &lt;td valign="top" background="http://static.userland.com/weblogsCom/images/scripting2weblogscom/rightBG.jpg">&lt;img src="http://static.userland.com/weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163">&lt;/td>
+    &lt;/tr>
+    &lt;tr>
+      &lt;td>&lt;img src="http://static.userland.com/weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35">&lt;/td>
+      &lt;td> 
+        &lt;table width="100%" border="0" cellspacing="0" cellpadding="0" background="http://static.userland.com/weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          &lt;tr> 
+            &lt;td>&lt;img src="http://static.userland.com/weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35">&lt;/td>
+            &lt;td align="right">&lt;img src="http://static.userland.com/weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35">&lt;/td>
+          &lt;/tr>
+        &lt;/table>
+      &lt;/td>
+      &lt;td>&lt;img src="http://static.userland.com/weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35">&lt;/td>
+    &lt;/tr>
+  &lt;/table>
+  &lt;img src="http://static.userland.com/weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-{year} &lt;a href="http://www.userland.com/">UserLand Software, 
+  Inc.&lt;/a>.&lt;br>
+  Last update: {lastUpdateString} Pacific.&lt;br>
+  Email: &lt;a href="mailto:webmaster@userland.com">webmaster@userland.com&lt;/a> &lt;br>&lt;br>
+"this is a manila site"
+&lt;/center>
+  &lt;/body>
+  &lt;/html></pre>
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">templates:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#templates"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">text:</td>
+		<td valign="top" align="left"><font size="-1">
+			000000
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">timeout:</td>
+		<td valign="top" align="left"><font size="-1">
+			30
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">title:</td>
+		<td valign="top" align="left"><font size="-1">
+			Param Table Viewer
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">toc:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#toc"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">tools:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#tools"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">topMargin:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">URI:</td>
+		<td valign="top" align="left"><font size="-1">
+			/stories/storyReader
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">url:</td>
+		<td valign="top" align="left"><font size="-1">
+			http://frontier.userland.com/stories/storyReader
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">urls:</td>
+		<td valign="top" align="left"><font size="-1">
+			["C:\\Frontier\\Guest Databases\\www\\news.root"].frontierManilaSite.["#urls"]
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">useImageCache:</td>
+		<td valign="top" align="left"><font size="-1">
+			true
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">vlink:</td>
+		<td valign="top" align="left"><font size="-1">
+			800080
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">whoAmI:</td>
+		<td valign="top" align="left"><font size="-1">
+			&nbsp;
+			</font></td>
+		</tr>
+	<tr bgcolor="white">
+		<td valign="top">year:</td>
+		<td valign="top" align="left"><font size="-1">
+			2026
+			</font></td>
+		</tr>
+	</table>
+</b><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$240"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

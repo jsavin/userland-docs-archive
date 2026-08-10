@@ -1,0 +1,234 @@
+<html>
+  <head><title>COM Client</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="comInterface.html" title="Frontier's COM Interface">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">windows</a></font></td></tr></table></p>
+                    <h2>COM Client</h2>
+                    <p><p><b>Overview</b>
+<p>Beginning with Frontier 6.0, Windows users can call Active Scripting Engine scripts from Frontier.
+<p>Active Scripting Engine languages include VBScript, JScript (Microsoft JavaScript), PerlScript, and others.
+<p>The main benefit to calling scripts in these languages is that they have support for COM scripting. You can, for instance, script Microsoft Excel with VBScript, or script Eudora with JScript, and so on.
+<p><b>Requirements</b>
+<p>You will need the Microsoft Script Control installed on your system. It's a free download, from Microsoft's <a href="http://msdn.microsoft.com/scripting/">scripting site</a>.
+<p>Though it's not required, it's a good idea to also install Windows Script Host (WSH), which you can also get from the above site. With WSH installed you can script the Windows shell. (See the DocServer docs on the <a href="http://docserver.userland.com/winShell/">winShell</a> verbs.)
+<p><b>Your First Active Script</b>
+<p>Let's create a VBScript script that takes one parameter and returns a result.
+<p>It's just an example, so it won't do anything fancy: it just takes a number, multiplies it by 10, and returns the result. The script looks like this:
+<p><pre>Function Main (num)
+&nbsp;&nbsp;&nbsp;&nbsp;Main = num * 10
+End Function</pre>
+<p>Create an outline at workspace.vbExample, and type the above script into the outline.
+<p>Then create a new Frontier script at workspace.callVbExample. The Frontier script should look like this:
+<p><pre>local (scriptCode = string (workspace.vbExample))
+local (result)
+result = com.callScript (scriptCode, "VBScript", "Main", {10})
+dialog.notify (result)</pre>
+<p>Run the script -- you should see a dialog box whose text is "100."
+<p><b>What's going on</b>
+<p>The first line gets the contents of your VBScript script from the outline. The scriptCode variable is a string containing the VBScript script.
+<p>The second line just declares a local variable where the script will store the result.
+<p>The third line calls the com.callScript verb. This verb takes four parameters. The first parameter is the script to execute, the second parameter is the language the script is in, the third parameter is the name of the function or subroutine to call in the script, and the last parameter is a list of parameters to pass to the script that's being called.
+<p>You can read more about <a href="http://docserver.userland.com/com/callScript">com.callScript</a> in DocServer.
+<p>In a nutshell, the third line sets the result variable to the result of calling the VBScript script.
+<p>The last line simply displays the result in a dialog box.
+<p><b>Handling errors</b>
+<p>Try modifying the Frontier script above so that instead of passing the number, you pass a string. Edit the third line to read:
+<p><code>result = com.callScript (scriptCode, "VBScript", "Main", {"foo"})</code>
+<p>Then run the script. You'd expect an error, because you can't multiple "foo" by 10.
+<p>An Error Info window will appear, explaining the error that occurred. It will read something like: Can't execute this script because the Script Control reports: "Type mismatch: 'num'. The error code is: 13. The type of error is: Microsoft VBScript runtime error. The line number of the error is: 2"
+<p>Errors are reported with as much information as possible needed to track down the error, even down to the line number at which the error occurs.
+<p><b>Scripting the Windows Shell</b>
+<p>You can script lots of applications, including the Windows shell. In fact, we've provided some glue -- the winShell verbs -- to get you started. You can use the winShell verbs without knowing anything about com.callScript. But if you're interested in writing your own Active Scripting Engine scripts, then these make good examples.
+<p>For example, jump to winShell.createUrlShortcut. It looks something like this (though actually it has more comments):
+<p><pre>on createUrlShorcut (path, url)
+&nbsp;&nbsp;&nbsp;&nbsp;local (s = string (winShell.data.scripts.createUrlShortcut))
+&nbsp;&nbsp;&nbsp;&nbsp;com.callScript (s, "VBScript", "Main", {path, url})
+&nbsp;&nbsp;&nbsp;&nbsp;return (true)</pre>
+<p>This is a Frontier script that takes two parameters. The first thing it does is put into s the contents of the outline at winShell.data.scripts.createUrlShortcut -- which is a VBScript script that looks like this:
+<p><pre>Sub Main (filename, url)
+&nbsp;&nbsp;&nbsp;&nbsp;Dim shell
+&nbsp;&nbsp;&nbsp;&nbsp;Dim urlLink
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;Set shell = createObject ("Wscript.Shell")
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;Set urlLink = shell.CreateShortcut (filename)
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;urlLink.TargetPath = url
+&nbsp;&nbsp;&nbsp;&nbsp;urlLink.Save
+End Sub</pre>
+<p>It's outside the scope of this HowTo explain to everything about how VBScript works, so a summary will suffice: this script gets an instance of the Shell object, which is a COM object. Then it calls the CreateShortcut method, which creates a shortcut object, which the script stores a reference to in the urlLink variable. Then the TargetPath property is set, then the shortcut is saved.
+<p>This script doesn't return a result, though it could have.
+<p>The point is: this is an example of scripting an application in Windows. This same model can be used to drive Excel, Word, Eudora, and any other Windows applications that support COM scripting.
+<p>The second point is: you can create Frontier glue for your Active Scripting Engine scripts, so they're re-usable. To use the winShell.createUrlShortcut verb from other Frontier scripts, all you do is call winShell.createUrlShortcut with path and url parameters -- it's just like calling any other Frontier verb.
+<p>(Note: scripting the Windows Shell does require that WSH is installed. See the Requirements section above.)
+<p><b>Calling back to Frontier</b>
+<p>Frontier is itself a COM server. This means that Frontier can be scripted through VBScript and other languages.
+<p>This means that your VBScript can call back to Frontier to run scripts while the VBScript script is running.
+<p>Any script that's in the user.com table can be called from Active Scripting Engine scripts.
+<p>Here's an example:
+<p>Create a Frontier script at user.com.getUserName, which reads: <code>return (user.prefs.name)</code>
+<p>Create another Frontier script at user.com.setHelloString, which reads:
+<p><pre>on setHelloString (s)
+&nbsp;&nbsp;&nbsp;&nbsp;wp.newTextObject (s, @temp.helloString)
+&nbsp;&nbsp;&nbsp;&nbsp;edit (@temp.helloString)
+&nbsp;&nbsp;&nbsp;&nbsp;return (true)</pre>
+<p>Create an outline at workspace.callbackExample that reads:
+<p><pre>Function Main
+&nbsp;&nbsp;&nbsp;&nbsp;Dim name
+&nbsp;&nbsp;&nbsp;&nbsp;Dim helloString
+&nbsp;&nbsp;&nbsp;&nbsp;Dim x
+&nbsp;&nbsp;&nbsp;&nbsp;name = Frontier.getUserName ()
+&nbsp;&nbsp;&nbsp;&nbsp;helloString = "Hello " + name + "!"
+&nbsp;&nbsp;&nbsp;&nbsp;x = Frontier.setHelloString (helloString)
+&nbsp;&nbsp;&nbsp;&nbsp;Main = "The hello string has been set."
+End Function</pre>
+<p>Create a script at workspace.callCallbackExample that reads:
+<p><pre>local (s = string (workspace.callbackExample))
+local (result = com.callScript (s, "VBScript", "Main", {}))
+dialog.notify (result)</pre>
+<p>When you run workspace.callCallbackExample, it calls the VBScript script, which calls back into Frontier: it calls user.com.getUserName and user.com.setHelloString. Instead of referring to "user.com," the VBScript script refers to "Frontier."
+<p>When you run the script, you should see a new wp-text object at temp.helloString open in a window, and you should see a dialog box that reads, "The hello string has been set."
+<p>This example shows you how to get information from Frontier, store information, and have Frontier perform actions.
+<p><b>Pointers</b>
+<p>If you're interested in VBScript and other Windows scripting languages, you might want to check out these sites:
+<p><a href="http://msdn.microsoft.com/scripting/">Microsoft's scripting site</a> contains documentation for WSH, VBScript, JScript, and more.
+<p><a href="http://cwashington.netreach.net/Home.asp?Page=/site/news.html">Clarence Washington Jr's Win32 Scripting</a> contains lots of example scripts.
+<p><a href="http://www.activestate.com/">ActiveState Perl</a> is the home of PerlScript.
+<p><a href="http://wsh.glazier.co.nz/">wsh.glazier.co.nz</a> specializes in Windows Script Host resources.
+<p>JSK Consulting runs a <a href="http://www.jskay-consulting.com/e-lists.htm">WSH mailing list</a>.
+<p>Windows NT Magazine publishes a <a href="http://www.winntmag.com/Newsletter/Scripting/">Win32 Scripting Journal</a>.
+<p>Microsoft's <a href="http://www.microsoft.com/com/">COM</a> site goes into detail about the lower levels of Windows automation.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$1036"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="comInterface.html" title="Frontier's COM Interface">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">windows</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Wednesday, April 14, 1999 at 1:23:16 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

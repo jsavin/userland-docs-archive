@@ -1,0 +1,239 @@
+<html>
+  <head><title>What is a Ticket?</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>What is a Ticket?</h2>
+                    <p>A ticket is a storage unit on Nirvana Server. A ticket could represent a story, a discussion group message, some sample code, a change note or a howto. <p>
+
+All tickets have a common set of attributes. And beyond the common attributes, tickets may have other attributes that are specific to their type.<p>
+
+<b>Tickets.root</b><p>
+
+All tickets are stored in tickets.root in the www folder.<p>
+
+It's accessed through routines in mainResponder.tickets.<p>
+
+mainResponder.tickets.openFile creates the file if it doesn't exist. All the other tickets routines call this routine to get the address of the ticket #data table.<p>
+
+tickets.root, at the top level, is a standard Frontier website with lots of sub-tables, each with their own #template and ticket access pages. The website sub-tables are basically a user interface on the data that's stored in #data.<p>
+
+#data has three sub-tables, storage, channels and calendar.<p>
+
+<b>Storage</b><p>
+
+The data for all tickets is stored in sub-tables of #data.storage in tickets.root.<p>
+
+The sub-tables are named 00001 or 00002 or 09999. <p>
+
+These strings are the unique identifiers. When other data structures in tickets.root link to a ticket they use these numeric-encoded strings.<p>
+
+<b>Common attributes</b><p>
+
+These are the attributes that every ticket must have:<ul><p>
+
+<li>title is a string. When we display the ticket we make this string easy to see.<p>
+
+<li>postTime is a date/time. It's the time that the ticket was created. Note, it's not the time when it was received by the ticket server, it's the time it was created, where ever it was created.<p>
+
+<li>notifyList is a list of strings. These are the channels that will receive pointers to the ticket when it is created. (The strings in the notifyList can contain blanks, but the strings are innerCased when they are used to reference the channel tables.)<p>
+
+<li>private is a boolean. If true, the ticket is never displayed by any of the routines in mainResponder.tickets.<p>
+
+<li>ticketnum is the number assigned to the ticket. It's the same number as is encoded in the name of the table. Having it present as a number in the table makes the code a little simpler and more efficient.<p>
+
+<li>ctReads is the number of times the ticket has been read. (11/11/98 DW)
+</ul><p>
+
+<b>Discussion group attributes (11/11/98 DW)</b><p>
+
+Messages posted in the discussion group are stored as tickets. These tickets contain information about the message threading structure. The author's email address is stored with each message, it's used to locate the information for the person in members.root.<ul><p>
+
+<li>subject is a string, it's the subject of the message. It's very often not a pretty string, that's why it's not the title of the message. <p>
+
+<li>member is a string, contains the email address of the person who posted the message. <p>
+
+<li>inReplyTo is a number, if the message is a response to another message, then it is the number of the parent message.<p>
+
+<li>responses is a list of numbers, the numbers of the messages that were in response to the message. If there are no responses, the list is empty.<p>
+
+<li>body is a string containing the text of the message.
+</ul><p>
+
+<b>Documentation attributes</b><p>
+
+Some tickets are used to store docs, stories and sample code. Such tickets have information about the person who wrote the ticket and the text they wrote. <ul><p>
+
+<li>authorMail, authorName, authorOrganization are strings, containing the author's email address, name and organization.<p>
+
+<li>body, a string, contains the text of the document.
+</ul><p>
+
+<b>Enclosure attributes</b><p>
+
+Some tickets, such as sample code, contain binary enclosures.<ul><p>
+
+<li>enclosureAddress, an object database address, indicates where the enclosure is to be stored when its downloaded onto a user system.<p>
+
+<li>enclosureBits, a string, base64-encoded, containing the data to be stored at enclosureAddress.<p>
+
+<li>enclosureType, a four-character string, saying what type the object is. 
+</ul><p>
+
+<b>System event attributes</b><p>
+
+Some tickets are created by software running on the server, logging major events on the system, like a backup, a log rollover, something systematic that the sysop wants to track.<ul><p>
+
+<li>agent, the object database address of the script that posted the event.<p>
+
+<li>paramList, a list, entirely up to the script that posted the event. It usually contains data that describes the event, for example, a path to the log file that was opened or closed.
+</ul><p>
+
+<b>Channels</b><p>
+
+Channels are sub-tables of #data.channels in tickets.root. <p>
+
+Channels are how we do cross-indexing. Each ticket can be listed in as many channels as the creator of the ticket thinks is relevant. <p>
+
+Each channel defines an audience. For example, the Frontier 5 home page is a channel. The samples home page is a channel. <p>
+
+The notifyList attribute routes the ticket thru the channels structure. Every channel present in the notifyList is linked to the ticket. If the channel table doesn't exist, it's created. By design, it's very easy to add new channels. Channels are cheap.<p>
+
+<b>Time</b><p>
+
+Each ticket is also linked to from the #data.caledar structure in tickets.root, so it's easy to find out what was added or changed on any day.<p>
+
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$249"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

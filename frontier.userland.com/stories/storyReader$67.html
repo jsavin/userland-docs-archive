@@ -1,0 +1,313 @@
+<html>
+  <head><title>Setting Up</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Setting Up</h2>
+                    <p><h4>Where does ContentServer go?</h4><p>
+
+Before you set up ContentServer, you'll need to think about a couple things.<p>
+
+<ul>
+<li><b>Incoming content</b><p>
+
+All the content comes into Frontier through the file system. The machine that's running Frontier and ContentServer must be able to see the files and folders that your writers and designers have access to.<p>
+
+ContentServer watches one folder, the ContentServer folder. This folder contains sub-folders for text, images, templates, and Frontier objects. Those sub-folders can also contain sub-folders.<p>
+
+The ContentServer folder must be accessible to Frontier and to your writers and designers.<p>
+
+<li><b>Outgoing web pages</b><p>
+
+When Frontier publishes pages and sites, it must have file-sharing access to the webserver. Or Frontier could be running on the same machine as the webserver.<p>
+
+The exception to this is if you write scripts to automatically upload web pages to a remote server via FTP, or if you do the uploading by hand.
+</ul><p>
+
+Once you know where to install ContentServer, move on...<p>
+
+<h4>Setting up websites in Frontier</h4><p>
+
+ContentServer pages, graphics, and templates are imported into the root.websites table. ContentServer will not create the website "skeleton" -- you need to set up your website or websites initially. They're standard Frontier websites, there's nothing special to do to set them up. ContentServer facilitates importing content into websites you've set up.<p>
+
+Folders in the text, images, and templates folder correspond to tables in your root.websites table. That's how ContentServer knows where to put things.<p>
+
+For example, if you create your ContentServer folder at D:\ContentServer\, and there's a file in the D:\ContentServer\text\articles\baseball\ folder, then this file will be imported into the websites.articles.baseball folder. Note how the folder structure and table structure match.<p>
+
+<h4>Import the software</h4><p>
+
+The machine that you wish to install ContentServer on should be running Frontier 5.1 or greater.<p>
+
+Run the installer script "Install ContentServer.ftds" that came with the download archive. Double-click the file to run it, or choose Open from Frontier's File menu and navigate to the file to run it.<p>
+
+Click OK when asked if you want to backup your Frontier.root. Click OK when asked if you want to intall ContentServer.<p>
+
+The installer script will save its changes to your Frontier.root.<p>
+
+<h4>The ContentServer Menu</h4><p>
+
+ContentServer can be configured via the ContentServer menu.
+	
+In Frontier, choose ContentServer from the Suites sub-menu of the Main Menu. The ContentServer menu will appear in Frontier's menu-bar.<p>
+
+(Whenever you want to access ContentServer's menu, that's how you open it.)<p>
+
+Here's what the ContentServer menu looks like in action:<p>
+
+<center>
+<img alt="" height="204" width="230" src="../legacyLuna/userland/frontierImages/contentservermenu.gif"> 
+</center><p>
+
+<h4>Create the ContentServer folder</h4><p>
+
+The ContentServer folder is where content flows into Frontier. ContentServer watches this folder and its sub-folders for new items and imports them and publishes web pages.<p>
+
+Choose Create Folder... from the ContentServer menu to create this folder. You will be prompted for a folder in which to place it. Select a folder to contain the ContentServer folder.<p>
+
+If you open up the ContentServer folder you'll see five sub-folders: Text, Images, Templates, Frontier Objects, and Processed Files.<p>
+
+Your writers' stories go in the Text folder, graphics go in the Images folder, new templates go in the Templates folder, and Frontier objects go in their folder. The Processed Files folder is a mirror of the ContentServer folder -- every file that appears is saved there.<p>
+
+Your ContentServer folder will look like this (or the Macintosh equivalent) when it's created:<p>
+
+<center>
+<img alt="" height="249" width="291" src="../legacyLuna/userland/frontierImages/contentserverfolder.gif"> 
+</center><p>
+
+<h4>Setting General Preferences</h4><p>
+
+From the ContentServer menu, choose the Options sub-menu (Preferences on Macs). Open up the General preferences. A table will appear:<p>
+
+<center>
+<img alt="" height="249" width="291" src="../legacyLuna/userland/frontierImages/generalPrefs.gif"> 
+</center><p>
+
+<ul>
+<li>enabled<p>
+
+You can turn ContentServer on and off by chossing Enable Processing and Disable Processing from the ContentServer menu. One of the things this command does is set the enabled flag in the preferences. You shouldn't change this value directly.<p>
+
+<li>folder<p>
+
+This is the path to the ContentServer folder. It's set when you create the folder. Should you decide to move the ContentServer folder, you'll need to change this value to match the new location.<p>
+
+<li>openFolders<p>
+
+This is a flat outline listing the paths to your open folders. For more information, see the <a href="storyReader$63.html">Open Folders</a> page.<p>
+
+<li>secondsBetweenRuns<p>
+
+ContentServer by default is set to sleep 10 seconds between runs. You can change this value directly.<p>
+
+<li>showMessages<p>
+
+ContentServer provides feedback in the About Window. To turn off feedback, set this to false.<p>
+
+Because ContentServer is an agent, messages show in the About Window only when ContentServer is selected from the list of agents in the pop-up menu on the left of the About Window.
+</ul><p>
+
+<h4>Setting up email preferences</h4><p>
+
+From the Options menu choose Email. The table of email preferences will open up.<p>
+
+<center>
+<img alt="" height="249" width="291" src="../legacyLuna/userland/frontierImages/emailprefs.gif"> 
+</center><p>
+
+ContentServer sends email to the sysop and to writers and template designers when content is flowed through the system.<p>
+
+<ul>
+<li>blockedAddresses<p>
+
+This an outline listing email addresses that, if they appear in the From section of an email, should not be processed but discarded. If you've set up email publishing for your system, you should include all publish-to addresses in this list to avoid mail loops.<p>
+
+<li>emailSerialNo<p>
+
+This is just a serial number. Every email that's sent gets its own number. You should not alter this value yourself.<p>
+
+<li>fromAddress<p>
+
+When ContentServer sends email, it needs its own From address. Enter that here.<p>
+
+<li>mailHost<p>
+
+Normally, ContentServer gets your mailHost preference from user.prefs.mailHost. If you want to over-ride that setting for ContentServer, you can.<p>
+
+<li>sendEmail<p>
+
+You can turn off ContentServer's sending of email. Default is true. False means that ContentServer won't send any notification messages via email.<p>
+
+<li>sysop<p>
+
+This is the To address of the sysop, the person who gets email notification for every file that's imported. Error messages are also sent to the sysop.
+</ul> <p>
+
+<h4>Setting up safe macros</h4><p>
+
+The most important command in the Places submenu is Macros. Choose this to open the table containing safe macros. Any macro included in this table can be used by your writers. You can add additional macros to this table, or delete the macros we've included.<p>
+
+ContentServer ships with four safe macros:<p>
+
+<ul>
+<li>frontierLogo
+<li>glossSub
+<li>imageRef
+<li>spacePixels
+</ul><p>
+
+Note that template designers can use any macro they want: it's only writers that are limited to safe macros.<p>
+
+<h4>Setting up user accounts</h4><p>
+
+The members of your team will need user accounts. These accounts are created and managed from the ContentServer menu.<p>
+
+Choose Create New User... to create a new user account. You will be prompted for a name, password, and email address.<p>
+
+Should you wish to change the password or email address of an existing user, choose the Set User Password... and Set User Email Address... commands.<p>
+
+To remove a user, choose the Delete User... command. You will be prompted for the name of the user who is to be removed.<p>
+
+<h4>View Log</h4><p>
+
+The View Log command opens an outline that logs every imported file and error message.<p>
+
+<h4>Places</h4><p>
+
+In addition to the safe macros table, ContentServer allows you to write callbacks and other types of scripts so that you can customize and extend ContentServer's features.<p>
+
+The Places submenu opens up tables containing the various types of custom scripts you can write.<p>
+
+Refer to the <a href="storyReader$630.html">Customizing ContentServer</a> page for more details on extending ContentServer.
+<p><a href="http://frontier.userland.com/discuss/msgReader$67"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, July 8, 2001 at 5:01:37 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

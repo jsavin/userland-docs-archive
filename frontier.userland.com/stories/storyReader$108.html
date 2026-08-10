@@ -1,0 +1,329 @@
+<html>
+  <head><title>Navbar Macro</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Navbar Macro</h2>
+                    <p>&lt;script>
+var oldcolor;
+	function highlight (s, highlightcolor) &#123;
+		oldcolor = s.style.color;
+		s.style.color = highlightcolor;
+		return (true);
+		&#125; //highlight
+	function unhighlight (s) &#123;
+		s.style.color = oldcolor;
+		return (true);
+		&#125; //unhighlight
+&lt;/script><p>
+
+<b>What's a Navbar?</b><p>
+
+The left side of this page includes a navbar: it's a list of links to important pages and sections of a site.<p>
+
+Navbars are common on the web. Some are horizontal, some vertical, some include link categories, they can be very different, but they all perform the same basic function.<p>
+
+Frontier provides a navbar macro that generates navbars based on your preferences. They can be vertical or horizontal, include categories or not, and are built so that the current page is not linked to.<p>
+
+<b>Navbars are outlines</b><p>
+
+To create a navbar, create a new outline in your #prefs table. In the example below, we've called the outline "myLinks."<p>
+
+<center>
+<img alt="" height="396" width="447" src="../legacyLuna/userland/frontierImages/myLinksOutline.gif">
+</center><p>
+
+The main level headings are category names. Underneath each category is a list of links.<p>
+
+Links are a Frontier address followed by a title, or a URL followed by a title.<p>
+
+You don't have to have categories in your outline -- the top level items can be links, too. But it's a useful practice to organize your navbars into categories. Even if the category names don't appear in the final HTML (you'll see that you can control that) they're still useful when maintaining the site.<p>
+
+Note that I've included this page in the example outline to show how the current page is not linked to.<p>
+
+<b>Call the macro from your template</b><p>
+
+You'll probably put the macro in your template, so that each page gets its navbar in the same place.<p>
+
+For illustration purposes we're calling the macro from the text of this page so you can see the different types of navbars the macro can generate.<p>
+
+<b>Basic navbar</b><p>
+
+The most basic navbar looks like this:<p>
+
+Macro call: &#123;navbar ("myLinks")&#125;<p>
+
+<blockquote>
+&#123;navbar ("myLinks")&#125;
+</blockquote><p>
+
+That's the default, the most plain navbar. Let's make it better...<p>
+
+<b>Outline-style Navbar</b><p>
+
+This time the navbar will look something like the outline it's generated from.<p>
+
+Macro call: &#123;navbar ("myLinks", boldCategories:true, categoryColor:"maroon", lineSeparator:"&lt;br&gt;", extraCategoryLine:true, indentSpaces:3)&#125;<p>
+
+<blockquote>
+&#123;navbar ("myLinks", boldCategories:true, categoryColor:"maroon", lineSeparator:"<br>", extraCategoryLine:true, indentSpaces:3)&#125;
+</blockquote><p>
+
+<b>Horizontal Navbar</b><p>
+
+Navbars can be horizontal, too. And you don't have to show the categories -- you can break lines at the categories instead. You also have lots of control over the presentation. You could make the links black, for instance.<p>
+
+Macro call: &#123;navbar ("myLinks", "horizontal", lineSeparator:"&lt;br&gt;", linkColor:"black", showCategories:false, breakAtCategories:true, boldCurrentPage:true, hoverColor:"darkGoldenRod")&#125;<p>
+
+&#123;navbar ("myLinks", "horizontal", lineSeparator:"<br>", linkColor:"black", showCategories:false, breakAtCategories:true, boldCurrentPage:true, hoverColor:"darkGoldenRod")&#125;<p>
+
+<b>Horizontal Navbar #2</b><p>
+
+In the above example navbar, breaking at categories creates a lopsided navbar. Instead, you can specify how many links appear on a line. You can also surround your navbar macro call with any html you want, including a &lt;font&gt; tag, for instance. You could center it, as below:<p>
+
+<pre>
+&lt;center&gt;
+&lt;font size=-1 face="Verdana, Geneva, Helvetica"&gt;
+&#123;navbar ("myLinks", "horizontal", lineSeparator:"&lt;p&gt;",
+showCategories:false, maxPerLine:3, itemSeparator:" - ")&#125;
+&lt;/font&gt;
+&lt;/center&gt;
+</pre><p>
+
+<center>
+<font size=-1 face="Verdana, Geneva, Helvetica">
+&#123;navbar ("myLinks", "horizontal", lineSeparator:"<p>", showCategories:false, maxPerLine:3, itemSeparator:" - ")&#125;
+</font>
+</center><p>
+
+<b>Parameters</b><p>
+
+The entire list of possible parameters looks like this:<p>
+
+<table border=0 cellpadding=8 cellspacing=0>
+<tr>
+	<td valign=top><b>Parameter Name</b></td>
+	<td valign=top><b>Purpose</b></td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>outlineName</td>
+	<td valign=top>Name of the outline object to use.</td>
+</tr>
+<tr>
+	<td valign=top>orientation</td>
+	<td valign=top>Vertical is default. Specify "horizontal" to create a horizontal navbar.</td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>itemSeparator</td>
+	<td valign=top>This is only used with horizontal navbars. Specify what characters separate two items on a line. A space plus a | plus another space is default.</td>
+</tr>
+<tr>
+	<td valign=top>lineSeparator</td>
+	<td valign=top>By default it's a paragraph tag. This specifies how lines are broken.</td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>maxPerLine</td>
+	<td valign=top>The maximum number of links on a single line.</td>
+</tr>
+<tr>
+	<td valign=top>linkColor</td>
+	<td valign=top>The color of each link.</td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>hoverColor</a></td>
+	<td valign=top>Link color during onmouseover events.</td>
+</tr>
+<tr>
+	<td valign=top>boldLinks</td>
+	<td valign=top>If true, links are emboldened. False is default.</td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>boldCurrentPage</td>
+	<td valign=top>If true, the current page is emboldened. False by default.</td>
+</tr>
+<tr>
+	<td valign=top>boldCategories</td>
+	<td valign=top>If true, category names are emboldened. False by default.</td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>categoryColor</td>
+	<td valign=top>Specify the color of a category name.</td>
+</tr>
+<tr>
+	<td valign=top>showCategories</td>
+	<td valign=top>If true (default), category names are shown in the navbar.</td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>breakAtCategories</td>
+	<td valign=top>If true, and the navbar is horizontal, lines are broken after categories.</td>
+</tr>
+<tr>
+	<td valign=top>extraCategoryLine</td>
+	<td valign=top>If true (false is default) an extra br tag is added before each category name.</td>
+</tr>
+<tr bgcolor="#F5F5DC">
+	<td valign=top>indentSpaces</td>
+	<td valign=top>Specify number of non-breaking spaces to add before each link (or the current page).</td>
+</tr>
+</table><p>
+
+<b>A note about the hoverColor parameter</b><p>
+
+MSIE 4 on Macintosh and Windows has the DHTML support necessary to "light up" a link as the mouse passes over. You can pass to this macro a color in the hoverColor parameter to specify what color should be used.<p>
+
+This is an optional parameter -- nothing says you have to use it. If you leave it empty, then it affects nothing.<p>
+
+But if you do want to use it, you will need to include some JavaScript in the &lt;head&gt; section of your page. The easiest way to do this is to use the #pageHeader attribute.<p>
+
+Your JavaScript should look like this:<p>
+
+<pre>
+&lt;script&gt;
+	var oldcolor;
+	function highlight (s, highlightcolor) \&#123;
+		oldcolor = s.style.color;
+		s.style.color = highlightcolor;
+		return (true);
+		&#125; //highlight
+	function unhighlight (s) \&#123;
+		s.style.color = oldcolor;
+		return (true);
+		&#125; //unhighlight
+&lt;/script&gt;
+</pre><p>
+
+(Note that's it necessary to include a backslash to escape the curly braces -- or else Frontier will think you intend to put a macro there.)<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$108"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, July 8, 2001 at 4:43:53 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

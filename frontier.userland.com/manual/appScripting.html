@@ -1,0 +1,329 @@
+<html>
+  <head><title>Scripting Other Applications</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="userTalk.html" title="The UserTalk Language">Prev</a> | <a href="objectDatabase.html" title="The Object Database">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">User's Guide</a></font></td></tr></table></p>
+                    <h2>Scripting Other Applications</h2>
+                    <p><font face="Verdana, Geneva, Arial" size=-1>
+<b>Note:</b>
+This page is Macintosh-centered. It will need to be updated again soon, as we're working right now on the details of scripting other applications in Windows. When Windows inter-application scripting is ready to be documented, this page will be updated. Nevertheless, Windows users may wish to read this page to find out what the culture is like on the Macintosh. There will be differences on Windows, but many things will be the same or similar.
+</font><p>
+
+One of Frontier's major strengths is its ability to work with other applications. It can interact with external applications in two basic ways:<p>
+
+<ul>
+<li>It can drive a single application, acting as that application's scripting language.<p>
+
+<li>It can act as an intermediary to allow several scriptable applications to talk to each other by giving them a common ground through which to interact.
+</ul><p>
+
+In this chapter, we will focus on how to write Frontier scripts that take advantage of scriptable applications. We will begin by describing at a high level how your scripts can "drive" an application. Then we'll build a couple of examples of such scripts. These sample scripts enable you to control a scriptable application called BarChart that is included with the Macintosh version of Frontier in the UserLand Utilities Folder.<p>
+
+BarChart is just used as an example. You probably have many scriptable applications on your disk. This chapter will focus on the basics, giving you a foundation from which to learn the specifics of whichever applications are of particular interest to you.<p>
+
+<b>How Scripts Control Programs</b><p>
+
+Frontier can control any program which is scriptable, that is, any program which has been written or enhanced to receive specific "Apple Event" messages. Each application implements a different set of verbs, though similar applications often have many verbs in common.<p>
+
+Applications that are scriptable will generally come with a Frontier install file -- usually named something like BarChart.Frontier (the application name appearing before the period following "Frontier"). When you install the application for the first time, you will simply double-click on this install file. It will then install a table of verbs into Frontier's Object Database. That table of verbs is called the applications "glue," "glue scripts," or "glue table." Some install files may be available from sources other than the publisher of the application, including the Internet, on-line services and Macintosh user groups.<p>
+
+Figure 5-1 shows what actually happens when your script instructs an external, scriptable application to do something which it "understands" (meaning that it has a corresponding verb or Apple Event and an entry in the Frontier table where its interface is defined).<p>
+
+<center>
+<img alt="" height="297" width="400" src="../frontierImages/iac101.gif"><p>
+
+<font size="-1">Figure 5-1. Controlling an Application from Frontier</font>
+</center><p>
+
+<b>Control One Application</b><p>
+
+Now that we know how glue scripts controls an application, how do we use them in our own Frontier scripts? The short answer is that there is no fundamental difference between a Frontier script that drives an external application and one that manipulates the operating system or adds functionality to Frontier itself.<p>
+
+To use a verb connected to a scriptable application, you write a script that:<p>
+
+<ul>
+<li>ensures that the application is running<p>
+
+<li>calls one or more of that application's verbs using the same notation we've been using throughout this manual
+</ul><p>
+
+To use a BarChart verb, then, you simply call it by providing the application's name, followed by a period, followed by the verb name, followed by a set of parentheses enclosing its parameters, if any.<p>
+
+Here's a sample script you can paste into your workspace table. (Make a new script in your workspace table called testBarChart, copy this script from this page, and paste it into your new script. It should paste fine.)<p>
+
+<pre>
+&#171;Illustrates the use of UserLand's BarChart demo app 
+ 
+if not app.start ("BarChart") &#171;try starting up the BarChart application 
+   return (false) 
+app.bringToFront () 
+BarChart.newWindow (4, "Temperatures in Redwood City", "&#176; F"); 
+BarChart.setBar (1, "Jan", 54) //set the label of bar 1 to Jan, value to 54 
+BarChart.setBar (2, "Apr", 67) 
+BarChart.setBar (3, "Jul", 82) 
+BarChart.setBar (4, "Oct", 73) 
+return (true) 
+</pre><p>
+
+Run the script by clicking on the Run button. BarChart comes to the front and displays this lovely chart:<p>
+
+<center>
+<img alt="" height="187" width="317" src="../frontierImages/barchart2.gif">
+</center><p>
+
+Behind each of the BarChart calls in the script is a call to Frontier's built-in "appleEvent" verb. That's how your scripts communicate with other applications. Here's what BarChart.setBar does:<p>
+
+<pre>
+on setBar (n, blabel, bval) &#171;set the label and value of one of the bars 
+   return (appleEvent (BarChart.id, 'BARC', 'sbar', '----', short (n),
+      'lbar', string (blabel), 'vbar', long (bval))) 
+</pre><p>
+
+Luckily, you rarely have to look inside one of these "glue" scripts. They look so much prettier from the outside!<p>
+
+<b>BarChart and Menu Sharing</b><p>
+
+Because BarChart supports a special Frontier protocol called "menu sharing," we can examine the scripts attached to some of its menus. In BarChart, hold down the Option key while you select "Watch Random Numbers" from the "Misc" menu in BarChart. Hold the Option key down until Frontier opens the menubar editor for the menu, then click on the "Script" button. The resulting script looks like this:<p>
+
+
+<pre>
+&#171;this script uses BarChart to measure
+   &#171;the randomness of Frontier's
+   &#171;random number generator 
+ 
+app.start ("BarChart") 
+ 
+local (ctbars = 7) 
+local (windowtitle = "Random Number Test Window") 
+ 
+bundle &#171;establish contact, open a window, label the bars 
+   if app.selectWindow (windowtitle) &#171;already has a window with this title 
+      BarChart.setBarCount (ctbars) 
+   else 
+      BarChart.newWindow (ctbars, windowtitle, "") 
+  
+   BarChart.setBar (1, "Mon", 0) 
+   BarChart.setBar (2, "Tue", 0) 
+   BarChart.setBar (3, "Wed", 0) 
+   BarChart.setBar (4, "Thu", 0) 
+   BarChart.setBar (5, "Fri", 0) 
+   BarChart.setBar (6, "Sat", 0) 
+   BarChart.setBar (7, "Sun", 0) 
+ 
+loop &#171;pick a bar, add one to it; press cmd-period to kill the script 
+   local (x = random (1, 7)) 
+   BarChart.setBarValue (x, BarChart.getBarValue (x) + 1) 
+</pre><p>
+
+If you run the script, the window will probably look something like this:<p>
+
+<center>
+<img alt="" height="238" width="373" src="../frontierImages/barchart3.gif">
+</center><p>
+
+We'll go more deeply into the concepts in this script in the next section.<p>
+
+<b>BarChart's Glue Scripts table</b><p>
+
+As a script writer, you will generally not have to be concerned with the inner operations of glue scripts (also known as "install scripts") for external applications you wish to control. But in case you are curious, let's take a quick look at where they are stored and what they look like.<p>
+
+Figure 5-2 shows part of the system.verbs.apps table where glue scripts are stored.<p>
+
+<center>
+<img alt="" height="386" width="295" src="../frontierImages/iac102.gif"><p>
+
+<font size="-1">Figure 5-2. The Install Scripts Table in Frontier</font>
+</center><p>
+
+Let's open the table for BarChart (type Cmd-J then "BarChart," click OK). It looks like Figure 5-3.<p>
+
+<center>
+<img alt="" height="349" width="298" src="../frontierImages/iac103.gif"><p>
+
+<font size="-1">Figure 5-3. BarChart Install Table</font>
+</center><p>
+
+Just from their name, you can probably determine what most of these glue scripts will let you tell BarChart to do.<p>
+
+Just for fun, let's take a look at one of these install scripts. Double-click the item marker next to the script newWindow. The script looks like this:<p>
+
+<center>
+<img alt="" height="96" width="330" src="../frontierImages/iacl101.gif">
+</center><p>
+
+This is a fairly normal-looking Frontier script, not unlike many others we've seen in this user's guide. It uses a "generic" newWindow verb (common to utilities created by UserLand) in the app table to create a new window, then makes sure it is able to set up a window to accommodate the desired number of bars and units. Notice that this script calls BarChart.setBarCount. Let's open that install script by Command-double-clicking on the verb's name in the newWindow script. It looks like this:<p>
+
+<center>
+<img alt="" height="32" width="360" src="../frontierImages/iacl102.gif">
+</center><p>
+
+Now this script looks a good bit different from other scripts we've seen, at least in its operational line. The first line is familiar-looking. The second line is typical of glue scripts in Frontier. It uses a call to Frontier's appleEvent verb (which handles Apple events), passes it some information about what the verb wants to do and what application it wants to use, and returns the result of that call.<p>
+
+Creating and editing these scripts can be left to Frontier experts. We've given you a short peek behind the scenes to help you understand how scriptable applications are controlled from Frontier.<p>
+
+<b>Scripting more than one application</b><p>
+
+As you can see, using external applications from within Frontier is for all practical purposes as easy as using Frontier itself. As final proof, let's build a script that uses the Macintosh Finder, Aladdin Systems's StuffIt compression program, and Dartmouth's Fetch FTP client.<p>
+
+The script loops over all the files selected in the Finder, adding each one to a StuffIt archive it creates. It then binhexes the archive and uploads it to an FTP server.<p>
+
+<pre>
+&#171;create and upload a StuffIt archive of all the files selected in the Finder 
+ 
+local (sitfile = file.getSystemDisk () + "Desktop Folder:samplefile.sit") 
+local (hqxfile = sitfile + ".hqx") 
+local (serverpath = "/pub/" + "samplefile.sit.hqx") 
+stuff.createArchive (sitfile, finderMenu.getSelectionList (), true) 
+app.start ("Fetch") 
+Fetch.store (hqxfile, "ftp.mancuso.com", serverpath, "bullman", "no.way")  
+file.delete (hqxfile) 
+</pre><p>
+
+This is a very tight script that does a lot and really illustrates the power of interapplication communication. First, it calls stuff.createArchive, which launches StuffIt if necessary, and sends it instructions to add all of the files selected in the Finder (finderMenu.getSelectionList ()) to a new archive named samplefile.sit, located on your system desktop.<p>
+
+The last parameter to stuff.createArchive, true, says that we also want the file to be binhexed. This call will create a file named samplefile.sit.hqx.<p>
+
+Now that the file we want to upload has been created, we launch Fetch, tell it to upload the file (to a fictitious server, named ftp.mancuso.com) and when its done, we delete the file, using Frontier's built-in file.delete verb.<p>
+
+You can run the script if you want. You can copy-and-paste from this page into a script in your workspace table. Be sure to substitute your account information in the call to Fetch.store.<p>
+
+Click "Compile" if you want to just check the syntax. If you get an error, click "GoTo" and compare that line (or possibly the previous line) to the script shown above. Click "Run."<p>
+
+<b>What About My Application?</b><p>
+
+Entire chapters or even books could be written for each scriptable application. With the information you learned in this chapter, you should be able to browse any application table and try out some of the verbs. Some applications include excellent scripting documentation, some depend on notes written by a few dedicated volunteers, others include nothing. Perhaps you will be one of the volunteers! Chapter 1 offers pointers to sources of information.<p>
+
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$119"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="userTalk.html" title="The UserTalk Language">Prev</a> | <a href="objectDatabase.html" title="The Object Database">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">User's Guide</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, April 8, 2001 at 6:21:50 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

@@ -1,0 +1,11 @@
+=== frontier.userland.com -> /Users/jake/dev/archives/userland-docs-archive/frontier.userland.com (log: /Users/jake/dev/archives/userland-docs-archive/logs/frontier.log) ===
+started: 2026-08-09T08:26:32Z
+./mirror_userland_docs.sh: line 45: 24122 Terminated: 15          wget --mirror --convert-links --page-requisites --adjust-extension --no-parent --no-host-directories --directory-prefix="$out_dir" --span-hosts --domains="$site,$ASSET_HOST" --reject-regex="$REJECT_REGEX" --wait=1 --random-wait --tries=3 --timeout=30 --waitretry=10 --user-agent="$USER_AGENT" --append-output="$log_file" "http://$site/"
+finished: 2026-08-09T08:28:40Z (wget exit 143)
+size: 1.1M  html files: 74
+
+=== frontier.userland.com -> /Users/jake/dev/archives/userland-docs-archive/frontier.userland.com (log: /Users/jake/dev/archives/userland-docs-archive/logs/frontier.log) ===
+started: 2026-08-09T08:29:11Z
+finished: 2026-08-09T09:37:03Z (wget exit 4)
+size:  68M  html files: 2166
+

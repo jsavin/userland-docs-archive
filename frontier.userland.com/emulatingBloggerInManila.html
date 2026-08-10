@@ -1,0 +1,173 @@
+<html>
+  <head><title>Emulating Blogger In Manila</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="directory/7708.html" class="navigatorLink">Directory</a><p><a href="searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Emulating Blogger In Manila</h2>
+                    <p>On this page we document a set of XML-RPC handlers that emulate the Blogger's scripting interface for news-item-oriented Manila sites. This means that any tools developed for Blogger will also work with Manila. <br><br>
+<b>Requirements<a name="requirements">&nbsp;</a><a href="emulatingBloggerInManila.html#requirements" title="Permanent link to 'Requirements' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You must be running Manila, therefore this feature will only work in Frontier, not Radio. <br><br>
+	It will only work with sites that are using News Items. To turn this feature on, from your Manila site, in the Editors Only menu, choose Prefs, then News Items. The first item in the panel turns on News Items.<br><br>
+	Manila's XML-RPC interface must be enabled. To enable Manila's XML-RPC interface, open the Frontier Control Panel in your browser and go to the Manila settings page. To the question -- Do you want the Manila RPC interface enabled? -- click Yes, and then click the Submit button at the bottom of the page.<br><br>
+<b>How to install<a name="howToInstall">&nbsp;</a><a href="emulatingBloggerInManila.html#howToInstall" title="Permanent link to 'How to install' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Download bloggerApi.root, and copy it into the Apps sub-folder of Guest Databases.<br><br>
+	<a href="http://static2.userland.com/gems/Frontier/bloggerApi.root">http://static2.userland.com/gems/Frontier/bloggerApi.root</a><br><br>
+	Mac users, change the file's type to TABL and its creator to LAND.<br><br>
+	Open the file in Frontier.<br><br>
+	It has one sub-table, bloggerApi. Run the install script in that table. It adds the database to user.databases so it opens every time Frontier launches. It adds the blogger handlers to user.betty.rpcHandlers so they will be accessible through XML-RPC.<br><br>
+<b>How concepts map<a name="howConceptsMap">&nbsp;</a><a href="emulatingBloggerInManila.html#howConceptsMap" title="Permanent link to 'How concepts map' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	We require an appKey as Blogger does, however at this time, the value of an appKey can be anything, we don't validate them, log them or in any way analyze them.<br><br>
+	A blogid in Manila is the URL of the home page of the site.<br><br>
+	Manila news items are patterned after the "slash" sites -- every item has a title, a url and a description. Blogger only has "content" for each news item. So if you're accessing a Manila site through the Blogger interface, it may make sense to edit the News Item Template for the site, deleting the title and the url. Otherwise every post will be entitled "Blogger News Item" and will point to nothing. (We are providing a ManilaRPC interface that allows you to specify a title and url for each item.)<br><br>
+	Blogger has a concept called "Publish" that isn't exactly reflected in the Manila user model. We do static rendering, but that happens automatically when new items are posted. So we interpret publish to mean that the item is approved and goes right onto the home page of the Manila site. This is a good emulation of the publish concept in terms that make sense for Manila.<br><br>
+<b>What methods are supported?<a name="whatMethodsAreSupported">&nbsp;</a><a href="emulatingBloggerInManila.html#whatMethodsAreSupported" title="Permanent link to 'What methods are supported?' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The following methods are supported in Manila's implementation of the Blogger API.<br><br>
+		<table><tr><td width="30">&nbsp;</td><td><a href="http://plant.blogger.com/api/xmlrpc_newPost.html">blogger.newPost</a><br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td><a href="http://plant.blogger.com/api/xmlrpc_editPost.html">blogger.editPost</a><br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td>blogger.getUsersBlogs<br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td><a href="http://groups.yahoo.com/group/bloggerDev/message/296">blogger.getPost</a><br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td><a href="http://groups.yahoo.com/group/bloggerDev/message/225">blogger.getRecentPosts</a><br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td><a href="http://plant.blogger.com/api/xmlrpc_getTemplate.html">blogger.deletePost</a><br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td><a href="http://plant.blogger.com/api/xmlrpc_getTemplate.html">blogger.getTemplate</a><br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td><a href="http://plant.blogger.com/api/xmlrpc_setTemplate.html">blogger.setTemplate</a><br></td></tr></table>
+		<table><tr><td width="30">&nbsp;</td><td><br></td></tr></table>
+<b>Testing<a name="testing">&nbsp;</a><a href="emulatingBloggerInManila.html#testing" title="Permanent link to 'Testing' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	We released through the updates processes for Frontier and Radio a test script at blogger.testing.manilaBloggerApi, that exercises three of these methods. You can change the constants in the script to test your own server.<br><br>
+<b>Pointers<a name="pointers">&nbsp;</a><a href="emulatingBloggerInManila.html#pointers" title="Permanent link to 'Pointers' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Blogger now supports an XML-RPC <a href="http://plant.blogger.com/api/">interface</a>. <br><br>
+	First, we implemented the <a href="blogger.html">client-side</a> of this interface, so that Frontier and Radio apps could flow content to Pyra's Blogger web application. <br><br>
+	The <a href="http://www.xmlrpc.com/manilaRpc">ManilaRPC</a> interface provides full access to Manila functionality through XML-RPC.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$8483"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, March 29, 2007 at 3:17:04 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

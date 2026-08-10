@@ -1,0 +1,216 @@
+<html>
+  <head><title>Frontier's COM Interface</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="comClient.html" title="COM Client">Prev</a> | <a href="ddeDll.html" title="DDE DLL">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">windows</a></font></td></tr></table></p>
+                    <h2>Frontier's COM Interface</h2>
+                    <p>Frontier's COM server model is based on the IDispatch interface.<p>
+
+There is no type library associated with Frontier (which is why you can not "browse" the object model). This is really because of the infinite number of methods you can devise with the interface.<p>
+
+Frontier supports the Invoke and GetIDsOfNames methods of the IDispatch interface. The ID's returned from GetIDsOfNames are only valid while that object is in existence, since we just dynamically build a name list at run time. The ID is then used in the Invoke method which retrieves the name from the name list created in GetIDsOfNames to build the actual script name.<p>
+
+Frontier supports two other methods within this interface. These are
+FrontierExecute and GetObject.<p>
+
+<ul>
+<li><b>FrontierExecute</b><p>
+
+FrontierExecute provides a parallel to the DLL DoScript interface. FrontierExecute takes two parameters, an input string and a result string.<p>
+
+<li><b>GetObject</b><p>
+
+Get Object is a key method in the Frontier server model though it is not absolutely necessary. GetObject takes a single input parameter which is a string (BSTR). The string is the "path" to the script in Frontier you wish to execute.<p>
+
+So in the sample the script basicSample is in the samples table (under user.com which is the default base path for all scripts executed by the COM server in Frontier). So we pass the string <a href="http://samples.userland.com/">Samples</a> to GetObject.<p>
+
+GetObject then returns in the second parameter (an out retval parameter) a new instance of the Frontier IDispatch interface object that has the path (as specified in the first parameter) as it's default base path.<p>
+
+The GetObject method is necessary since Frontier uses the dot '.' notation
+for its addresses -- you could not call "fi.samples.basicSample ("Hello")"
+since Visual Basic would interpret samples as it's own script.  Also Frontier does
+not currently support the Evaluate dispID so you can not use the
+[samples.basicSample] notation.<p>
+
+GetObject is not necessary from C or C++ where you call GetIDsOfNames yourself. There you could specify "samples.basicSample" as the name you want an ID for -- this means you only need the one instance of the Frontier IDispatch interface around.
+</ul><p>
+
+<b>IDL</b><p>
+
+For the true COM geeks this is how the IDL looks for Frontier:<p>
+
+<blockquote><pre><font face="Geneva, Verdana" size=1>
+// Interface IFrontier
+[
+	object,
+	uuid(8806B470-BEC8-11d1-B2BA-006008AF0E0E),
+	helpstring("Frontier Interface"),
+	pointer_default(unique),
+	oleautomation
+]
+interface IFrontier : IDispatch
+{
+	import "oaidl.idl" ;
+	HRESULT FrontierExecute([in] BSTR szIn, [out, retval] BSTR  * szOut);
+	HRESULT GetObject([in] BSTR path, [out, retval] IDispatch ** newobj);
+} ;
+</font></pre></blockquote><p>
+
+<b>Scripts and parameters</b><p>
+
+Now, for what you can pass back and forth and what the scripts in Frontier
+can look like.<p>
+
+The script in Frontier can look like any normal script with
+any number of parameters. Say you wanted to multiply three numbers, your
+script would look something like this:<p>
+
+<blockquote><pre><font face="Geneva, Verdana" size=1>
+on mult (a, b, c)
+   return (a * b * c)
+</font></pre></blockquote><p>
+
+The call from basic could look something like this:<p>
+
+<blockquote><pre><font face="Geneva, Verdana" size=1>
+answer = fi2.mult (4.6, 5, 3.141592)
+</font></pre></blockquote><p>
+
+There currently is a limit as to what can be passed back and forth. This is mainly dictated by the type support by OLE Automation and does not include any arbitrary block of memory.  <p>
+
+Note: since Frontier runs in a different process than the application calling Frontier, all the memory has to be copied to the Frontier process and then back to the calling process so you lose efficiency by sending too large a block back and forth.<p>
+
+The current version also does not support arrays (SAFEARRAY) structure, but this is in the works.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1037"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="comClient.html" title="COM Client">Prev</a> | <a href="ddeDll.html" title="DDE DLL">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">windows</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Friday, April 3, 1998 at 1:08:20 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

@@ -1,0 +1,276 @@
+<html>
+  <head><title>Relative References</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Relative References</h2>
+                    <p><b>GlossPatch</b><p>
+
+In the previous exercise, we had to make sure the glossPatch mechanism was turned on, which we did with the #useGlossPatcher directive.<p>
+
+The glossPatch mechanism is an ingenious device for making relative references between pages in your site. This is useful because relative references are efficient as well as portable, in case you change your site's URL. It is useful also because Frontier maintains your relative references for you.<p>
+
+There are several parts to the glossPatch mechanism.<p>
+
+First, go into the glossary subtable. Notice the entries that are actually small, two-item tables. These are generated automatically every time you render a page.<p>
+
+In fact, things have probably gotten so messy in your glossary that it no longer reflects at all the actual state of your site. It is up to you to clean it out from time to time, so let's practice.<p>
+
+<b>Mind your glossary</b><p>
+
+Carefully select and delete all the glossary entries that are actually tables -- I say "carefully" because you don't want to delete glossary entries that you put there yourself, like ourLogo.
+Now publish the whole site (being careful not to start from within the glossary table!). Now look at the glossary again. You should see just two table entries entries now, one for secondPage and one for fourthPage.<p>
+
+(While publishing your whole site is one way to re-build your glossary, there's another, easier way. Select your #glossary table and choose Build Glossary from the Web menu. It will make sure your relative glossary entries -- the kind we're talking about here -- are up-to-date.)<p>
+
+These entries are generated automatically, for each page, by the pagefilter. If you were to go into the pagefilter, see the line:<p>
+
+<pre>
+html.addPageToGlossary (adrPageData)
+</pre><p>
+
+and hit control-backslash to comment it out, automatic generation of these special glossary entries would cease.<p>
+
+The reason for this automatic generation of glossary entries is so that you can make relative references. Once these special glossary entries exist, then if you wanted to make a reference in secondPage to fourthPage, you could say something like this:<p>
+
+<pre>
+If you want to see a table,
+take a look at "My Fourth Page".
+</pre><p>
+
+What happens when you write this? Frontier will convert "My Fourth Page" into an elaborate-looking #glossPatch entry -- which you'll probably never see. It's just for Frontier's benefit, a machine-readable form of a relative glossary entry.<p>
+
+Then, at the very, very end of the rendering process, the #glossPatch expression in your page will be replaced by a nice HTML relative reference -- if, that is, #useGlossPatcher is true. If you refer to one of these #glossPatch glossary items in a Web page and #useGlossPatcher is false, the #glossPatch expression will just sit there in your final HTML like a bump on a log!<p>
+
+<b>Anatomy of a glossPatch reference</b><p>
+
+Let's see how the glossPatch interpreter does its work. This requires that we understand the anatomy of a #glossPatch expression, which is really not that complicated. Consider, for instance, the automatically generated expression for fourthPage:<p>
+
+In the glossary, fourthPage is a table with to elements: linetext, and path. The linetext is the title and the path is relative to the root of the site (and including the file extension).<p>
+
+When this glossary item is looked up, Frontier translates it to this:<p>
+
+<pre>
+[<b></b>[#glossPatch My Fourth Page|fourthPage.html|]]
+</pre><p>
+
+To remind you: you'll probably never see the above as you work on your web sites, but it doesn't hurt to know what's going on behind the scenes.<p>
+
+The "[[" and "]]" are just delimiters, and the "#glossPatch" says that this is a #glossPatch expression.<p>
+
+What's left is two expressions marked off by those little vertical "pipes," namely "My Fourth Page" and "fourthPage."<p>
+
+The first, "My Fourth Page," is the text that will appear in the browser, as a link.<p>
+
+The second, "fourthPage.html," tells where to link to. Since the word "fourthPage.html" just appears by itself, this means that fourthPage.html is at the surface level of your site, in its main folder.<p>
+
+On the other hand, if fourthPage.html were going to appear in a subfolder called "sub," then the automatically generated expression would look like this:
+<pre>
+[<b></b>[#glossPatch My Fourth Page|sub/fourthPage|]]
+</pre><p>
+
+Why are these references generated automatically? So that you can rearrange your site and have your references to those pages still work! Suppose you moved fourthPage into a subtable. If the glossary item "My Fourth Page" were hard-coded, for instance as:<p>
+
+<pre>
+&lt;a href="fourthPage.html"&gt;My Fourth Page&lt;/a&gt;
+</pre><p>
+
+then when you rebuilt the site, the link that replaced any use of "My Fourth Page" would break.<p>
+
+With the glossPatch mechanism, this is not so. The pageFilter makes a new set of glossary items, so now "My Fourth Page" will correctly be linked to fourthPage, without your changing anything in your pages. (You might, however, have to publish the whole site twice to get everything caught up, as it were.)<p>
+
+<b>Customizing glossPatch references</b><p>
+
+When you insert into secondPage this line:<p>
+
+<pre>
+If you want to see a table,
+take a look at "My Fourth Page".
+</pre><p>
+
+then when you publish the site, secondPage.html will contain the phrase:<p>
+
+<pre>
+If you want to see a table,
+take a look at My Fourth Page.
+</pre><p>
+
+where those last three words, "My Fourth Page," act as a link to fourthpage.html. This is all very well, but what if you wanted to say:<p>
+
+<pre>
+If you want to see a table, 
+I've got a great page that contains one.
+</pre><p>
+
+where the words "a great page" are supposed to be the link to fourthpage.html? Clearly what you want in your page at the end of the rendering process, when the glossPatch calls are about to be interpreted, is this:<p>
+
+<pre>
+[<b></b>[#glossPatch a great page|fourthPage.html|]]
+</pre><p>
+
+How can you cause this to happen? One answer is that you could just write this expression into the page yourself, secure in the knowledge that at the end of the rendering process it would be turned into a nice relative link to fourthPage.html emanating from the words "a great page." Nothing stops you from writing your own glossPatch calls.<p>
+
+But this is not as powerful a solution as you would ideally like. The expression contains, hard-coded, the premise that fourthPage.html sits at the top level of your site. But the whole idea of the glossPatch mechanism is that you can re-organize your pages without your relative references breaking.<p>
+
+If you now created a subtable called "sub" and moved fourthPage into it, this reference <i>would</i> break. And yet, the mechanism that generates glossPatch glossary entries would have modified the entry for "My Fourth Page" accordingly:<p>
+
+<pre>
+[<b></b>[#glossPatch My Fourth Page|sub/fourthPage.html|]]
+</pre><p>
+
+What a waste! The automatic glossary entry generation mechanism is chugging away, keeping track of the organization of your site, and you're not taking advantage of it, so your hard-coded glossPatch calls are breaking!<p>
+
+The solution, of course, is a macro. And guess what? We've already written it. The glossSub macro we wrote earlier works on glossPatch glossary items too! That's why it's so long and complicated: it has to handle both &lt;a&gt;xxx&lt;a&gt; glossary items and glossPatch glossary items.<p>
+
+So now all you need to do is say:<p>
+
+<pre>
+If you want to see a table, I've got 
+{glossSub ("My Fourth Page", "a great page")} 
+that contains one.
+</pre><p>
+
+<b>Final points</b><p>
+
+We have already observed that in the automatically generated glossPatch glossary entries, both the entry name and the text that will be linked from are, for any given page, the page's #title.<p>
+
+On the one hand, this frees you relocate pages within your site. You can also rename the entries that contain the pages.<p>
+
+But if you change the #title of a page, any references to that page via its automatic glossary entry will break. So choose your page titles very carefully, because you are going to be locked into them -- as the price of <i>not</i> being locked into one particular location for each page.<p>
+
+<b>Note</b>: a number of users of long standing have found that the glossPatch mechanism gives them bad URLs in the resulting HTML, something that starts "/../../../" or the like. If this happens to you, it's because you're using a "remote" #ftpSite entry - that is, the #ftpSite entry in your site table isn't a table, as described in this tutorial, but the name of a table in user.html.sites.<p>
+
+The glossPatch mechanism is not compatible with remote #ftpSite entries, and indeed now that directives are no longer hierarchical there is probably no good reason to be using remote #ftpSite entries at all. Make the #ftpSite entry in your site table a table, such as is generated by the New Website command, and all will be well.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1160"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Friday, July 4, 1997 at 7:26:35 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

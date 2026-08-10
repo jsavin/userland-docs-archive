@@ -1,0 +1,170 @@
+<html>
+  <head><title>discuss.root</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="introductionToDiscussionGroups.html" title="Introduction to Discussion Groups">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">discussionGroups</a></font></td></tr></table></p>
+                    <h2>discuss.root</h2>
+                    <p><p><b>Overview</b>
+<p>discuss.root lives in the ops folder. It's the database that stores all the Discussion Group messages.
+<p>Each top-level table in discuss.root is a Discussion Group. It has three sub-tables, calendar, messages and prefs.
+<p><ul><li>calendar is a time structure that's compatible with the mainResponder.calendar scripts. Each day is a table that contains items whose name is an index into the messages table, and whose value is the subject of the message it represents, allowing for fast lists of items on a per-day basis.
+<p><li>messages is a table containing one sub-table for each message in the discussion group. The sub-items of those tables are detailed in the next section. The name of each table is the zero-filled message number, filled to seven places, so there's room for ten billion messages per disccusion group.
+<p><li>prefs is a table containing preferences and scalar values that configure the Discussion Group. As of 12/7/98 there are three items in this table, but only one of them is used. nextMsgNum is the number of the next message that will be created in the messages table. The other two values configure the audit trail feature, which is currently not supported.</ul>
+<p><b>Fields of a message</b>
+<p><ul><li>body, a string, it's the text of the message.
+<p><li>ctReads, a number, it's the number of times the message has been read
+<p><li>inResponseTo, a number, it identifies the message that this is in response to, 0 if it's a top-level message, not in response to anything. If it's -1, it's a system message. If it's -2, the message has been deleted (it also has an flDeleted boolean set to true), -3 if it's a special UserLand-created document converted from tickets.root.
+<p><li>member, a string, it's a key for the membership database, an email address.
+<p><li>postTime, a date, it's the date/time when the message was posted.
+<p><li>responses, a list of numbers, the messages that are in response to this message.
+<p><li>subject, a string, it's the subject of the message.
+<p><li>msgnum, a number, it's the assigned number for this message. 
+<p><li>alsoListedIn, a list of strings, it identifies sub-categories that this message is part of. 
+<p><li>enclosureAddress, an object database address, indicates where the enclosure is to be stored when it's downloaded onto a user system. If it's nil, then the object has no destination address.
+<p><li>enclosureBits, any type, it's a Frontier object, unencoded, in its natural state.
+<p><li>enclosureType, a standard MIME type, saying what type the enclosed object is. For now the only supported types are application/x-frontier-xxxx, where xxxx is one of the valid 4-character data types supported by Frontier.
+<p><li>inNewsSite, optional, a string, if the message is part of a news site, it indicates which branch of news.root the message is contained in.</ul>
+<p><b>Images in discuss.root</b>
+<p>Beginning in Frontier 6.1, when storing an image as an attachment to a discussion group message, information about the image can be stored in an "image" subtable inside the message table.
+<p>The fields of the image subtable are:
+<p><ul><li>bits, the binary image data.
+<p><li>mimeType, a string, the MIME type of the image, as in "image/gif" or "image/jpeg."
+<p><li>height, a number, the height in pixels of the image.
+<p><li>width, a number, the width in pixels of the image.</ul>
+<p>When an image subtable is present, the enclosureAddress, enclosureBits, and enclosureType are unneeded.
+<p><b>History</b>
+<p>12/7/98; 5:58:23 AM by DW. This database was created in early December 1998, as part of a transition away from tickets.root. The problem with tickets.root was that there was an extra level of indirection, making it difficult to edit and browse the structure on the server. Further, the sub-items of a message were not standardized. The creation of discuss.root brought these two pieces together.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$225"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="introductionToDiscussionGroups.html" title="Introduction to Discussion Groups">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">discussionGroups</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

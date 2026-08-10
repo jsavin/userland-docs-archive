@@ -1,0 +1,219 @@
+<html>
+  <head><title>Setting up a Frontier Server</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Setting up a Frontier Server</h2>
+                    <p>There are two ways to run Frontier as a server.<p>
+
+A <a href="storyReader$171.html#frontierServer">Frontier webserver</a> uses the built-in Inetd server to handle and return HTTP requests.<p>
+
+Alternatively, Frontier can run as a <a href="storyReader$171.html#cgiServer">CGI server</a> in conjunction with another webserver.<p>
+
+<b><a name="frontierServer">Installing Frontier as a webserver</a></b><p>
+
+Download the current release of Frontier 5, unzip or unstuff it, launch the app, enter the personalization info, view the license agreement.<p>
+
+Jump to user.inetd.config.http.startup. Change its value from false to true. This will cause the built-in HTTP server to be enabled every time Frontier is launched. <p>
+
+While you're there, check out the user.inetd.config.http.port value. It defaults to 81. If you want to use the standard HTTP port, change this to 80. We set it to 81 so as not to conflict with any HTTP server you may already be running on the server machine. You can choose any number you like.<p>
+
+Jump to user.webserver.prefs.server. It should say WebSTAR 2.1/CGI. This is a mistake! (We'll fix it in the next release.) You should edit this string to say something like Frontier 5.0/WinNT. In the next release this pref will go away, we'll build this automatically for you.<p>
+
+For Mac systems: Launch the NetEvents app, and be sure it's in your Startup Items folder. You'll find the app in the UserLand Utilities folder of the Frontier 5 folder.<p>
+
+Quit Frontier and relaunch it. You should now be able to call one of the sample CGI scripts from a web browser. Try it out:
+<a href="http://206.204.24.10:81/samples.TellTime.fcgi">http://206.204.24.10:81/samples.TellTime.fcgi</a> <p>
+
+<b>Pointers</b><p>
+
+See <a href="storyReader$1138.html">Frontier TCP Scripting</a> for more information.<p>
+
+The Internet Assigned Names Authority maintains a <a href="http://www.isi.edu/in-notes/iana/assignments/port-numbers">list of well-known port numbers</a>. Use this document as a guide in choosing port numbers for your Frontier-based servers.<p>
+
+<b><a name="cgiServer">Installing Frontier as a CGI server</a></b><p>
+
+At this writing, 2/20/98, Frontier runs as a CGI server behind Macintosh webservers only -- but that will change very soon and this page will be updated.<p>
+
+The set-up for running Frontier with WebSTAR, Quid Pro Quo, and other servers is similar. The set-up for WebSTAR is described below.<p>
+
+Open the Frontier folder, and make an alias of the UserLand Frontier application. Rename it frontier.acgi. Move the alias into the same folder as the WebSTAR application.
+Launch the WebSTAR Admin application. <p>
+
+Choose the Action command from the Configure menu. Add an action with the following:<p>
+
+<center>
+<table border=0 cellspacing=1 cellpadding=4 bgcolor="#000000">
+	<tr bgcolor="#FFFFFF">
+		<td><font face="verdana, geneva, arial" size=-1><b>Action Name</b></font></td>
+		<td><font face="verdana, geneva, arial" size=-1><b>Application</b></font></td>
+	</tr>
+	<tr bgcolor="#F5F5F5">
+		<td><font face="verdana, geneva, arial" size=-1>Frontier</font></td>
+		<td><font face="verdana, geneva, arial" size=-1>Frontier.acgi</font></td>
+	</tr>
+</table>
+</center><p>
+
+Choose the Suffix Mapping command from the Configure menu. Add a suffix mapping with the following:<p>
+
+<center>
+<table border=0 cellspacing=1 cellpadding=4 bgcolor="#000000">
+	<tr bgcolor="#FFFFFF">
+		<td><font face="verdana, geneva, arial" size=-1><b>Action</b></font></td>
+		<td><font face="verdana, geneva, arial" size=-1><b>Suffix</b></font></td>
+		<td><font face="verdana, geneva, arial" size=-1><b>Type</b></font></td>
+		<td><font face="verdana, geneva, arial" size=-1><b>Creator</b></font></td>
+		<td><font face="verdana, geneva, arial" size=-1><b>MIME Type</b></font></td>
+	</tr>
+	<tr bgcolor="#F5F5F5">
+		<td><font face="verdana, geneva, arial" size=-1>FRONTIER</font></td>
+		<td><font face="verdana, geneva, arial" size=-1>.fcgi</font></td>
+		<td><font face="verdana, geneva, arial" size=-1>*</font></td>
+		<td><font face="verdana, geneva, arial" size=-1>*</font></td>
+		<td><font face="verdana, geneva, arial" size=-1>text/html</font></td>
+	</tr>
+</table>
+</center><p>
+
+You can close the WebSTAR folder and quit from the WebSTAR Admin app.<p>
+
+<p>
+
+<p>
+
+<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$171"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

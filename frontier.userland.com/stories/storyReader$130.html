@@ -1,0 +1,250 @@
+<html>
+  <head><title>Details of changes in suites.toys</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Details of changes in suites.toys</h2>
+                    <p><p><b>Deleted toys.alphaChar -- call string.isAlpha instead</b>
+<p>string.isAlpha ('0')
+<p>&nbsp;&nbsp;&nbsp;&nbsp;false
+<p>string.isAlpha ('p')
+<p>&nbsp;&nbsp;&nbsp;&nbsp;true
+<p><b>Deleted toys.commentDelete -- call string.commentDelete instead</b>
+<p>Worked around a limit in string.commentDelete, it was limited to strings of 255 characters.
+<p>sizeof (string.commentDelete (string.filledString ("Oh the buzzing", 100) + "//of the bees"))
+<p>&nbsp;&nbsp;&nbsp;&nbsp;1400
+<p>The limit seems to be removed.
+<p><b>Deleted toys.copy2local -- replace calls with direct assignment</b>
+<p>An example:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;local (x)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;toys.copy2local (@workspace.test, @x)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dialog.alert (string (x))
+<p>Would now be coded as:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;local (x)
+<p>&nbsp;&nbsp;&nbsp;&nbsp;x = workspace.test
+<p>&nbsp;&nbsp;&nbsp;&nbsp;dialog.alert (string (x))
+<p><b>Deleted toys.editFileList -- it's used in FinderMenu on the Mac</b>
+<p>In the Mac release it should be in system.verbs.apps.FinderMenu.
+<p><b>Deleted toys.finderSetFileCreator -- it's used in FinderMenu on the Mac</b>
+<p>In the Mac release it should be in system.verbs.apps.FinderMenu.
+<p><b>Deleted toys.getParentTable -- call parentOf instead</b>
+<p>old code:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;adr = @system.verbs.builtins; dialog.alert (toys.getParentTable (adr))
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;true
+<p>new code:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;adr = @system.verbs.builtins; dialog.alert (parentOf (adr^))
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;true
+<p><b>Deleted toys.httpGetSource</b>
+<p>We need to decide where we want to concentrate high-level TCP functionality.
+<p>This script was simply calling into netevents.examples.httpGet.
+<p><b>Deleted toys.initWorkspace</b>
+<p>It was clearly a one-time script.
+<p>Creates an initial workspace table.
+<p><b>Deleted toys.iowafrontier</b>
+<p>It's actually only needed by UserLand internally, it never should have been in the toys table.
+<p><b>Deleted toys.isNumeric -- call string.isNumeric instead</b>
+<p><b>Deleted toys.iso8859filter -- call string.iso8859encode instead</b>
+<p>Check the implementation to make sure it makes sense on Windows.
+<p><b>Deleted toys.listselectedscripts -- it's Mac-specific</b>
+<p>It's FinderMenu functionality.
+<p><b>Deleted toys.mailForDave -- it was just sample code</b>
+<p><b>Deleted toys.newObject -- call new instead</b>
+<p>old code:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;toys.newObject (outlineType, @scratchpad.xxx)
+<p>new code
+<p>&nbsp;&nbsp;&nbsp;&nbsp;new (outlineType, @scratchpad.xxx))
+<p>The toy would respect preferences for font and size for each type.
+<p>The kernel verb does this in 5.0.
+<p><b>Deleted toys.parseArgs -- call string.parseHTTPargs instead</b>
+<p>dialog.alert (string.parseHTTPargs ("name=Mason+Hale&address=1801+Winsted"))
+<p><b>Deleted toys.puncChar -- call string.isPunctuation instead</b>
+<p><b>Deleted toys.readme</b>
+<p>Here's what it said:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;These are extensions to Frontier, added by Dave Winer, in 1995 and 1996. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;They should prove generally useful in a lot of different scripting situations. 
+<p>&nbsp;&nbsp;&nbsp;&nbsp;But they aren't documented or supported as part of the built-in set of Frontier verbs.
+<p><b>Deleted toys.runCard -- it was very limited old way of launching a MacBird card</b>
+<p><b>Deleted toys.stringNthField -- call string.nthField instead</b>
+<p>This was working around a limit in an earlier version of the kerne.
+<p><b>Deleted toys.ucmds -- a table containing code that's now in the kernel</b>
+<p><b>Deleted toys.uniqueTableName -- call table.uniqueName instead</b>
+<p>It seems to have only been called by an obsolete CGI script, user.websites.faq.addcgi.
+<p><b>Deleted toys.urlDecode -- call string.urlDecode instead</b>
+<p><b>Deleted toys.urlEncode -- call string.urlEncode instead</b>
+<p><b>Moved toys.emptyFolder -- moves to file.emptyFolder</b>
+<p>It deletes all the files and sub-folders in a folder, but leaves the folder where it is.
+<p><b>Moved toys.cleanForExport -- moves to html.cleanForExport</b>
+<p>Prepares text to leave the Mac environment.
+<p>It's conditional on sys.os () == "MacOS".
+<p>Converts elipses to ..., for example.
+<p>It's an HTML function, it generates HTML codes in some cases.
+<p><b>Moved toys.cleanMailAddress -- moves to string.cleanMailAddress</b>
+<p><b>Moved toys.dropNonAlphas -- moves to string.dropNonAlphas</b>
+<p><b>Moved toys.getCursorAddress -- moves to table.getCursorAddress</b>
+<p><b>Moved toys.getFileURL -- moves to string.getFileURL</b>
+<p>Turns a file:/// path into a file system path.
+<p>Upgraded to make it cross platform (sort of).
+<p>Not sure how a file URL represents drive letters.
+<p><b>Moved toys.getGifHeightWidth -- moves to html.getGifHeightWidth</b>
+<p><b>Moved toys.getNextMonth -- moves to string.getNextMonth</b>
+<p>Debated whether to put it in system.verbs.builtins.date or .string.
+<p>Went with .string so it wouldn't be confused with date.nextMonth, which does something different.
+<p><b>Moved toys.getPrefsSubfolder -- moves to file.getPrefsSubfolder</b>
+<p>Also cased it on operating system.
+<p>For Windows, I created a Preferences folder in the same folder as Frontier.root, if it doesn't exist.
+<p>Can't do it in the same folder as the Frontier app because frontier.getProgramPath isn't working.
+<p>Not sure of Windows culture on this, feedback is welcome.
+<p><b>Moved toys.getWebsitesFolder to html.getWebsitesFolder</b>
+<p>Create a Websites folder in the same folder as Frontier.root.
+<p><b>Moved toys.innerCaseName -- moves to string.innerCaseName</b>
+<p><b>Moved toys.listToOutline -- moves to op.listToOutline</b>
+<p>Also tested it. 
+<p><b>Moved toys.newTextObject -- moves to wp.newTextObject</b>
+<p><b>Moved toys.opFindNext -- moves to op.findNext</b>
+<p><b>Moved toys.outlineToList -- moves to op.outlineToList</b>
+<p><b>Moved toys.padWithZeros -- moves to string.padWithZeros</b>
+<p><b>Moved toys.popStringSuffix -- moves to string.popSuffix</b>
+<p><b>Moved toys.readFileIntoTextObject -- moves to wp.readFileIntoTextObject</b>
+<p><b>Moved toys.readWholeFile -- moves to file.readWholeFile</b>
+<p><b>Moved toys.resolveFolder -- moves to file.resolveAlias</b>
+<p><b>Moved toys.scriptToOutline -- moves to script.scriptToOutline</b>
+<p><b>Moved toys.sureFilePath -- moves to file.sureFilePath</b>
+<p><b>Moved toys.tableContains -- moves to table.tableContains</b>
+<p><b>Moved toys.threadCall -- moves to thread.easyCall</b>
+<p><b>Moved toys.touchPath -- moves to file.touchPath</b>
+<p><b>Moved toys.urlSplit -- moves to string.urlSplit</b>
+<p><b>Moved toys.writeWholeFile -- moves to file.writeWholeFile</b><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$130"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

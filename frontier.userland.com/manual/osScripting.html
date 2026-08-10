@@ -1,0 +1,442 @@
+<html>
+  <head><title>Scripting the Operating System</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="environment.html" title="The Frontier Environment">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">User's Guide</a></font></td></tr></table></p>
+                    <h2>Scripting the Operating System</h2>
+                    <p>This chapter discusses one of the most powerful aspects of Frontier: its ability to manipulate files, folders, and other system-level objects.<p>
+
+<b>The Verb Set</b><p>
+
+UserTalk includes a full complement of verbs to deal with your operating system. These verbs can be divided into the following categories: <p>
+
+<ul>
+<li>file verbs 
+<li>launch verbs 
+<li>system verbs
+<li>speaker verbs
+<li>Finder verbs (Mac-only)
+</ul><p>
+
+We'll look briefly at each of these verb types in the following sections. Details on each verb can be found in <a href="http://docserver.userland.com/">DocServer</a>.<p>
+
+<b>File Verbs</b><p>
+
+There are 67 cross-platform <a href="http://www.scripting.com/docserver/file/">file</a> verbs. They enable you to: <p>
+
+<ul>
+<li>copy, delete, move, rename, and create files and folders 
+<li>find out if files and folders exist, when and by what application they were created, what version they are, when they were last modified, and how big they are 
+<li>change file creator and type 
+<li>compare two files 
+<li>count the lines in a file 
+<li>find text in a file's contents 
+<li>display standard Macintosh file dialog boxes 
+<li>find out how many bytes, files, or folders are in a folder 
+<li>read and write text files 
+<li>find out how many volumes are on-line, how big they are, how much information is stored on them, how much free space they have, and whether they are ejectable 
+<li>break a full file path name into file, folder, and volume information 
+<li>lock and unlock files and folders and find out if they are locked 
+<li>create alias files, find out if a file is an alias, and follow aliases to their parents 
+<li>copy a file to the System Folder 
+</ul><p>
+
+These are just some of the dozens of functions you can perform on files, folders, and volumes with the file verbs.<p>
+
+<b>Launch Verbs</b><p>
+
+With the <a href="http://www.scripting.com/docserver/launch/">launch</a> verbs, you can launch applications and have applications open a document.<p>
+
+On the Macintosh, you can also launch any object that appears in the Apple menu, any Control Panel, any application, or any code resource (such as an FKEY).<p>
+
+<b>System Verbs</b><p>
+
+<a href="http://www.scripting.com/docserver/sys/">System</a> verbs deal for the most part with applications that are running. You can use Frontier verbs to: <p>
+
+<ul>
+<li>find out if an application is running 
+<li>find out how many applications are now running 
+<li>retrieve the ID of any running application 
+<li>find out which application is frontmost 
+<li>move a particular application to the front 
+</ul><p>
+
+Many of these features are also available in the verbs that are specific to an application, e.g. uBASE.bringToFront instead of the more generic sys.bringAppToFront.<p>
+
+<b>Speaker Verbs</b><p>
+
+You can set up sound parameters and activate the system's speaker with the Frontier <a href="http://www.scripting.com/docserver/speaker/">speaker</a> verbs.<p>
+
+<b>Finder Verbs</b><p>
+
+The Finder is an application that comes with your Macintosh. (You'd be surprised how many people don't know that!) <a href="http://www.scripting.com/docserver/finder/">Finder</a> verbs can: <p>
+
+<ul>
+<li>change the way files and folders are viewed 
+<li>open, close, grow, zoom, and move windows in the Finder 
+<li>duplicate, move, drag, open, print, put away, and make aliases of files 
+<li>restart or shut down the system 
+<li>move Finder to the front of your application 
+<li>show the Clipboard
+</ul><p>
+
+All of these features work in System 7 or greater, the "Scriptable Finder" is not required. Frontier supports many additional features if you have the Scriptable Finder (bundled with System 7.5, available for earlier releases). Verbs that work with the original System 7 Finder are in the "FinderClassic" table. The new Finder table contains the original verbs plus about 20 new ones.<p>
+
+<b>Using system oriented verbs in a script</b><p>
+
+We have two examples, a Windows and a Macintosh example.<p>
+
+The <a href="osScripting.html#winexample">Windows example</a> adds Internet Shortcuts to your Microsoft Internet Explorer's Favorites list. The <a href="osScripting.html#macexample">Macintosh example</a> adds aliases of files to your Apple Menu Items folder.<p>
+
+<b><a name="winexample">Windows example</a></b><p>
+
+One of the useful features of Microsoft Internet Explorer and the web/desktop integration is a menu in your Start Menu that lists your web Favorites. The list of Favorites in your Start Menu is the same list of Favorites in Internet Explorer.<p>
+
+This list of Favorites is stored in a folder on your hard drive. Each favorite is a separate file, an Internet Shortcut file.<p>
+
+The format for Internet Shortcut files is very simple and Frontier can make those files easily. With Frontier's file and string verbs you can create new favorites from within Frontier. The example here could be the basis for a favorites management system, written entirely with Frontier scripts.<p>
+
+<b>Creating an Internet Shortcut file</b><p>
+
+You can create an Internet Shortcut and write it to disk with a one-line script:<p>
+
+<pre>
+file.writeWholeFile ("C:\\Scripting News.url",\
+   "[InternetShortcut]\r\nURL=http://www.scripting.com/\r\n")
+</pre><p>
+
+The above script creates a file called "Scripting News.url" at the top level of your C drive. If you double-click on the file, Internet Explorer opens and loads the Scripting News page at http://www.scripting.com/.<p>
+
+But that script's not generally useful as-is. We want a script that creates a shortcut for any page with any URL.<p>
+
+Note the use of the <a href="http://www.scripting.com/docserver/file/writeWholeFile.html">file.writeWholeFile</a> verb. This verb has two required parameters. The first parameter is the path on disk where the file should be stored. The second parameter is the content of the file. If you work often with files in Frontier, you'll use this verb frequently.<p>
+
+<b>Any page name, any URL</b><p>
+
+We can make this script a little more useful by making it more general.<p>
+
+<pre>
+on newFavorite (pageName, url)
+   local (f = "C:\\" + pageName + ".url")
+   local (s = "[InternetShorcut]\r\nURL=" + url + "\r\n")
+   file.writeWholeFile (f, s)
+</pre><p>
+
+This script takes two parameters: the name of the page and the URL. It then creates the Internet Shortcut and stores it at the top level of your C drive. The name of the file is the same as the page name, but with a .url extension.<p>
+
+You can't run the above script as-is unless you add a line below it. For example:<p>
+
+<pre>
+on newFavorite (pageName, url)
+   local (f = "C:\\" + pageName + ".url")
+   local (s = "[InternetShorcut]\r\nURL=" + url + "\r\n")
+   file.writeWholeFile (f, s)
+newFavorite ("Frontier 5", "http://www.scripting.com/frontier5/")
+</pre><p>
+
+You could call this script from any other script to create a favorite file.<p>
+
+So now we can create a favorite file for any page with any name and any URL. But...<p>
+
+<b>Where is the Favorites folder?</b><p>
+
+A little exploration tells us that the Favorites folder is one of two places.<p>
+
+On Windows 95 systems, the Favorites folder is on the same level as the System folder. In practice, that usually means it's at C:\Windows\Favorites\.<p>
+
+On Windows NT systems, the Favorites folder is at the same level as the current user's Start menu. This will usually be at a path like: C:\Winnt\Profiles\Administrator\Favorites\.<p>
+
+Here's a script that finds the Favorites folder, no matter which operating system you're using:<p>
+
+<pre>
+on getFavoritesFolder ()
+   local (favoritesFolder)
+   if not defined (user.prefs.dialogs.favoritesFolder)
+      user.prefs.dialogs.favoritesFolder = ""
+   favoritesFolder = user.prefs.dialogs.favoritesFolder
+   if not (file.exists (favoritesFolder))
+      case sys.os ()
+         "WinNT"
+            favoritesFolder = file.getSpecialFolderPath ("", "StartMenu", false)
+         "Win95"
+            favoritesFolder = file.getSpecialFolderPath ("", "System", false)
+      favoritesFolder = file.folderFromPath (favoritesFolder)
+      favoritesFolder = favoritesFolder + "Favorites\\"
+   if not (file.exists (favoritesFolder))
+      if not (file.getFolderDialog ("Where is your Favorites Folder?",\
+         @user.prefs.dialogs.favoritesFolder))
+         return (false)
+   return (user.prefs.dialogs.favoritesFolder)
+dialog.notify (getFavoritesFolder ())
+</pre><p>
+
+The first thing the script does is set up a cell in the Object Database to store the location of the Favorites folder. We've decided to store the location in the user.prefs.dialogs table, in the favoritesFolder cell.<p>
+
+The first time this script is called, that cell doesn't exist, so the script creates it empty.<p>
+
+The script then sets the local variable favoritesFolder equal to the contents of that cell. This script wouldn't have to use a local variable at all, but we do it in this case to save a little typing.<p>
+
+If the favoritesFolder variable doesn't contain a path to the Favorites folder, the script tries to calculate the location of the Favorites folder. It makes its best guess. If it's Windows NT the script looks one place, if Windows 95 another. That's what the case statement is for.<p>
+
+The <a href="http://www.scripting.com/docserver/file/getSpecialFolderPath.html">file.getSpecialFolderPath</a> verb gets the path to certain special folders. For instance, to find the path to the Start Menu, a script calls file.getSpecialFolderPath ("", "StartMenu", false). The first parameter, "", can be empty to specify the default, system volume. The second parameter is the name of the special folder. The third parameter specifies whether or not to create the folder if it doesn't exist. (You pretty much always make that third parameter false -- these special folders almost always exist, as they're maintained by the operating system.)<p>
+
+The <a href="http://www.scripting.com/docserver/file/folderFromPath.html">file.folderFromPath</a> verb pops off one level of a path. <p>
+
+Then the script adds the name of the Favorites folder (which is "Favorites", usually) to the path.<p>
+
+The script checks again to see if its calculated path points to a real folder. It might not have found the Favorites folder -- this might be a non-English system, or the user may have moved their Favorites folder to a non-standard location. If the script hasn't found the Favorites folder, the script asks the user to show where the Favorites folder is, via the Frontier verb <a href="http://www.scripting.com/docserver/file/getFolderDialog.html">file.getFolderDialog</a>.<p>
+
+The file.getFolderDialog verb presents s dialog box that's a standard tree view of the folder hierarchy. The user selects a folder and clicks OK. The script then stores the location of the Favorites folder -- so that next time it won't have to ask the user where his or her Favorites folder is, it will remember.<p>
+
+The last thing the script does is return the path to the Favorites folder.<p>
+
+The line that starts with <a href="http://www.scripting.com/docserver/dialog/notify.html">dialog.notify</a> at the end of the script is for debugging, so you can run the script by clicking the Run button and get immediate feedback that it worked correctly.<p>
+
+<b>The finished script</b><p>
+
+To remember what the original goal was: we wanted a script that, given two parameters -- a page name and a URL -- creates a new entry in the Favorites Menu.<p>
+
+There are numerous different ways to assemble the above elements into a finished script. One sensible way would have to been to create several separate scripts in your Workspace table: a getFavoritesFolder script, a writeShortcut script, and a newFavorite script which called the first two. Such "factoring promotes the re-use of scripts, and is considered a very good thing. Re-use is part of the Frontier philosophy.<p>
+
+But for the sake of example, let's put all the code together into one big script. You could put the script in your Workspace table, at workspace.newFavorite. Here's the listing for the final version of the script:<p>
+
+<pre>
+on newFavorite (pageName="", URL="")
+   local (f)
+   on getFavoritesFolder () //return the path to the Favorites folder
+      local (favoritesFolder)
+      if not defined (user.prefs.dialogs.favoritesFolder)
+         user.prefs.dialogs.favoritesFolder = ""
+      favoritesFolder = user.prefs.dialogs.favoritesFolder
+      if not (file.exists (favoritesFolder))
+         case sys.os ()
+            "WinNT"
+               favoritesFolder = file.getSpecialFolderPath ("", "StartMenu", false)
+            "Win95"
+               favoritesFolder = file.getSpecialFolderPath ("", "System", false)
+            favoritesFolder = file.folderFromPath (favoritesFolder)
+            favoritesFolder = favoritesFolder + "Favorites\\"
+      if not (file.exists (favoritesFolder))
+         if not (file.getFolderDialog ("Where is your Favorites Folder?",\
+            @user.prefs.dialogs.favoritesFolder))
+            return (false)
+      return (user.prefs.dialogs.favoritesFolder)
+   on writeShortcut (path, loc) //write an Internet Shortcut to disk
+      local (s)
+      s = "[InternetShortcut]\r\nURL=" + loc + "\r\n"
+      file.writeWholeFile (path, s)&#125;
+   if pageName == ""
+      if not (dialog.ask ("Name of Page?", @pageName))
+         return (false)
+   if URL == ""
+      if not (pageName contains " ")
+         URL = "http://www." + pageName + ".com/"&#125;
+      if not (dialog.ask ("URL:", @URL))
+         return (false)
+   f = getFavoritesFolder () + pageName + ".url"
+   writeShortcut (f, URL)
+   return (true)
+newFavorite ()
+</pre><p>
+
+This is a pretty useful script. Whenever you want to add an item to your Favorites menu from within Frontier, your script can call this script. Or you could attach this script to a menu item.<p>
+
+Here's a simple example of you might add several Favorites to a Favorites menu.<p>
+
+<pre>
+workspace.newFavorite ("Scripting News", "http://www.scripting.com/")
+workspace.newFavorite ("Frontier 5", "http://www.scripting.com/frontier5/")
+workspace.newFavorite ("Fat Pages", "http://www.scripting.com/fatpages/")
+workspace.newFavorite ("Baseball News", "http://www.cnnsi.com/baseball/")
+</pre><p>
+
+<b><a name="macexample">Macintosh example</a></b><p>
+
+One of the handiest things in Macintosh System 7 is the idea of an alias file. An alias file is a small file whose sole purpose is to point to another file. Any kind of Macintosh file -- application, document, even Control Panel -- can have one or more alias files. You can put an alias anywhere on the system and it will be able to find the original file.<p>
+
+Many people keep aliases of frequently used files in the Apple Menu Items folder in the System Folder so that they appear as items in the Apple menu. Carrying out this process has a surprising number of steps: <p>
+
+<ol>
+<li>Find the file you wish to alias, often digging through one or more folders in the Finder 
+<li>Choose "Make Alias" from the File menu 
+<li>Open the System Folder 
+<li>Locate and selecting the Apple Menu Items folder 
+<li>Drag the alias file into the Apple Menu Items folder 
+<li>Generally, rename the file 
+</ol><p>
+
+The Frontier verb file.newAlias carries out these same tasks with one command. You simply tell the verb what file you wish to create an alias for and the name of the alias file, including the path name to the Apple Menu Items folder, and it takes care of the rest. Here's a typical use of this verb:<p>
+
+<pre>
+file.newAlias ("Disk:Apps:Hot App",\
+   "Disk:System Folder:Apple Menu Items:Hot App")
+</pre><p>
+
+Pretty simple, right?<p>
+
+The problem, of course, is that this one-line script isn't very useful if you want to move another new alias file to the Apple menu. You'd have to re-type the full path and file names (or at least substantial parts of them) each time you wanted to do this task. Let's create a slightly more flexible version of this script.<p>
+
+Our script will ask the user to select a file. It will then ask for the name the alias should have in the Apple menu. Finally, it will create and copy the alias using the file.newAlias verb.<p>
+
+First, we need a line that will allow the user to select the file to alias. Check out the DocServer page for <a href="http://www.scripting.com/docserver/file/">file verbs</a>. Looking through the list, you should see a verb called file.getFileDialog. It sounds like the right one. It takes three arguments: a prompt with which to guide the user, the address of the Object Database cell or local variable in which the user's answer is to be stored, and the type of file to be shown (using zero to indicate that any type is acceptable).<p>
+
+Here is a line of Frontier code which will enable the user to pick a file of any type and put its full path name into a variable called f1 (which should first be declared as a local):<p>
+
+<pre>
+file.getFileDialog ("File to create alias for?", @f1, 0)
+</pre><p>
+
+Next, we need a line that asks the user for the name of the file to create in the Apple Menu Items folder. We can use dialog.ask for this purpose (after creating a local variable "f2" to hold the new name):<p>
+
+<pre>
+dialog.ask("Save in Apple Menu under what name?", @f2)
+</pre><p>
+
+Other than an escape valve for the user to cancel this operation, we are now ready to enter the code. Here is the full listing of the storeNewAlias script:<p>
+
+<center>
+<img alt="" height="196" width="379" src="../frontierImages/alias.gif">
+</center><p>
+
+In good Frontier style, we use the "on" keyword to define the script header. (To run or debug the script from the same window, add a "storeNewAlias ()" line at the end of the script as a "summit.") We declare two local variables, initializing them both in this case to empty strings. Next, we prompt the user for the file. Clicking the "Cancel" button in this dialog returns false, resulting in the script being exited and returning false to the calling script.<p>
+
+The verb file.fileFromPath extracts only the file name from the full path of the file chosen by the user; the result is used as the default response to the next dialog. Again, if the user clicks "Cancel," the script terminates and returns false to the calling script.<p>
+
+Finally, we use file.newAlias to create the alias of the file whose full path name is stored in f1 and store it in the right place on the system drive. Notice the use of the Frontier verb <a href="http://www.scripting.com/docserver/file/getSystemFolderPath.html">file.getSystemFolderPath</a>, which returns the path to the System Folder on the startup volume. This makes the script generic to all users' systems (including internationally).<p>
+
+When we're done, we beep the speaker and let the user know we've finished. Then we return true so the calling script will know all went well.<p>
+
+If creating aliases for the Apple Menu is something you do a lot, you might want to connect this new script to a menu command.
+<p><a href="http://frontier.userland.com/discuss/msgReader$122"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="environment.html" title="The Frontier Environment">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">User's Guide</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, April 8, 2001 at 6:24:06 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

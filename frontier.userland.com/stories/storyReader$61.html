@@ -1,0 +1,273 @@
+<html>
+  <head><title>Managing Template Designers</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Managing Template Designers</h2>
+                    <p>Your template designers will need to know how to design templates for Frontier and where to put them.<p>
+
+<h4>Templates can be designed using any editor</h4><p>
+
+Your template designers can use any editing tool to create their templates. Visual editors are fine, so are text editors like BBEdit and Notepad.<p>
+
+Here's an <a href="http://frontier.userland.com/stories/images/csTemplate">example screen shot</a> showing a template being edited in GoLive CyberStudio. Another <a href="http://frontier.userland.com/stories/images/templateBBEdit">example screen shot</a> shows the same template being edited in BBEdit.<p>
+
+<h4>Rules for Frontier templates</h4><p>
+
+Templates for Frontier websites have a few things in common that your template designers should know.<p>
+
+<ul>
+<li>Body text<p>
+
+The &#123;bodytext} macro appears where the actual text of the page will go. The rest of the template is a wrapper for that text.<p>
+
+<li>Titles<p>
+
+The template designer doesn't know in advance the titles of pages. Instead, the {title} macro appears where the title should go.<p>
+
+<li>Links<p>
+
+Your template designers will probably want to include a navigation bar. The links there can be hard-coded absolute URLs, or they can be glossary entries. Glossary entries are titles of pages enclosed in double-quotes.<p>
+
+<li>Spacer gifs<p>
+
+Instead of typing out references for spacer gifs, the &#123;spacePixels (x)} macro, where x is the number of horiziontal pixels, can be used. To create vertical spaces, use this macro like this:<p>
+
+<pre>
+&#123;spacePixels (100, "vertical")}
+</pre><p>
+
+<li>Time-stamping templates<p>
+
+A common feature of web pages is to state the last time they were updated. Including in a template the &#123;clock.now ()} macro substitutes the build time of a page. As in:<p>
+
+<pre>
+This page was last built &#123;clock.now ()}.
+</pre><p>
+
+This becomes...
+<pre>
+This page was last built 8/9/2026; 2:07:09 AM
+</pre><p>
+
+<li>Creation dates<p>
+
+It's also common to state the date on which a page was created. That's a simple macro, too:<p>
+
+<pre>
+This page was created on &#123;timeCreated (adrObject)}.
+</pre><p>
+
+This becomes...<p>
+
+<pre>
+This page was created on 5/26/1999; 1:45:10 PM.
+</pre><p>
+
+<li>Page header<p>
+
+Different sysops have different preferences for how page header information is flowed into a page. The pageHeader macro and pageHeader attribute are common. You may need to tell your template designer to strip out the top part of the template, starting with the opening html tag and ending at the end of the body tag. Or you may not be automating page headers at all, in which case all that stays in the template.<p>
+
+<li>Image references<p>
+
+Images can be hard-coded references, or you can use the imageRef macro.<p>
+
+For instance, one of the graphics used in this site is called "csColoredHorse" -- it's the colored horse and cowboy at the upper left part of this page.<p>
+
+To get this graphic on the page, one types:<p>
+
+<pre>
+&#123;imageRef ("csColoredHorse")}
+</pre><p>
+
+The parameter to imageRef is the name of the graphic, minus any suffix. The resulting code looks like this:<p>
+
+<pre>
+&lt;img src="images/csColoredHorse.gif"
+height=55 width=56 alt="csColoredHorse picture"
+border=0>
+</pre><p>
+
+In a nutshell, the imageRef macro calculates a relative URL and the correct height and width for the graphic.<p>
+
+Here's what it creates on the page...<p>
+
+<img alt="" height="55" width="56" src="http://209.181.141.42/userLand/frontierImages/csColoredHorse.gif"> <p>
+
+</ul><p>
+
+While your template designers don't need more than the above rules to start creating effective Frontier templates, of all the members of your team they would benefit the most from learning Frontier. This isn't a requirement but a suggestion. Your writers and graphic artists don't necessarily need to learn Frontier, but if your template designers will take the plunge, your websites will benefit.<p>
+
+<h4>Signing Templates</h4><p>
+
+You will have to create user accounts in Frontier for your template designers. Every template is checked to see if it comes from a valid ContentServer user before it's imported.<p>
+
+Your template designers need to include their username and password in their templates. This information is enclosed in an html comment, like this:<p>
+
+<pre>
+&lt;!-- #name "Alex Rodriguez" -->
+&lt;!-- #password "xxxyyyzzz" -->
+</pre><p>
+
+This information is stripped out of the template before it's stored in the object database.<p>
+
+If the information is not present or doesn't match an existing user, the template will not be imported.<p>
+
+<h4>Where to put templates</h4><p>
+
+Templates go in the Templates folder inside the ContentServer folder. The main level of the Templates folder matches up to your websites table. You will probably want to create sub-folders that match up to the different sites in your websites table.<p>
+
+If you've got three sites -- websites.myCompany, websites.myProduct, and websites.funAndGames -- then you'd create three subfolders in the Templates folder, as in:<p>
+
+<pre>
+ContentServer/Templates/myCompany/
+ContentServer/Templates/myProduct/
+ContentServer/Templates/funAndGames/
+</pre><p>
+
+For added security, templates cannot be published via email, they must come in through file-sharing or FTP. (It is presumed that your template designers are closer to the system than your writers.)<p>
+
+<h4>Auto-rebuilding sites</h4><p>
+
+When a new template is imported, you can have its site rebuilt automatically.<p>
+
+Put the #autoRebuild directive in your website's table, as in:<p>
+
+<pre>
+#autoRebuild true
+</pre><p>
+
+If the autoRebuild is not present or is false, the site won't be automatically re-built when a template is imported.
+<p><a href="http://frontier.userland.com/discuss/msgReader$61"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

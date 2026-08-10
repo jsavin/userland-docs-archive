@@ -1,0 +1,268 @@
+<html>
+  <head><title>Life Of A MainResponder Request</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="httpHeadRequestSupport.html" title="mainResponder HEAD request support">Prev</a> | <a href="mainResponderResources.html" title="mainResponder Resources">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponder</a></font></td></tr></table></p>
+                    <h2>Life Of A MainResponder Request</h2>
+                    <p>
+<h3>Setting Up Shop</h3><p>
+
+When Frontier is launched, system.startup.startupScript gets run automatically.<p>
+
+system.startup.startupScript (usually) calls inetd.start.<p>
+
+inetd.start loops over all daemons in the user.inetd.config table and calls inetd.startOne for all those that have user.inetd.config.[name of daemon].startup set to true. If you want to use Frontier's built-in web server, this is usally the case for the HTTP daemon whose configuration info is stored at user.inetd.config.http.<p>
+
+inetd.startOne creates a tcp listener on the specified port. If Frontier is the only web server running on your machine, this will be port number 80. If more than one web server is running on your machine, you will have to assign each a unique port number. When inetd.startOne creates the listener by calling tcp.listenStream, it passes inetd.supervisor's address to the Frontier kernel so that it will be called to handle any connections that will be made to that port. inetd.startOne also creates a new subtable in user.inetd.listens whose name is the port number. In that table it stores the reference to the listener obtained from the tcp.listenStream call and the address to the daemon's config info table (i.e. user.inetd.config.http in the case of the built-in web server).<p>
+
+Now Frontier's web server is ready to receive and handle incoming connections.<p>
+
+If you don't want to have Frontier's web server launched automatically during the startup process, you should set user.inetd.config.http.startup to false. You can still enable it manually from the Web Server submenu of Frontier's Web menu later. All this menu item does is call inetd.startOne for the HTTP daemon - with the same effects as described above.<p>
+
+<h3>Getting There...</h3><p>
+
+So now that Frontier's web server is ready, what happens if a web browser opens a connection to the http port we are listening on?<p>
+
+<b>inetd.supervisor</b><p>
+
+As mentioned above, the kernel invokes inetd.supervisor in a new thread if a connection to any port with active listeners is opened. The script receives two parameters from the kernel, named stream and refcon.<p>
+
+The stream parameter is a unique identifier for the connection which can be passed to the tcp verbs as a reference for reading from or writing to the stream associated with the connection.<p>
+
+By convention, the refcon parameter is equal to the port number that the new connection was opened to. Inetd.supervisor uses this information to locate the daemon which is meant to handle incoming connections for that specific port by looking it up in the user.inetd.listens table - in our case this will be the webserver.server script, as specified in the user.inetd.config.http table.<p>
+
+inetd.supervisor creates a local table named paramTable to hold various bits of information relevant to handling the incoming http request. All communication between the various scripts involved happens via this table. Its function is similar to that of the page table in the website framework. Inetd.supervisor initializes the paramTable with the following fields:<p>
+
+<table align=center bgcolor="#ffffff" cellpadding=3 border=1>
+	<tr>
+		<td>client</td>
+		<td>IP address of the client who opened the connection to our port</td>
+		</tr>
+	<tr>
+		<td>inetdConfigTableAdr</td>
+		<td>@user.inetd.config.http</td>
+		</tr>
+	<tr>
+		<td>port</td>
+		<td>port number</td>
+		</tr>
+	<tr>
+		<td>ready</td>
+		<td>true</td>
+		</tr>
+	<tr>
+		<td>refcon</td>
+		<td>port number</td>
+		</tr>
+	<tr>
+		<td>request</td>
+		<td>empty string</td>
+		</tr>
+	<tr>
+		<td>stream</td>
+		<td>unique identifier for the connection</td>
+		</tr>
+	<tr>
+		<td>timeout</td>
+		<td>timeout</td>
+		</tr>
+	</table><p>
+
+When all required bits of information have been assembled in paramTable, inetd.supervisor finally calls the daemon, webserver.server in our case, and passes the address of paramTable as a parameter. Note that inetd.supervisor has not read any incoming data from the stream - that task is left for the daemon to handle. (Note: This depends on the user.inetd.config.[daemon].noWait setting.)<p>
+
+
+<b>webserver.server</b><p>
+
+Webserver.server reads data from the stream until it encounters the character sequence "\r\n\r\n" which signifies the end of the HTTP header (or until it times out). The HTTP request header is then parsed into the requestHeaders sub-table of the paramTable by calling webserver.util.parseHeaders.<p>
+
+Webserver.server checks the for the "Content-Length" header field. It's presence indicates that the header is followed by a body. Webserver.server reads the whole body.<p>
+
+Webserver.server checks for illegal requests and possibly returns an appropriate error page.<p>
+
+Webserver.server calls webserver.util.parseCookies to parse any cookie data contained in the requestHeaders.<p>
+
+If the requestHeaders contain a host field, the paramtable.host field is set accordingly. This is important for virtual domain hosting.<p>
+
+Now, webserver.server calls webserver.dispatch, passing the address of paramTable as a parameter.<p>
+
+[List of entries added to paramTable by webserver.server]<p>
+
+<b>webserver.dispatch</b><p>
+
+First, webserver.dispatch walks the user.webserver.preFilters table and calls any script it finds with the address of the paramTable as a parameter. This allows you to add scripts to modify the paramTable before the request is actually handled. By default, the user.webserver.preFilters table contains a script, which stores a copy of the paramTable in a subtable of system.temp.webserver if debugging is turned on.<p>
+
+Next, webserver.dispatch walks the user.webserver.responders table to find out which of the installed and enabled responders is going to handle this request. Every responders is associated with a condition which can be a string containing UserTalk or a script. Webserver.dispatch will use the first enabled responder whose condition evaluates to true. If all conditions evaluate to false, the default responder determined by user.webserver.prefs.defaultResponder will handle the request (if it's enabled!?).<p>
+
+Webserver.dispatch fills in the responder and responderTableAdr cells of the paramTable and initializes the code and responseBody fields to sensible default values (200 and "" respectively).<p>
+
+Webserver.dispatch compares the method specified in the HTTP header (GET, POST, PUT) to the methods the responder is able to handle. Then it calls the appropriate method script and, again, passes the address of the paramTable as a parameter.<p>
+
+Unless we are dealing with XML-RPC requests which are handled by the builtins.betty framework, the request will usually end up being handled by the user.webserver.responders.default responder.<p>
+
+[List of entries added to paramTable by webserver.dispatch]<p>
+
+<b>user.webserver.responders.default.methods.any</b><p>
+
+user.webserver.responders.default.methods.any is a one-liner which calls mainResponder.respond, passing the address of the paramTable as a parameter.<p>
+
+<h3>Reaching Nirvana</h3><p>
+
+Now we are in Frontier6-Land!<p>
+
+[Lots of stuff to be filled in here]<p>
+
+<h3>And Back Again...</h3><p>
+
+<b>user.webserver.responders.default.methods.any</b><p>
+
+All this one-liner does is return the result of the mainResponder.respond call to the caller.<p>
+
+<b>webserver.dispatch</b><p>
+
+webserver.dispatch expects the responder's method script to return true (unless we are calling the old cgi framework which will return the data to be returned to the peer) and set the responseBody and possibly the responseHeader fields of the paramTable to appropriate values.<p>
+
+webserver.dispatch then walks the user.webserver.postFilters table and calls any script it finds with the address of the paramTable as a parameter. (See explanation for user.webserver.preFilters above.)<p>
+
+Finally, webserver.dispatch calls webserver.util.buildRespone so that a complete HTTP response can be built from the data in paramTable and returns that response to the caller.<p>
+
+<b>webserver.server</b><p>
+
+webserver.dispatch is expected to return a string which  is in turn returned to inetd.supervisor after possibly updating a few stats maintained in the user.webserver.stats table. (Note: This depends on the user.webserver.prefs.flStats setting.)<p>
+
+<b>inetd.supervisor</b><p>
+
+If the daemon returned a string with length greater nil, inetd.supervisor will return this string to the peer by writing it to the stream. When all data has been sent, the stream is closed and inetd.supervisor returns, which effectively means termination of the thread.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$218"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="httpHeadRequestSupport.html" title="mainResponder HEAD request support">Prev</a> | <a href="mainResponderResources.html" title="mainResponder Resources">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponder</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

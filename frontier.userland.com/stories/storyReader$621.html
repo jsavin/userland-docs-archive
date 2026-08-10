@@ -1,0 +1,169 @@
+<html>
+  <head><title>Troubleshooting</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Troubleshooting</h2>
+                    <p><p><b>Overview</b>
+<p>If you're having trouble with mainResponder, this is the first place to look.
+<p>Since originally releasing the software to testers at the end of 1998, we've gained lots of real-world experience: we've learned what are the common problems and how to fix them.
+<p><b>Be sure your web server is turned on</b>
+<p>From Frontier's Web menu, look in the Web Server sub-menu, if the first command is called Stop then your web server is running. From a script you can tell if the web server is running by calling inetd.isDaemonRunning (@user.inetd.config.http).
+<p>If you're running Frontier behind an external server such as IIS or WebSTAR, then make sure Frontier's internal web server is turned off, instead. The first command in the Web Server sub-menu should be called Start.
+<p>If you're running Frontier as a web server and also running another web server on the same machine, make sure they're set to listen on different ports. Specifially, only one web server at a time can listen on port 80 (or any port number).
+<p><b>Look in user.prefs</b>
+<p>The one that trips up most installations is user.prefs.mailHost. If you've never run a script that sends email thru tcp.sendMail you probably have never set this value. mainResponder sends email as part of its mail loop for registering members. To get this to work set user.prefs.mailHost the the domain name of the SMTP server you use to send email.
+<p>user.prefs.mailAddress and user.prefs.name are used in macros in many default web pages. You might want to check these values and see if they make sense. 
+<p><b>Logging settings</b>
+<p>Look in user.log.prefs. We recommend that servers only log into guest databases, not to outlines or text files. Logging to guest databases is 7-by-24, if you log to outlines you'll eventually run out of memory and your server will bog down. If you log to a text file you'll just have to parse the text file if you ever want to write scripts to operate on the data they accumulate.
+<p>Specifically: user.scheduler.prefs.keepLog should be false, and user.scheduler.prefs.logInGuestDatabase should be true.
+<p>Similarly, user.log.prefs.flLogToOutline and flLogToTextFile should be false, while flLogToGuestDatabase should be true.
+<p><b>Restart Frontier</b>
+<p>Make sure, after installing mainResponder, that you re-start Frontier.
+<p><b>config.mainResponder.urls</b>
+<p>We initialize the strings in this table so they'll work when you're testing the server out on the same machine. When you want to access the server from a remote location, you'll have to edit all the URLs in this table so instead of pointing thru localhost they use your domain name. We could have initialized them with your domain name, thanks to tcp.dns.getMyDomainName, but then, we found, cookies don't work reliably, at least with some web browsers. (I was using MSIE 5.0b2/Win.)
+<p>On some browsers on some operating systems, localhost has no special meaning -- particularly with Macintosh Netscape. In that case, the loopback address of 127.0.0.1 may work work better than localhost.
+<p><b>File type and creator codes</b>
+<p>If you copy a guest database from a PC to a Mac, you may need to set the Mac type and creator codes for the files. The creator should be 'LAND' (Frontier's code) and the type should be 'TABL'.
+<p>Here's a short example script for changing the type and creator of a guest database. Just change the path to match the path to the file whose codes you want to set.
+<p><pre>file.setType ("HD:Frontier:Guest Databases:www:mySite.root", 'TABL')<br>file.setCreator ("HD:Frontier:Guest Databases:www:mySite.root", 'LAND')</pre>
+<p><b>Turn log viewing off</b>
+<p>If a log window pops up once a minute, you've set your view log preference to true. Set user.log.prefs.flViewLog to false.
+<p><b>Broken images</b>
+<p>For mainResponder-based websites, imageRef should not generate file extensions such as .gif or .jpg. To turn off image file extensions, set the directive #imageExtensions to false.
+<p><b>Questions?</b>
+<p>If you have questions, post them as a sub-message to the original <a href="http://discuss.userland.com/msgReader$1729">Troubleshooting Nirvana</a> page, and we'll try to incorporate answers in this page (and in a reply to your message).<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$621"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, June 22, 1999 at 12:56:39 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

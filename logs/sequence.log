@@ -1,0 +1,14 @@
+FRONTIER DONE 09:37:06Z  68M
+=== docserver.userland.com -> /Users/jake/dev/archives/userland-docs-archive/docserver.userland.com (log: /Users/jake/dev/archives/userland-docs-archive/logs/docserver.log) ===
+started: 2026-08-09T09:37:07Z
+finished: 2026-08-09T10:34:30Z (wget exit 4)
+size:  44M  html files: 2422
+
+DOCSERVER DONE 10:34:30Z  44M
+=== manila.userland.com -> /Users/jake/dev/archives/userland-docs-archive/manila.userland.com (log: /Users/jake/dev/archives/userland-docs-archive/logs/manila.log) ===
+started: 2026-08-09T10:34:30Z
+finished: 2026-08-09T10:36:44Z (wget exit 8)
+size: 2.0M  html files: 67
+
+MANILA DONE 10:36:44Z 2.0M
+ALL SITES COMPLETE

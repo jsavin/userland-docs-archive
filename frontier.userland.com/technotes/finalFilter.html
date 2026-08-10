@@ -1,0 +1,227 @@
+<html>
+  <head><title>Advanced FinalFilter Techniques</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="briefHistory.html" title="A brief history of Frontier">Prev</a> | <a href="asynchXmlRpc.html" title="Asynchronous XML-RPC">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">technotes</a></font></td></tr></table></p>
+                    <h2>Advanced FinalFilter Techniques</h2>
+                    <p>(Note: this is an advanced topic. It's not necessary to know how to write filter scripts to build effective websites with Frontier. This article assumes that you are proficient in building websites and have written some Frontier scripts.)<p>
+
+Here's a scenario: you need to add a "class" attribute to each of your links in a certain section of each page. You've defined a class named "bigFont" that's defined in a <a href="../stories/storyReader$103.html">style sheet</a>.<p>
+
+A "plain" link looks like this:<p>
+
+<pre>
+&lt;a href="http://www.scripting.com/"&gt;Scripting News&lt;/a&gt;
+</pre><p>
+
+But you need your links to look like this:<p>
+
+<pre>
+&lt;a class="bigFont" href="http://www.scripting.com/"&gt;Scripting News&lt;/a&gt;
+</pre><p>
+
+<b>Enter finalFilter</b><p>
+
+Look in the #filters table of your website. You'll probably see a script called finalFilter. That script is the last filter called before your page is finally written to disk (or uploaded via ftp, etc.). The finalFilter script is your chance to modify the rendered page.<p>
+
+A plain finalFilter script looks like this:<p>
+
+<pre>
+on finalFilter (adrPageTable)
+	return (true)
+</pre><p>
+
+The above finalFilter does nothing, merely returning true. It has no effect on your rendered page.<p>
+
+Note that it takes the address of the current page data table as its only parameter. The page data table is where the attributes and prefs of the current page are stored.<p>
+
+<b>Strategy</b><p>
+
+We need to do two things:<p>
+
+<ol>
+<li>Set the beginning and end points in the page where the class attribute should be added.<p>
+
+<li>Write the script that will add the class attribute to all the links in the specified section.
+</ol><p>
+
+The first part is easily taken care of -- the easiest thing to do is use HTML comments to mark the beginning and end points. For instance...<p>
+
+<pre>
+&lt;!-- Begin bigFont section --&gt;
+</pre><p>
+
+...could mark the beginning, and...<p>
+
+<pre>
+&lt;!-- End bigFont section --&gt;
+</pre><p>
+
+...could mark the end.<p>
+
+So just add those to your template or web page (depending on where the source for the bigFont section is).<p>
+
+<b>Planning the script</b><p>
+
+The finalFilter script needs to do several things:<p>
+
+<ol>
+<li>Find the beginning of the bigFont section.<p>
+
+<li>Find the end of the section.<p>
+
+<li>Extract the intervening text.<p>
+
+<li>Process the text, adding a class attribute to each link.<p>
+
+<li>Replace the pre-filtered text with the processed text.
+</ol><p>
+
+<b>Here's the script</b><p>
+
+<center>
+<img alt="" height="499" width="568" src="../legacyLuna/userland/frontierImages/finalFilterScript.gif">
+</center><p>
+
+You'll notice that most of the script is string verbs -- it's fairly straightforward. The processing actually happens in the line:<p>
+
+<pre>
+s = string.replaceAll (s, "&lt;a href", "&lt;a class=\"bigFont\" href")
+</pre><p>
+
+Before that line, the script works on finding the boundaries of the section and getting that section's text into the local variable s. After that line, the script substitutes the processed text for the unprocessed text in the rendered page.<p>
+
+You can see that this script can be used, with slight modification, in all sorts of similar scenarios. A challenge left to the reader is to produce a general version of this script which can be used to strip in attributes for any html element.
+<p><a href="http://frontier.userland.com/discuss/msgReader$102"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="briefHistory.html" title="A brief history of Frontier">Prev</a> | <a href="asynchXmlRpc.html" title="Asynchronous XML-RPC">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">technotes</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, July 8, 2001 at 5:03:53 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

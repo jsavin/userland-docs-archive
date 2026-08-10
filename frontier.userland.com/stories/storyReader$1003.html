@@ -1,0 +1,186 @@
+<html>
+  <head><title>Running Frontier as a Web Server</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Running Frontier as a Web Server</h2>
+                    <p><p><b><a name="mainHead1">Dynamic Web Server</a></b><br>
+<p>In addition to being a powerful content management system, thru the Website Framework, Frontier is also a standard HTTP 1.1 server, allowing for a smooth and high-level connection between web browsers and content that's rendered thru templates and with macros. <br>
+<p>In other words, with Frontier as a web server, all the benefits of managed content can be applied to dynamic sites with personalized presentation.<br>
+<p>You can also run Frontier behind a static web server, such as Microsoft IIS or WebSTAR. In these situations, Frontier does not handle the HTTP connections directly. This could be desirable if you want all HTTP traffic to come in thru a single piece of software.<br>
+<p><b><a name="mainHead2">mainResponder</a></b><br>
+<p>Frontier's server architecture is built around an architecture called <a href="storyReader$1028.html">responders</a>. <br>
+<p>In Frontier 6, released in April 1999, we built a higher level architecture called <a href="storyReader$616.html">mainResponder</a> that implements high-level dynamic features such as membership, preferences, storage, discussion groups, virtual domains, subscriptions, a search engine, calendars, cookies, logging, news sites, file uploads. <br>
+<p>This page guides you thru the technical specifications and howtos that help you set up a mainResponder-based server for your site.<br>
+<p><b><a name="mainHead3">Requirements</a></b><br>
+<p>Unless otherwise stated, all documentation assumes that you're using the current version of Frontier, which as of August 1999, is version 6.0. You must also have a server to experiment with. A full-time net connection is not required to test, but to deploy it certainly is.<br>
+<p><b><a name="mainHead4">Getting started</a></b><br>
+<p>Follow the instructions in the Read Me.html file in the Frontier folder to be sure Frontier's web server is fully installed,  turned on and running.<br>
+<p><b><a name="mainHead5">The Guest Databases folder</a></b><br>
+<p>The Guest Databases folder is the shell for your web presence. It's at the top level of your Frontier folder, and contains three sub-folders, www, ops and apps.<br>
+<p>The files and sub folders and object databases you put in the www folder are accessible over the web.<br>
+<p>The ops folder contains logs, backups, membership info, the operational files for your site that are not visible thru HTTP.<br>
+<p>The apps folder contains software and a single configuration file, config.root, that's created by mainResponder the first time it runs. By convention each app in the apps folder "owns" a branch of config.root, and it stores all its data there.<br>
+<p>For more information on guest databases, see this <a href="storyReader$210.html">introduction</a>.<br>
+<p><b><a name="mainHead6">Basic Information</a></b><br>
+<p><a href="../reference/discussionGroups/discussRoot.html">discuss.root</a> is where all messages in the Discussion Group are stored.<br>
+<p><a href="../reference/membershipGroups/membersRoot.html">members.root</a> is where information about each member is stored.<br>
+<p><a href="../reference/environment/guestDatabases/userDatabases.html">user.databases</a> controls which guest databases are automatically opened when Frontier starts up.<br>
+<p><a href="../reference/responders/serverAttributes.html">Server Attributes</a> allow you to control how objects are served and <a href="../reference/mainResponder/mainResponderPrefs/globals.html">config.mainResponder.globals</a> is where you control the defaults for all sites served by Nirvana.<br>
+<p><a href="../reference/mainResponder/calendar/index.html">mainResponder and Time</a> explains the standard data structures and navigation routines for time-based information in Nirvana Server.<br>
+<p><a href="storyReader$255.html">mainResponder and Searching</a> shows you how to to set up Frontier's built-in search engine to index content coming in thru Discussion Groups.<br>
+<p><a href="../reference/environment/frontierStartupCommandsTxt.html">frontierStartupCommands.txt</a> is a text file containing a script that runs when Frontier starts up.<br><br>
+<p><b><a name="mainHead7">Subscriptions</a></b><br>
+<p>You can publish a guest database and allow other people to <a href="storyReader$211.html">subscribe</a> to changes made to the guest database. It uses the same mechanism as updates to Frontier.root. <br>
+<p><b><a name="mainHead8">Logging</a></b><br>
+<p>The <a href="storyReader$230.html">user.log</a> table contains Frontier's logging preferences.<br>
+<p><b><a name="mainHead9">Troubleshooting</a></b><br>
+<p>We've put together a <a href="storyReader$1184.html">checklist</a> of things to look for when troubleshooting a Frontier server installation.<br>
+<p><b><a name="mainHead10">Howtos</a></b><br>
+<p><a href="storyReader$205.html">Converting Websites to Run behind mainResponder</a>. This document assumes you've been using Frontier 5.1 to serve dynamic websites using coreResponder or the websiteFramework responder.  It describes the steps neccessary to convert your site to run it from the Guest Databases folder.<br>
+<p><a href="../reference/discussionGroups/yourFirstDiscussionGroup.html">Your First Discussion Group</a>. This document is a step-by-step guide to setting up your first discussion group with Frontier 6 and mainResponder.<br>
+<p><a href="../reference/discussionGroups/multipleDiscussionGroups.html">Multiple Discussion Groups</a>. This document describes how to host multiple discussion groups on a web server running Frontier 6 and mainResponder.<br>
+<p><a href="storyReader$206.html">Customizing Discussion Groups</a>. This document provides some hints about how you can customize the web interface of a discussion group.<br>
+<p><b><a name="mainHead11">config.mainResponder</a></b><br>
+<p>config.root, in the apps sub-folder of the Guest Databases folder, is like the user table for apps that run in the Guest Databases apps folder. <br>
+<p>Each app should stake out a table with the same name, following the pattern of mainResponder. Then store all your user preference settings in that table, exactly as you would do with the user table for code that runs in Frontier.root.<br>
+<p>There are currently six areas of configuration: callbacks, domains, globals, prefs, search and urls. They are explained on the pages linked to each of the following items: <br>
+<p><a href="../reference/callbacks/mainResponder/mainResponderCallbacks.html">config.mainResponder.callbacks</a>, is a table that contains scripts allowing you to customize and extend Frontier's performance as a web server.<br>
+<p><a href="../reference/mainResponder/mainResponderPrefs/domains.html">config.mainResponder.domains</a>. This is where virtual hosting is implemented. Each item in this table points to the root of a virtual domain.<br>
+<p><a href="../reference/mainResponder/mainResponderPrefs/globals.html">config.mainResponder.globals</a> is a table containing the default values of the server attributes for all content served by mainResponder. <br>
+<p><a href="http://frontier.userland.com/reference/mainResponderPrefs/prefs">config.mainResponder.prefs</a> is a table of preference settings for code running in mainResponder.root. <br>
+<p><a href="http://frontier.userland.com/reference/mainResponderPrefs/search">config.mainResponder.search</a> a table containing values that configure the search engine.<br>
+<p>Each of the items in <a href="http://frontier.userland.com/reference/mainResponderPrefs/urls">config.mainResponder.urls</a> provides a name for a URL. The instant you change one of these URLs, the pages that mainResponder generates will change. <br>
+<p><a href="http://frontier.userland.com/discuss/msgReader$1003"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, August 30, 1999 at 6:46:32 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

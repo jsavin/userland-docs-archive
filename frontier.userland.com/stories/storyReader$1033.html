@@ -1,0 +1,351 @@
+<html>
+  <head><title>Website Framework Directives and Attributes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Website Framework Directives and Attributes</h2>
+                    <p><p><b>User-defined directives are preceded by a # sign; attributes set by the rendering process are not.</b>
+<p><b><a name="activeURLs">#activeURLs</a></b>
+<p>A boolean. If true then the macro processor automatically expands URLs into links.
+<p>Example: http://www.scripting.com/ becomes &lt;a href="http://www.scripting.com/">http://www.scripting.com/&lt;/a>
+<p><b><a name="addLineFeeds">addLineFeeds</a></b>
+<p>A boolean, specifies whether or not carriage returns should be converted to carriage return/line feed pairs. It's usually true on Windows, false on Macintosh.
+<p><b><a name="adrObject">adrObject</a></b>
+<p>An object database address, it points to the object being rendered.
+<p>This is stored in the page table by the renderer: it's not user-defined.
+<p>Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].default
+<p><b><a name="adrPageData">#adrPageData</a></b>
+<p>An address of a Frontier object to embed in a fat web page. Used in conjunction with isFatPage (set to true) to publish fat pages.
+<p>See: <a href="http://www.scripting.com/fatpages/about.html">About Fat Web Pages</a>
+<p><b><a name="adrSiteRootTable">adrSiteRootTable</a></b>
+<p>An object database address, the address of the root of website containing the object being rendered.
+<p>It's the table that contains the first #ftpSite directive that the website framework encounters as it pops out levels from the page being rendered.
+<p>This is added to the page table by the renderer: it's not user-defined.
+<p>Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"]
+<p><b><a name="alink">#alink</a></b>
+<p>A string, the value for the alink attribute for the &lt;body> tag that the website framework will generate.
+<p>Example: 008000
+<p><b><a name="autoParagraphs">#autoParagraphs</a></b>
+<p>A boolean, if true, the framework will add a &lt;p> tag after every consecutive pair of carriage returns in the body text of the page.
+<p><b><a name="background">#background</a></b>
+<p>The name of an image to be used as the background image. Or: a URL pointing to an image on the web to be used as the background image.
+<p>Example: myBackgroundImage or <a href="http://www.scripting.com/frontier5/images/bg4.gif">http://www.scripting.com/frontier5/images/bg4.gif</a>
+<p><b><a name="bgcolor">#bgcolor</a></b>
+<p>A string, the value for the bgcolor attribute for the &lt;body> tag that the website framework will generate.
+<p>Example: FFFFFF
+<p><b><a name="bodytext">bodytext</a></b>
+<p>A string, the text of the body of the page, derived from the contents of adrObject, depending on its type, different things happen.
+<p><b><a name="charset">#charset</a></b>
+<p>A string specifying the character set of the page.
+<p>Example: iso-8859-1
+<p><b><a name="clayCompatibility">#clayCompatibility</a></b>
+<p>A boolean, if true, the rendering engine is compatible with an old UserLand program called Clay Basket. It turns on two features, if a line begins with three asterisks, it's emboldened; if it begins with three hyphens an &lt;hr> is generated.
+<p><b><a name="defaultFileName">#defaultFileName</a></b>
+<p>The name of the default file in a directory, usually <a href="default.html">default</a> or "index."
+<p><b><a name="directivesOnlyAtBeginning">#directivesOnlyAtBeginning</a></b>
+<p>A boolean, if true, then directives may appear only at the beginning of a web page object. Usually this true, and is best left true for performance reasons.
+<p><b><a name="discussionRoot">#discussionRoot</a></b>
+<p>A string, containing the name of the top-level table in discuss.root that the website is an interface for. This is a highly specialized attribute, only necessary for sites whose purpose is to allow a web-based reader to browse a discussion group.
+<p><b><a name="dropNonAlphas">#dropNonAlphas</a></b>
+<p>A boolean, if true, the website framework removes non alpha characters from the name of a web page object from it's corresponding file name.
+<p><b><a name="expandGlossaryItems">#expandGlossaryItems</a></b>
+<p>A boolean, if true, then items enclosed by double quotes are looked up in the glossary. The default is true.
+<p><b><a name="extraTemplates">#extraTemplates</a></b>
+<p>A list of additional templates, other than the default #template object, to use when rendering a page. This is used when rendering <a href="http://www.scripting.com/frontier5/howtos/scalableContent.html">scalable content</a> to tell the website framework what templates to use.
+<p><b><a name="f">f</a></b>
+<p>A string, it's the operating system path to the file that will be created by the rendering process.
+<p>This is generated by the rendering process: it's not user-defined.
+<p>Example: d:websitestwentyFourdefault.html
+<p><b><a name="fileExtension">#fileExtension</a></b>
+<p>A string, it's the file extension for all HTML files generated by the website framework.
+<p>Example: .html
+<p><b><a name="fileWriter">fileWriter</a></b>
+<p>A string, it's the name of the fileWriter that will process the output of the website framework. A fileWriter is a table of scripts, following a specific format, that live in user.html.fileWriters.
+<p>This is set by the rendering process, not by the user. It appears in the page table. It's based on the method field of the ftpSite table. (See ftpSite below.)
+<p><b><a name="filters">#filters</a></b>
+<p>The #filters table contains scripts that are called at various points during the rendering process. These scripts can modify the information in the pagetable, or notify some other process that a rendering has happened, or log information about rendering.
+<p>In the page table, the filters element is an object database address pointing to the #filters table.
+<p><b><a name="flPreview">flPreview</a></b>
+<p>A boolean, if true, then this page is being previewed, not published.
+<p>This is generated by the rendering process, not set by the user.
+<p><b><a name="fname">fname</a></b>
+<p>A string, the name of the file being created
+<p>This is generated by the rendering process, not set by the user.
+<p>Example: default.html
+<p><b><a name="ftpSite">#ftpSite</a></b>
+<p>The #ftpSite table is a table containing information about where the output files go and how they get there.
+<p>An #ftpSite table should include, at a minimum, a method field. This field is the name of the fileWriter (usually file, odb, or ftp) that will publish the page.
+<p>File publishing:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;method
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file
+<p>&nbsp;&nbsp;&nbsp;&nbsp;folder
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A path to the folder on disk where the website should be published. If a folder is not provided, the site will be published to the Websites folder that's in the Frontier folder. It can be a script which returns a path to a folder.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;URL
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The base URL of the web site.
+<p>ODB publishing:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;method
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;odb
+<p>&nbsp;&nbsp;&nbsp;&nbsp;odbAddress
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If the fileWriter method is odb, then this should be an address pointing to where the site should be published, in either Frontier.root or a guest database. Example: @workspace.sites
+<p>&nbsp;&nbsp;&nbsp;&nbsp;URL
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The base URL of the web site.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;See: <a href="http://www.scripting.com/frontier5/howtos/odbRendering.html">Rendering to the Object Database</a>.
+<p>FTP publishing:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;method
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ftp
+<p>&nbsp;&nbsp;&nbsp;&nbsp;account
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The username for your FTP account.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;directory
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The directory on the FTP server where your site should be stored.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Example: /usr/www/apache/htdocs/
+<p>&nbsp;&nbsp;&nbsp;&nbsp;domain
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The IP address or domain name of the FTP server.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Example: 207.25.71.29
+<p>&nbsp;&nbsp;&nbsp;&nbsp;password
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The password for your FTP account.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;URL
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The base URL of the web site.
+<p>#ftpSite tables can have subtables that correspond with named templates. This supports scalable content. See: <a href="http://www.scripting.com/frontier5/howtos/scalableContent.html">Scalable Content HowTo</a> and the <a href="storyReader$1033.html#templates">#templates</a> directive.
+<p>During rendering, the location of the #ftpSite table is stored as an object database address in the page table.
+<p>Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#ftpSite"]
+<p><b><a name="glossary">#glossary</a></b>
+<p>A table of glossary items.
+<p>During rendering, the object database address of the #glossary table nearest to the page being rendered is stored in the page table.
+<p>Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#glossary"]
+<p><b><a name="imageExtensions">#imageExtensions</a></b>
+<p>A boolean. If false, then images will not have file extensions, no .gif or .jpg. If #imageExtensions doesn't exist or is set to true, then images will have their normal file extensions, .gif or .jpg, or .wsf in the case of the website framework responder.
+<p><b><a name="imageFolderName">#imageFolderName</a></b>
+<p>A string, the name of the image folder. By default this is "images," but it could be anything else.
+<p><b><a name="imageFolderSubtables">#imageFolderSubtables</a></b>
+<p>A boolean, if true, then the images table can contain subtables which are searched when imageRef is called.
+<p><b><a name="images">#images</a></b>
+<p>The #images table contains web graphics. The name of the #images may be changed by the imageFolderName directive.
+<p>During rendering, the address of the #images table nearest the page is stored in the page table.
+<p>Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#images"]
+<p><b><a name="imgFileCreator">#imgFileCreator</a></b>
+<p>A string4, the Macintosh creator code for image files written to disk by the website framework.
+<p>Example: 'c2gf' -- specified clip2gif as the image file creator.
+<p><b><a name="includeMetaCharset">#includeMetaCharset</a></b>
+<p>A boolean, if true, a character set meta tag is added. The tag might look like this: &lt;meta http-equiv="content-type" content="text/html; charset=iso-8859-1">. The charset is determined by the charset directive.
+<p>This requires that either you use the pageHeader macro or call the metaTags macro from your #pageHeader object.
+<p><b><a name="includeMetaGenerator">#includeMetaGenerator</a></b>
+<p>A boolean, if true, a generator meta tag is added. The tag might look like this: &lt;meta name="generator" content="Frontier 5.1.5 WinNT">.
+<p>This requires that either you use the pageHeader macro or call the metaTags macro from your #pageHeader object.
+<p><b><a name="indirectTemplate">#indirectTemplate</a></b>
+<p>A boolean, if true, the template attribute points to the template.
+<p><b><a name="isFatPage">#isFatPage</a></b>
+<p>A boolean, if true, then this is a fat page containing an embedded Frontier object.
+<p>See: <a href="http://www.scripting.com/fatpages/about.html">About Fat Web Pages</a>
+<p><b><a name="isoFilter">#isoFilter</a></b>
+<p>A boolean, if true then the macro processor converts high ASCII characters to HTML entities.
+<p><b><a name="javascript">#javascript</a></b>
+<p>A string, wp-text object, or outline containing JavaScript scripts to be inserted in the page header. This directive is normally used with the pageHeader macro, which inserts the JavaScript.
+<p>During rendering, the javascript object is stored in the page table as either a string (a copy of the content) or as an address pointing to the original object.
+<p>See: <a href="http://www.scripting.com/frontier5/html/javascript.html">JavaScript</a>
+<p><b><a name="link">#link</a></b>
+<p>A string, the value for the link attribute for the &lt;body> tag that the website framework will generate.
+<p>Example: 0000FF
+<p><b><a name="logMacroErrors">#logMacroErrors</a></b>
+<p>A boolean, if true, then macro errors are logged at user.html.macroErrors, or logged to the Macro Errors.txt file in the Logs folder in the Frontier folder.
+<p><b><a name="lowercasefilenames">#lowercasefilenames</a></b>
+<p>A boolean, if true, the website framework generates lower case file names.
+<p><b><a name="maxFileNameLength">#maxFileNameLength</a></b>
+<p>A number, usually 31. This is the maximum length of a filename generated by the website framework.
+<p><b><a name="meta">#meta</a></b>
+<p>For meta tags, a wp-text object or outline that is inserted in the &lt;head> section of a page. It is normally used with the pageHeader macro, which inserts the meta object. If using the #pageHeader attribute rather than the pageHeader macro, place a call to the metaTags macro from within the #pageHeader object.
+<p><b><a name="nextPrevs">#nextPrevs</a></b>
+<p>An outline containing an ordered list of pages, that make up the Next-Prev ordering for the page being rendered. During the rendering process a nextPrevs address is created in the page table which points to the outline.
+<p><b><a name="pageHeader">#pageHeader</a></b>
+<p>The pageHeader object is an outline or wp-text object that becomes the top of the page, from the &lt;html> tag through the &lt;body> tag.
+<p>During rendering, either a copy of the pageHeader object (if it's a wp-text object) or the address of the object (if it's an outline) is stored in the page table.
+<p><b><a name="prefs">#prefs</a></b>
+<p>The #prefs table is an organization tool. You can put directives inside the #prefs, and you can omit the leading # sign from objects stored in the #prefs table.
+<p><b><a name="processMacros">#processMacros</a></b>
+<p>A boolean, if true, then curly brace macros are processed.
+<p><b><a name="renderedText">renderedText</a></b>
+<p>A string, it contains the full rendering of the object, after all processing is complete.
+<p>This is generated by the rendering process: it isn't created by the user. But the renderedText can be altered by a finalFilter script.
+<p><b><a name="renderOutlineWith">#renderOutlineWith</a></b>
+<p>A string, it specifies the name of the outline renderer to use on outlines.
+<p><b><a name="siteRootFolder">siteRootFolder</a></b>
+<p>A string, it's the operating system path to the folder containing the file that will be created by the rendering process.
+<p>This is generated by the rendering process, and shouldn't be set or altered by the user.
+<p>Example: d:\websites\twentyFour\
+<p><b><a name="spaceGif">#spaceGif</a></b>
+<p>A string, either the name of image to use as a transparent spacer gif or the URL of a spacer gif on the web. This directive is used by the spacePixels macro.
+<p>Example: "space" or "http://www.scripting.com/frontier5/images/space.gif"
+<p><b><a name="styleSheets">#styleSheets</a></b>
+<p>A table containing the style sheets for a site.
+<p>When rendering scalable content, the #styleSheets can table can have subtables that correspond to named templates, similarly to the <a href="storyReader$1033.html#ftpSite">#ftpSite</a> table. See the <a href="storyReader$1033.html#templates">#templates</a> directive and the <a href="http://www.scripting.com/frontier5/howtos/scalableContent.html">Scalable Content HowTo</a>.
+<p>During the rendering process, the address of this table is stored in the page table.
+<p>Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#styleSheets"]
+<p>See: <a href="http://www.scripting.com/frontier5/html/cascadingStyleSheets.html">Cascading Style Sheets</a>
+<p><b><a name="subdirectoryPath">subdirectoryPath</a></b>
+<p>A string, it's the operating system path, relative to siteRootFolder, to the folder containing the file that will be created by the rendering process.
+<p>This is created by the rendering process, and shouldn't be created or modified by the user.
+<p><b><a name="template">#template</a></b>
+<p>Depending on the value of indirectTemplate, this might be the name of a template, or the text of a template. If it's a name, we look first in the #templates table, if it exists; then we look in user.html.templates. If indirectTemplate is false, then the text of the template is contained in the table, and rendering uses that text as the template.
+<p><b><a name="templates">#templates</a></b>
+<p>A table containing extra templates for the site. These templates are used when producing scalable content, allowing one to render the same content through multiple, named templates.
+<p>During the rendering process, the address of the templates table is stored in the templates object in the page table.
+<p>See: <a href="http://www.scripting.com/frontier5/howtos/scalableContent.html">Scalable Content HowTo</a>.
+<p><b><a name="text">#text</a></b>
+<p>A string, the value for the text attribute for the &lt;body> tag that the website framework will generate.
+<p>Example: 000000
+<p><b><a name="textFileCreator">#textFileCreator</a></b>
+<p>The Macintosh creator code for text files (web pages) written to disk by the website framework. This directive is ignored on Windows.
+<p>Example: 'MOSS' -- to specify Netscape as the creator of web pages.
+<p><b><a name="title">#title</a></b>
+<p>A string, it's the title of the page. Note that the framework does nothing with this. It's up to the application, thru its template and filter scripts, to include the title in the rendering of the page, and possibly use the tile in creating a glossary entry.
+<p>Example: 24 Hours of Democracy
+<p><b><a name="tools">#tools</a></b>
+<p>The #tools table nearest to the page being rendered. Any object in the #tools table can be referenced as a global by a macro being evaluated in the page being rendered.
+<p>During rendering, the address of the #tools table is stored in the page table.
+<p>Example: @["C:\\Palm Springs\\Websites\\twentyfour.root"].["#tools"]
+<p><b><a name="url">url</a></b>
+<p>A string, it's the URL of the page being rendered. It's based on the url field of the #ftpSite table.
+<p>The url is generated by the renderer based on the ftpSite, the names of tables and filenames, and directives such as lowercasefilenames, dropNonAlphas, and fileExtension.
+<p>Example: <a href="http://nirvana.userland.com/twentyFour.root/default">http://nirvana.userland.com/twentyFour.root/default</a>
+<p><b><a name="useGlossaryPatcher">#useGlossaryPatcher</a></b>
+<p>A boolean, if true, tells the renderer to generate relative links to pages in the same site.
+<p><b><a name="useImageCache">#useImageCache</a></b>
+<p>A boolean, if true, the website framework caches the height and width of images, to gain performance by not having to calculate this information for each request.
+<p><b><a name="useSemaphores">#useSemaphores</a></b>
+<p>A boolean, if true, then semaphores are used to protect the page table. This should be false only if one uses html.getPageTableAddress () rather than html.data.adrPageTable. There is a performance gain when turned off.
+<p><b><a name="vlink">#vlink</a></b>
+<p>A string, the value for the vlink attribute for the &lt;body> tag that the website framework will generate.
+<p>Example: 800080<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$1033"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, March 21, 1999 at 10:34:21 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

@@ -1,0 +1,192 @@
+<html>
+  <head><title>Editing in Frontier</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Editing in Frontier</h2>
+                    <p><p><b>Overview</b>
+<p>In addition to the usual web browser interface, we have implemented basic support for editing discussion group messages in Frontier's outliner. Please note that this support is still pretty much experimental and will be subject to changes as we develop Frontier 6 further.
+<p>This page describes how to set up the client side -- the server side is already part of Frontier 6 and it should work right out of the box.
+<p><b>Installation & Configuration</b>
+<p>For editing discussion group messages in the Frontier 6 outliner, you need to download suites.editorial as a <a href="http://ftp3.userland.com/frontierMirror/suites.editorial.zip">WinZip</a> or <a href="http://ftp3.userland.com/frontierMirror/suites.editorial.sit.hqx">binhexed StuffIt</a> archive, decompress it and import it into Frontier.root.
+<p>Then go to suites.editorial.init and click the Run button. This creates the user.editorial table and links the required editorial rpc-handlers into the user.betty.rpcHandlers table.
+<p>In Frontier, be sure that the web server is turned on. Use the Web Server sub-menu of the Web menu. If the first command in the sub-menu says Start, choose it. If it says Stop, the server is already turned on and you don't need to do anything. Note that on your workstation Frontier's web server must be running on port 80 for suites.editorial to work properly.
+<p><b>Editing Messages In Frontier</b>
+<p>Before you can use suites.editorial with your discussion group, you need to add a boolean named isFrontierSixAlpha to your membership table in the membership group (in members.root) associated with the discussion group and set it to true. One way to achieve this is to go to the following page and answer the "Are you a Frontier 6 user?" question with "yes".
+<p>&nbsp;&nbsp;&nbsp;&nbsp;http://www.yourserver.com/htmlInterfaces/people/prefs/$you@yourorg.com
+<p>Now create a new discussion group message.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;http://www.yourserver.com/htmlInterfaces/discussionGroup/edit/newThread
+<p>After entering and posting the message, note the new Edit in Frontier button. Click on it. 
+<p>Another web page opens with instructions. If you bring Frontier to the front, you'll see a window is opened containing XML text for the message you were viewing. You can use Frontier's outline and text editing commands to browse the outline and to edit the text.
+<p>After you've finished making changes, bring the browser to the front. You'll see a button named "Save Changes on Server". Click on it. The server sends a message to your copy of Frontier asking for the changes you made, and as promised by the button, the changes are saved on the server.
+<p>If all goes as planned, you and your users now have a way to edit an outline on the server using the Frontier 6 outliner.
+<p><b>Posting Attachments</b>
+<p>While editing a message in Frontier's outliner, you can attach any object contained in Frontier.root (or any GDB) to it. See the description of the Attach Object command below.
+<p><b>Receiving Attachments</b>
+<p>When viewing a discussion group message which has an attachment, you will note an additional header line with three links named "view", "fat page", and "RPC".
+<p>The "view" link takes you to a page displaying the attachment in its raw form.
+<p>The "fat page" link takes you to a fat page containing the attachment.
+<p>The "RPC" link requires suites.editorial to be installed on the client machine. If it is and you follow this link, the server will send the attached Frontier object to your workstation via RPC, calling the editorial.rpcHandlers.receiveEnclosure handler. You will then be prompted for a location to store the object. Note that this rpc-handler currently contains a simple security check which blocks any non-UserLand server from sending you attachments. If you want to test this feature with your own server, you need to modify this check accordingly.
+<p><b>Rules</b>
+<p>Any macros included in  your outlines will not be processed. The same goes for glossary references.
+<p>Any #attributes included in your outlines will be removed when you save your changes to the server.
+<p>You may include HTML markup. The outlines are not neutered in this way. We assume you know what you're doing HTML-wise, and this makes it valuable as a way to connect other tools, e.g. BBEdit, into the CMS.
+<p>You may submit XML in the body of the outline. This leads to interesting opportunities for rendering thru Paul Howson's XMLTR suite. 
+<p><b>Security</b>
+<p>An encoded cookie is sent along with the XML text, and stored invisibly in the workstation object database. The protocol is arranged so that the server asks for the outline, you can't send an outline to the server. It's keyed into the membership features in the Frontier 6 server. Editing a message this way is exactly as secure as editing a message in a web browser would be. In other words, if you value the integrity of your workgroup's information, lower-level strategies are important, and safe backups are also important. Therefore it probably makes sense to view this as "Intranet" software not "Internet" software.
+<p><b>How it works</b>
+<p>It's all XML, top to bottom. The communication is XML-RPC. In order to play the role of Frontier, all an app needs to be is an HTTP server, have an XML parser, and support XML-RPC, which is open and documented. We want other developers to wire their graphic and text editing tools into this system. We're replaceable at both the workstation and the server.
+<p>When you click on Edit in Frontier, an RPC message is sent to your workstation from the server. Frontier handles the message, it contains an XMLization of the discussion group message, which opens in system.temp.editorialOutline. The body of the message is the part you edit. You can also edit the subject or add an enclosure or indicate that it's also listed in another category, all thru the Editorial menu, described below.
+<p>When you click on the Save on Server button, another RPC message is sent to your workstation requesting the contents of system.temp.editorialOutline.
+<p>The refcon handle of the outline contains the security cookie that allows the server to know that it created the packet. The cookie is invisible to the Frontier user, but would be visible to the user of a tool that plugged in on the workstation side. The cookie is part of the XML packet that's sent to the workstation, and the packet is rejected if the cookie is not present.
+<p><b>Editorial menu commands</b>
+<p>Read Me -- opens this page in your web browser.
+<p>Check XML -- Checks the outline in system.temp.editorialOutline and reports whether or not it's well-formed XML.
+<p>Edit Current Outline -- Opens system.temp.editorialOutline.
+<p>Attach Object -- Allows you to attach non-text assets to a discussion group message. To do so, bring the window that you want to attach to the front and choose the Attach Object command. Click on OK to the confirmation dialog. Any object that can be stored in a Frontier object database can be attached in this way.
+<p>Also Listed In -- This is the interface for cross-referencing objects. It creates a new structure in the header of the message called alsoListedIn. This structure can contain one or more category values. This structure is represented as a Frontier list on the server. Other HTML or non-HTML interfaces can use this as a key to determine if a message is included in an alternate view.
+<p>Edit Menu -- Opens suites.editorial.menu.
+<p>Edit Table -- Opens suites.editorial.
+<p><b>Frequently Asked Questions</b>
+<p>Why is the text bold?
+<p>&nbsp;&nbsp;&nbsp;&nbsp;This is governed by the #renderDiscussOutlinesWith attribute. For our discussion groups we're using a renderer that boldfaces all the level-0 headlines in an outline (the fatHeadlines outline renderer). If we had specified a different renderer the outlines could be rendered as tables, or VRML or whatever.
+<p>Can I edit an outline with the HTML interface?
+<p>&nbsp;&nbsp;&nbsp;&nbsp;Yes, but you are going to lose the outline structure.
+<p>Does this work through firewalls or proxies?
+<p>&nbsp;&nbsp;&nbsp;&nbsp;No, the firewall will probably block the server from connecting to your machine.
+<p><b>Pointers</b>
+<p>A security hole related to attachments and viewing discussion group messages was discovered on April 22nd, 1999, see <a href="../securityAlerts/htmlInterfaces.html">htmlInterfaces.root Security Hole Closed</a>.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$217"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

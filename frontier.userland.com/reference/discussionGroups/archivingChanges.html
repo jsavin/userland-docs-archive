@@ -1,0 +1,218 @@
+<html>
+  <head><title>Archiving changes to discussion groups</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="rescuingDiscussRoot.html" title="Rescuing discuss.root">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">discussionGroups</a></font></td></tr></table></p>
+                    <h2>Archiving changes to discussion groups</h2>
+                    <p><b>Motivation</b><p>
+
+Every night we copy discuss.root into the backups folder, along with a lot of other stuff. This is increasingly wasteful as the size of the discussion group goes up. You're copying a lot of messages that haven't changed. The archives are too big. <p>
+
+The problem is solved by a new feature that is now available thru the mainResponder.root update process.<p>
+
+<b>How to install</b><p>
+
+As with most mainResponder updates, the first thing to do is to run mainResponder.init.<p>
+
+Set config.mainresponder.prefs.flArchiveDiscuss to true.<p>
+
+Run mainResponder.utilities.initializeDiscussArchives. This may take a few minutes. It's writing out initial copies of all your DG messages. <p>
+
+From this point, everything else is automatic. Every time a new message is posted or an existing message is modified, a new XML file will be written. On any given day only the messages that are modified are archived. And because the format is XML, they can relatively easily be loaded into other databases. <p>
+
+<b>Changes</b><p>
+
+<ol>
+<li>mainResponder.init, initialize new prefs.<p>
+
+<li>mainResponder.discuss.tableToXml<p>
+
+Add new optional parameter, flIncludeEnclosure. The code was commented out, the Edit in Frontier function, which uses this script may depend on us not sending the enclosure. By having the boolean default to false we keep anything from breaking.<p>
+
+Change format of &lt;postTime> to the format produced by date.netstandardstring. Watch out for breakage here. In previous versions we were using a nonstandard format.<p>
+
+For background, refer to the docs for <a href="http://frontier.userland.com/discuss/msgReader$225">discuss.root</a>.<p>
+
+<li>Add calls to mainResponder.discuss.archiveMessage in mainResponder.discuss.addMessage, postEditedMessage, setMessageText.<p>
+
+<li>mainResponder.discuss.archiveMessage. This is the major new routine. <p>
+
+<li>mainResponder.utilities.initializeDiscussArchives. Archives all the DGs. Run this when you first set up the new feature.
+</ol><p>
+
+
+<b>How the folder is organized</b><p>
+
+You can put the folder anywhere you want by changing the discussArchiveFolder preference.<p>
+
+It's a deeply nested hierarchy. At the top level are folders for each of the branches of discuss.root. From there it's broken down by year, month and day. Each day contains a set of XML files representing each change.<p>
+
+An example of a file name: 0009516.3.xml. This is the third change to message 9516 on the given day. It's organized so that a very simple-minded loader could just load all the files and the most recent version would be the one that prevailed (since it would be the last to load).<p>
+
+<b>What does the XML look like?</b><p>
+
+We have a single routine for XMLizing a DG message, it's mainResponder.discuss.tableToXml. <p>
+
+Here's an <a href="http://discuss.userland.com/msgReader.xml$9458">example</a> of the XMLization it produces.<p>
+
+<b>Callbacks</b><p>
+
+After it has archived a message, mainResponder.discuss.archiveMessage runs all scripts in config.mainresponder.callbacks.archiveDiscussMessage. <p>
+
+They have globals, nameDiscussGroup, adrmsg, f and xmltext, containing the name of the discussion group the message is part of, the address of the message table being archived, the file it was archived to and a string containing the XMLization of the message.<p>
+
+Callbacks could write the text to a different hierarchy or into a database or xml-rpc it to a parallel discussion group using a different interface.<p>
+
+Here's an example callback script, that writes the archive to a single huge folder:<p>
+
+<pre>
+if nameDiscussGroup == "discuss" //only do main DG
+	local (folder = "L:\\static\\mainDiscussMessages\\")
+	local (publicfile = folder + nameof (adrmsg^) + ".xml")
+	file.sureFilePath (publicfile)
+	file.writeWholeFile (publicfile, xmltext)
+</pre><p>
+
+<b>stats.changes</b><p>
+
+If you have archiving turned on for discussion groups, we also maintain a newtable for each DG. It's a sub-table of the stats table, it's called changes.<p>
+
+Each item in the table is a string, containing the date-time of the change. The name of the item is a message ID. So if there are N messages, this table will have exactly N entries. <p>
+
+This table can be easily hooked up to an XML-RPC handler that returns the IDs of all the messages that have been added or changed since a given date. The table can be sorted by value, using table.sortBy, so if you start at the bottom and work your way up, as soon as you find a date that's less than the date parameter, you can stop and return the list of message IDs.<p>
+
+<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$986"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="rescuingDiscussRoot.html" title="Rescuing discuss.root">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">discussionGroups</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, August 15, 1999 at 5:25:49 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

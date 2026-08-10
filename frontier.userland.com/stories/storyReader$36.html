@@ -1,0 +1,201 @@
+<html>
+  <head><title>Serving Options for Frontier 5.1</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Serving Options for Frontier 5.1</h2>
+                    <p>One of the biggest innovations in Frontier 5.1 is that it now is a web server, but it's a very unusual web server, it's not like Apache, IIS, WebSTAR, Netscape, etc. Those are page servers, primarily. Frontier can do that, but it isn't competitive, from a performance standpoint, with those products. <p>
+
+Frontier is pioneering a new idea, that web browsers can be turned into a user interface for databases and script programs running on a client machine, that can be accessed just as simply over the Internet. In order for Frontier to interface cleanly with web browsers, it made sense to turn it into a web server. That's what we did in Frontier 5.1.<p>
+
+This page sorts out the different ways of serving in Frontier, explains the tradeoffs and the benefits, and points to pages on this site where you can get more information.<p>
+
+<b>The simplest way</b><p>
+
+The simplest way to use Frontier as a web server is to store static pages
+in files and serve them thru the default responder.<p>
+
+You can generate these files using Frontier's website framework or you can manage the files with any HTML editor, BBEdit, Notepad, Dreamweaver, etc.<p>
+
+More info: <a href="storyReader$1169.html">The Default Responder</a>.<p>
+
+<b>Serving from the object database</b><p>
+
+If you want better performance, you can serve straight from the object database. This is also handled by the default responder. <p>
+
+You can load HTML and graphics into the odb from files, created by tools
+other than Frontier; or you can set up a Frontier-managed site to render to
+the object database. <p>
+
+With one exception, no scripts execute when these pages are served. It's equivalent to serving from the file system, the text and graphics are coming from the odb. The exception is script objects, which run before they are served, and the value they return is what's returned over the HTTP connection. <p>
+
+More info: <a href="storyReader$1169.html">The Default Responder</a>, <a href="storyReader$86.html">Rendering to the Object Database</a>.<p>
+
+<b>The website framework responder</b><p>
+
+If you know the website framework that's been in Frontier since version
+4.0, you can now do dynamic pages thru that framework. Macros, templates,
+glossaries, hierarchies, all the benefits of doing pages in Frontier can
+now be applied to dynamic pages. The difference is that the rendering
+happens when the user hits the page. <p>
+
+Probably the biggest single advantage of this approach, as we look to the future, is that now we can easily browse the object database in a user friendly way using the local browser as the user interface. Web-based admin. Viewed the other way, now the web browser has a powerful local storage system and all the scripting power of Frontier.<p>
+
+Secondary benefits: surveys, personalization for moderate-flow sites. I did a <a href="http://betty.userland.com/dynamic/addemo/default.wsf">banner ad server</a> a couple of months ago to be sure this idea works. I just put a macro into the template for the site. It took three hours to write the suite. <p>
+
+More info: <a href="storyReader$90.html">How to Serve a Dynamic Website</a>.<p>
+
+<b>Remote procedure calls</b><p>
+
+This is like Apple Events, but over the web instead of LocalTalk.<p>
+
+Procedures with names, that take parameter lists and return a result.<p>
+
+Parameters and results can be scalars, the normal Frontier types and they can be tables and lists, which map onto &lt;struct>s and &lt;array>s. These haven't been documented or DTD'd publicly yet, but the format is fixed. If you want to develop a compatible client or server, snoop on the HTTP requests to see what Frontier does, and mimic that. We'll get the docs together soon. Or if someone else wants to pick up this ball, that seems OK to ask for help here, since the protocol we're supporting is open and not proprietary.<p>
+
+You'd use the RPC2 responder when you want to do a distributed application, either between two copies of Frontier running on different machines with net connections, or to connect Frontier to other software that supports this protocol, possibly on the same machine.<p>
+
+More info: <a href="http://frontier.userland.com/reference/xml/aggregator/xmlrpc/writeAndCallAnXmlRpcHandler">How to write and call an XML-RPC handler</a>.<p>
+
+<b>The most powerful way</b><p>
+
+Write your own responder. Completely make up your own rules. Catch whatever
+URLs you want (thru the condition field of the responder table). This is
+wide open, you can do anything you like. <p>
+
+Our surveys suite (not released) installs a new responder. It means that the URLs can be totally natural. And one URL can do different things depending on the method used. It's the most direct way to script the functionality of a web server. <p>
+
+More info: <a href="../reference/responders/developingResponders.html">Developing Responders</a>.
+<p><a href="http://frontier.userland.com/discuss/msgReader$36"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

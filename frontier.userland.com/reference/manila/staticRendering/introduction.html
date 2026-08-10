@@ -1,0 +1,215 @@
+<html>
+  <head><title>What Is Static Rendering?</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="serverSetup.html" title="How to Set Up Static Rendering for Manila Sites">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">staticRendering</a></font></td></tr></table></p>
+                    <h2>What Is Static Rendering?</h2>
+                    <p><b>Overview</b><br><br>
+	Static rendering means creating .html files from your Manila website and saving them to disk. This creates a traditional website, the kind that can be served by non-Manila servers such as Apache, WebSTAR, and IIS, servers that are optimized for serving static files from disk. Your static server doesn't know about Manila -- it doesn't need to.<br><br>
+	Manila does the static rendering for you. It's a feature you can turn on and configure.<br><br>
+	What you end up with is two websites: the Manila site where you work on your site, and the static site that exists as files on disk.<br><br>
+<b>Why static rendering?</b><br><br>
+	There are two main reasons to use the feature. One or both may apply to you -- or you may have other reasons.<br><br>
+	1. Performance<br><br>
+	There is a simple reason why a site that's been rendered to disk will often load faster than the Manila version. In a static site, the pages have been pre-built. In Manila, pages are built on the fly, for every request. This means a static server is doing much less work than a Manila server: all it has to do is read a file and return the contents to the browser. Latency -- the time it takes before the server starts returning data to the browser -- is thus lower.<br><br>
+	2. Staging<br><br>
+	You may want a private and a public site. You can use the Manila site as your private site and the static site as your public site. When a page is ready to "go live" -- when it's ready to be rendered to the static server -- you can tell Manila to render the page.<br><br>
+	This allows you to iterate over your copy without making all your edits public. You can create a new page and edit it until it's the way you want it, then render it. Later you can edit again, and re-render it once you're finished editing.<br><br>
+<b>What gets rendered</b><br><br>
+	The Manila version of your site may or may not be public. So rather than talk about public and private sections of your site, this document refers to the render-able sections of your site.<br><br>
+	There are three types of pages that can be rendered: home pages, former home pages (back issues) available through the home page calendar, and pages defined in your site structure.<br><br>
+	Other pages -- your discussion group, your prefs pages, and so on -- are not rendered. Some of these don't make sense on a static server, some are highly dynamic and can't be rendered.<br><br>
+	This division between render-able pages and non-render-able pages allows you to define what goes onto the static server and what doesn't. Remember that any piece of content can be added to the site structure, so you have control over what gets rendered to the static server.<br><br>
+<b>Static rendering preferences</b><br><br>
+	Static rendering is a feature the server manager can enable or disable for the entire server. If you're a server manager, see <a href="serverSetup.html">How to Set Up Static Rendering for Manila Sites</a>.<br><br>
+	If static rendering is enabled on the server, then you the managing editor of a Manila site can choose whether or not to use it.<br><br>
+	In the site prefs section of your site is a new link called Rendering. Click it to go to the prefs page for static rendering.<br><br>
+	There are three questions on that page. The first asks if you want to enable static rendering for your site.<br><br>
+	The second question asks if you want pages rendered when they're new or changed. If you're using this feature for performance reasons, then choose Yes. This way the static version of your site will always be in synch with the Manila version.<br><br>
+	The third question asks if you want a Render this Page button on render-able pages. If you're using Manila as a staging server, then this is your best choice. This way you control when pages are rendered -- you can edit pages without triggering a static rendering. Pages get rendered only when you click the Render this Page button.<br><br>
+	You can choose Yes for both options: you may want pages to be automatically rendered, but also have the option to re-render a page at will. Here's a screen shot:<br><br>
+	<img src="http://static.userland.com/sh7/images/Frontier/staticRenderingPrefs002.gif" height="321" width="573" border="0" alt="staticRenderingPrefs.gif: "><br><br>
+<b>Rendering an entire site</b><br><br>
+	When you first turn on static rendering, you will probably want to render your entire site at once.<br><br>
+	To do so, go to the Admin page. The top item in the page is labelled Static Rendering: click the Render this Site button.<br><br>
+	The next page is a confirmation page, which makes sure you really want to render the entire site. The confirmation page also reminds you of the URL of your static site.<br><br>
+	Depending on the size of your site, it may take from a few seconds to a few minutes to render the entire site. The page doesn't return until the entire site has been rendered. It's much like sending bulletins -- if you have lots of subscribers, it may take a little while before the page returns telling you who bulletins went to. In this case, the returned page is a report listing all the pages that were rendered to disk. You can click on any URL to visit the static version of the page.<br><br>
+	You of course want to render your entire site when you first set up static rendering. But there are other times, too -- such as when you make a major change to your template. The static version of your site will need to be re-rendered to use the edited template.<br><br>
+<b>Workflow</b><br><br>
+	You've got two versions of your site. The Manila site has Edit this Page buttons, the static version does not.<br><br>
+	You also have two URLs -- perhaps the static version is at www.mysite.com and the Manila version is at editorial.mysite.com.<br><br>
+	It's a good idea to bookmark both sites.<br><br>
+	There's a new feature in your Manila site designed to make it easier to work on the home page -- the editHomePage page.<br><br>
+	In your Manila site is a new /editHomePage page -- at http://editorial.mysite.com/editHomePage, for instance. When you go to this page you have your standard editing box. It's the same thing you see when you click Edit this Page.<br><br>
+	This page always allows you to edit the current home page. It's another good page to bookmark -- or put in your browser's toolbar, so it's always one click away.<br><br>
+	When you click the Post Changes button, one of two things happen, depending on your prefs. Either the Manila version only of your home page is updated, or the Manila version and the static version are both updated.<br><br>
+	If you have automatic rendering turned on, then the static version is updated. The next page you see is the static version of your home page.<br><br>
+	If you don't have automatic rendering turned on, the next page you see is the Manila version of your home page.<br><br>
+<b>Render this Page</b><br><br>
+	If you're using Manila as a staging server, then you want pages rendered only at your command. That's what the Render this Page button is for.<br><br>
+	It appears only on pages that are render-able. (Home pages, old home pages, site structure pages.)<br><br>
+	When you click the Render this Page button, the static version of the page gets rendered, and the next page you see in your browser is the static version. You can use the back button to get back to the Manila version of the page.<br><br>
+<b>More about automatic rendering</b><br><br>
+	Automatic rendering has some additional features designed to ensure that the static version of your site is in synch.<br><br>
+	When you update your home page, the calendar version of your home page is also re-rendered.<br><br>
+	Even when you use Manila Express your home page is automatically re-rendered.<br><br>
+<b>Pointers</b><br><br>
+	See <a href="serverSetup.html">How to Set Up Static Rendering for Manila Sites</a> if you're a server manager and want to enable static rendering on your server.<br><br>
+	See <a href="caseStudy.html">Static Rendering Case Study</a> for how one existing site was converted to a statically rendered site.<br><br>
+	See <a href="developersGuide.html">Developer's Guide to Static Rendering</a> for more about creating multiple renderings and customizing how your site is rendered.<br><br>
+<b><hr>Questions and Answers</b><br><br>
+	Following are some questions managing editors may have about static rendering. If there are common questions not answered here, we'll update this page.<br><br>
+	<i>What if I want people to go to my static site, but I still want them to be able to use the discussion group in my Manila site?</i><br><br>
+	For this to work, both sites need to be public. If you're already allowing people to use your discussion group, then there's nothing you need to change.<br><br>
+	For instance, if you have a link to your discussion group in your navigation, it will still point to your discussion group from the static version.<br><br>
+	Static rendering is smart about what pages are static and which are dynamic only. If you link to your discussion group, the link will point to your Manila site, even when browsing the dynamic version. If you link to a page in your site structure, the link will point to the static version when you're browsing the static version. It will point to the Manila version when you're browsing the Manila version.<br><br>
+	<i>How do I make it so that you when you click on the site name at the top of the page, you always go to the static version, even if you're in the Manila version?</i><br><br>
+	You can edit your template so that the link always points to the static version. Use a full URL, such as http://www.mysite.com/, rather than a partial URL such as /.<br><br>
+	If, on the other hand, you want to go to the home page of the version you're looking at, do the opposite, use a partial URL minus the domain name.<br><br>
+	<i>My Manila site is at editorial.mysite.com, but the static version is at www.myserver.com/mysite/ -- how do I need to edit my navigation and shortcuts to make links work in both places?</i><br><br>
+	There's nothing you need to do -- Manila automatically translates links for you so they work correctly in both places.<br><br>
+	<i>Why is there no membership box in the static version?</i><br><br>
+	The static version doesn't know if you're a logged-in member or not. The static site has no concept of membership at all. Rendered pages are the same for everyone, for editors, members, and non-members.<br><br>
+	<i>Can I use surveys in the static site?</i><br><br>
+	Surveys -- and other highly dynamic features -- are not available on the static site. However, as with the discussion group, you can link back to your Manila site and people can use surveys there.<br><br>
+	<i>My static site is at www.isp.com/mysite/ -- but I want it to be at www.mysite.com. How can I change that?</i><br><br>
+	Where your static site gets rendered to is up to the server manager -- since they control the servers, only they can specify where your site goes and what its URL is.<br><br>
+	If your agreement permits it, talk to the server manager about changing your URL. He or she may need to work with you on DNS issues, and may need to change where physically your site gets rendered. Unfortunately, there's no magic here: a DNS entry may have to be made new or changed, and the server manager may have to set up a virtual host in Apache or WebSTAR or whatever server is serving the static sites. Since Manila can make no assumptions about how to do these things, there is no general automatic solution.<br><br>
+	<i>What about pictures? Shouldn't they be served by a static server also?</i><br><br>
+	To get the most benefit from static rendering, your server manager should have already set up static picture serving. These two features work together to serve all your static content from a static server.<br><br>
+	You should avoid using picture$ URLs when linking to or embedding your pictures. Use shortcuts whenever possible, or use the URL of the picture on the static picture server.<br><br>
+	Note to server managers: the static pictures server doesn't have to the same server as the static site server, but it can be.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$3496"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1">Prev | <a href="serverSetup.html" title="How to Set Up Static Rendering for Manila Sites">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">staticRendering</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Tuesday, March 28, 2000 at 2:44:15 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

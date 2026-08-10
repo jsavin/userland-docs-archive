@@ -1,0 +1,216 @@
+<html>
+  <head><title>Frontier as a DG message editor</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Frontier as a DG message editor</h2>
+                    <p><h4><a name="1">Overview</a></h4><p><p>
+
+	This page documents a new Frontier suite, suites.dg.<p><p>
+
+	It allows you to create and edit Discussion Group messages with Frontier's built-in outliner. <p><p>
+
+	It builds on the <a href="http://www.xmlrpc.com/discuss/msgReader$181">interface</a> we released thru XML-RPC.Com in August 1999.<p><p>
+
+<h4><a name="2">How it works</a></h4><p><p>
+
+	The suite adds a menu to Frontier's menu bar called DG. It contains commands that create a new message, respond to a message, or edit an existing message. <p><p>
+
+	When you save the outline containing the message it automatically transmits the message to the server. Editing is easier than it's ever been, and (key point) users of this tool only need to understand how the DG works, they don't have to understand the website framework.<p><p>
+
+<h4><a name="3">The road to Corazon</a></h4><p><p>
+
+	We're working on a new application, codenamed Corazon, that makes this even simpler. Instead of accessing the commands thru a Frontier suite, in Corazon, these operations are wired into the File menu. But Corazon isn't yet ready for distribution, so we're taking this half-step, to introduce the functionality to the Frontier community earlier than it would otherwise be possible.<p><p>
+
+	We invite other Frontier users to explore the idea of outliner-based editing of discussion group messages. You can start using this code today, set up a workgroup, show other people you work with how to do this. Get feedback, and share that with us. We're going to grow the Frontier community to include lots of writers. This is the next step down that path.<p><p>
+
+<h4><a name="4">How to install</a></h4><p><p>
+
+	Download the software thru this <a href="http://frontier.userland.com/discuss/msgReader$1271">page</a>.<p><p>
+
+	Jump to suites.dg. Run dg.install. <p><p>
+
+	Choose DG from the Suites sub-menu of the Main menu. A new menu called DG should appear in your menu bar.<p><p>
+
+<h4><a name="5">One DG, to start</a></h4><p><p>
+
+	As it ships, suites.dg only knows how about the <a href="http://www.xmlrpc.com/discuss/">XML-RPC.COM DG</a>. We'd like to, at first, concentrate the messages there so other people can watch the progress in the Frontier community. Our goal is to build compatibility with other editing tools, and by concentrating on that forum, we help further that goal, we hope.<p><p>
+
+	I started a <a href="http://www.xmlrpc.com/discuss/msgReader$348">thread</a> on XML-RPC.COM, writing the message with suites.dg, of course. <i>You can do the same!</i><p><p>
+
+<h4><a name="6">Terminology note</a></h4><p><p>
+
+	We use the term "story" and "message" interchangably. A story is a message and vice versa. I tried to change it to call them messages but I kept thinking of them as stories. Sorry for the confusion!<p><p>
+
+<h4><a name="7">Creating a message</a></h4><p><p>
+
+	To create a new message, choose New Story from the DG menu. A dialog asks for the title of the message. Enter the title and click on OK. A dialog asks for your password (it's remembered). Enter it and click on OK. Watch the Frontier about window, you can see a TCP exchange with the server. A new message is created on the DG, a window opens on your system. Start typing. Choose Save Story from the DG menu. Another TCP exchange. Type some more, save again. Any time you want to see what the message looks like on the server, choose View in Browser from the DG menu.<p><p>
+
+<h4><a name="8">Local messages</a></h4><p><p>
+
+	Every message you create is stored locally in user.dg.stories. Each message is a table containing information about the story and an outline containing the text. All the commands in the DG operate on the current story. Bring either the outline or the table to the front to make a story the current story, or choose it from the Local Stories sub-menu.<p><p>
+
+<h4><a name="9">Rendering</a></h4><p><p>
+
+	Before your outline is saved, it is rendered. This happens invisibly, you don't have to think about it or even be aware that it's happening. But if you decide you want to do something fancier than the default, you can write your own renderer.<p><p>
+
+	They work exactly like <a href="storyReader$280.html">outline renderers</a> in Frontier's website framework. Renderers take a single parameter, the address of an outline. A <a href="http://docserver.userland.com/target/set">target.set</a> has already been done on the outline when the renderer gets control. The outline is a copy of the original, the renderer is allowed to modify the outline, the changes will be tossed by the caller.<p><p>
+
+	user.dg.prefs.renderOutlineWith specifies the rendering script. It can be a string, an address or a script. If it's a string, we first look for a renderer with that name in user.html.renderers. If it's not there, we look in suites.dg.data.renderers. If it's an address, we dereference the address to find the renderer. It can also be a script, in which case it runs when rendering is demanded.<p><p>
+
+	Each message can also contain a renderOutlineWith value to over-ride the global default. As described above, it can be a string, address or script.<p><p>
+
+<h4><a name="10">Processing macros</a></h4><p><p>
+
+	After rendering and before uploading we run the text thru <a href="http://docserver.userland.com/html/processMacros">html.processMacros</a>.<p><p>
+
+	Any text inside &#123;curly braces} is evaluated before uploading.<p><p>
+
+	Further, we evaluate the macros in the context of the table containing the local message, so any values you place in that table can be picked up when the outline is uploaded. You can even put scripts in the table and call them from the outline. This is really nice self-containment.<p><p>
+
+<h4><a name="11">Enclosures (design only)</a></h4><p><p>
+
+	<i>This feature is not implemented. This is a proposed design for the feature.</i><p><p>
+
+	An optional sub-item in a local message table is called "enclosure". It can be a filespec, a string, an address or any other kind of object.<p><p>
+
+	If it's a filespec, it points to a file that's to be enclosed with the message. When we save the message we check the mod date on the file, if it's been modified a separate call to save the enclosure is sent to the server.<p><p>
+
+	If it's a string, we coerce it to a filespec and then process it as above.<p><p>
+
+	If it's an address we enclose the object from the Frontier object database pointed to by the address. As with files, we watch mod dates to determine, on saving, if the file needs to be uploaded.<p><p>
+
+	If it's any other kind of object, we pack the object and send it as the enclosure. This is the way around the old "Fat Pages" dilemma, that whatever needed to be stored on the server had to be stored (and possibly running) on the server rendering the fat page. This way you can manage code and data that does not have to be running in the rendering envrionment.<p>
+<p><a href="http://frontier.userland.com/discuss/msgReader$1199"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, September 5, 1999 at 9:33:38 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

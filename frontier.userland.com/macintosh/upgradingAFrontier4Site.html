@@ -1,0 +1,329 @@
+<html>
+  <head><title>Upgrading a Frontier 4 Site</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="nirvanaFilterSource.html" title="Nirvana Filter Plugin Source Release">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">macintosh</a></font></td></tr></table></p>
+                    <h2>Upgrading a Frontier 4 Site</h2>
+                    <p><p><b></b>
+<p>This page was originally written by Philippe Martin, <a href="mailto:flip@mail.dotcom.fr">flip@mail.dotcom.fr</a>, and has been edited for inclusion here.
+<p><b>1 - Export the site from Frontier 4.</b>
+<p>In Frontier 4, choose Export from the Main menu. If your site is very large,
+<p>you may need to increase Frontier's memory allotment.
+<p>
+<p>Alternatively, you could use Batch Export from the Main menu.
+<p>Batch Export creates a folder called "Batch Exporter" in your Frontier folder.
+<p>The Batch Exporter folder contains sub-folders which contain exported objects.
+<p>
+<p>Note: If you keep macros, renderers and templates in user.html, don't 
+<p>forget to export those too.
+<p><b>2 - Import the site into Frontier 5.</b>
+<p>If you exported your sites manually or via Batch Export,
+<p>you'll have to import them manually into Frontier 5.
+<p>Choose Open from Frontier's File menu and import each website in turn.
+<p>
+<p>Important: import your sites into the root.websites table, not into user.websites
+<p>(which doesn't exist anymore).
+<p>
+<p>If you used Batch Export, you'll have a lot of exported objects that aren't websites.
+<p>Don't import those unless they are your macros or other support files.
+<p>In other words, just import your own objects --
+<p>don't over-write UserLand's parts of the Frontier 5 root with Frontier 4 versions
+<p>of the same object.
+<p>
+<p>Note: you may need to give Frontier 
+<p>extra memory before importing very large objects.
+<p>
+<p>After importing your websites, check to make sure that no objects
+<p>were placed in a table at user.websites. If so, move them.
+<p>
+<p>If a table was created at user.websites, delete the table.
+<p><b>3 - Create a #prefs table.</b>
+<p>Create a #prefs table at the main level of your site's table. This new table will hold your site's
+<p>directives which were in the site table in version 4.
+<p>
+<p>Move your site's directives (such as #link, #text, #meta, and so on)
+<p>into #prefs. This is optional, so a directive outside of #prefs will
+<p>still be found by Frontier, but your site table will look much cleaner
+<p>if you do so.
+<p>
+<p>Directives placed in the #prefs table do not need to be prefixed with a # character.
+<p>You can rename #alink as alink, and so on. Either way is fine: it's up to you.
+<p><b>4 - Rename some tables.</b>
+<p>You will wish to rename <a href="../reference/environment/tools.html">Tools</a> to "#tools,"
+<p>"images" to "#images," and <a href="http://frontier.userland.com/macintosh/tree$2.5.3.2.7">Glossary</a> to "#glossary" so they will appear 
+<p>sorted with #prefs, #filters, and so on.
+<p><b>5 - Update your macros.</b>
+<p>With version 4, the data to work with while rendering a page was in
+<p>html.data.page. In Frontier
+<p>5, this table is usually at websites.["#data"].
+<p>You may wish to bookmark this now.
+<p>
+<p>Your macros can get the address of the current page data table by
+<p>getting the address stored in html.data.adrPageTable. This
+<p>will usually, but not always, point to websites.["#data"].
+<p>
+<p>Your macros will have to reflect this change.
+<p>
+<p>For example, you may have macros which get some directives from the rendered
+<p>page, or which work on the rendered text. In Frontier 4, a macro may have had a line like:
+<p><pre>
+local (title = html.data.page.title)
+</pre>
+<p>
+<p>The above won't work in Frontier 5.
+<p>Instead, use the value at html.data.adrPageTable to get the value of a directive.
+<p>In your macro, near the top, include a line like this:
+<p><pre>
+local (adrPageTable = html.data.adrPageTable)
+</pre>
+<p>
+<p>Then, to get the title, use a line like this: 
+<p><pre>
+local (title = adrPageTable^.title)
+</pre>
+<p>
+<p>Don't forget to change your macros in your user.html.macros table, too.
+<p>
+<p>Some of your scripts may use hardcoded paths to objects in your site's table.
+<p>In these cases, you'll have to correct them. You can just replace every reference
+<p>to "user.websites." with "websites."
+<p>
+<p>Finally, the toys suite was replaced by new verbs. So if your macros use
+<p>toys verbs, you'll have to change them to use the new verbs. You can read the
+<p><a href="../stories/storyReader$130.html">Details of changes in suites.toys</a> and change them by hand.
+<p>Or you can try Philippe Martin's
+<p><a href="http://www.mose.com/flip/frontier/cleanup_toys.html">cleanUpToys</a>
+<p>suite.
+<p><b>6 - Update your #filters.</b>
+<p>There have been some changes regarding filters.
+<p>
+<p><ol>
+<p><li>The firstFilter is new. This is called before a page is rendered,
+<p>and may be used to add or change data in the page data
+<p>table (or anything else). You can copy it from
+<p>html.data.newSiteTemplate.#filters.firstFilter and paste it
+<p>into your site's #filters table.
+<p>
+<p><li>Filters now take the address of the page data table as
+<p>parameter (usually called adrPageTable in the filters, it's the only parameter).
+<p>So if from a filter you
+<p>refered to html.data.page.xxx, now you'll want to use adrPageTable^.xxx.
+<p>You must add this parameter to your filter's "on firstFilter," "on pageFilter," and "on finalFilter" lines.
+<p>
+<p>Note: by default, firstFilter and pageFilter may be created
+<p>with adrPageData as parameter name. Since this is the name of the
+<p>directive used by fat pages, it may lead to problems when rendering a 
+<p>fat page.
+<p>To avoid problems, change the parameter name to adrPageTable.
+<p>
+<p>You might write:
+<p><pre>
+on finalFilter (adrPageTable)
+&nbsp;&nbsp;&nbsp;html.addPageToGlossary (adrPageTable)
+&nbsp;&nbsp;&nbsp;return (true)
+</pre>
+<p>
+<p><li>If you used Phil Suh's macroErrorLog script, you can remove its call
+<p>from your final filter, because macro error reporting is a new feature of
+<p>Frontier 5.
+<p>
+<p><li>You may add html.addPageToGlossary (adrPageTable) to your
+<p>#pageFilter. This new verb will add pages to your site's glossary as they are published. Don't forget
+<p>to remove its old equivalent.
+<p></ol>
+<p>
+<p>Note: make sure your #filters table is in the 
+<p>main table of your site, with the #ftpSite table.
+<p><b>7 - Update your #ftpSite.</b>
+<p>Make sure the #ftpSite table is in
+<p>your site's main table.
+<p>
+<p>URLs in your #ftpSite table should
+<p>begin with http://, file:///, etc. If they don't, Frontier will insert
+<p>http:// in front of them.
+<p><b>8 - Update your templates.</b>
+<p>Your templates may stay where they were under version 4.
+<p>
+<p>They can be in user.html.templates with a specific name, or
+<p>be called #template and live in your site's main table (or even in the
+<p>#prefs table). And if you used to hold them in another location by using
+<p>#indirectTemplate (i.e. a #template table in your site), it will still
+<p>work fine.
+<p>
+<p>If you call renderObject macros from your templates you'll have to
+<p>update them (see "Update your pages," below, for details).
+<p><b>9 - Update your glossary.</b>
+<p>The way glossaries work has been enhanced, but they remain backwards-compatible. You
+<p>still can add items by hand, in the same way as with Frontier 4, but the page
+<p>entries added by html.addPageToGlossary are different.
+<p>
+<p>Also, you can now have macro calls in glossary entries. If a glossary
+<p>value starts and finishes with a curly brace -- {} -- the text inside
+<p>it will be evaluated.
+<p>
+<p>You can rebuild your site's glossary by selecting it and
+<p>choosing Build Glossary from the Web menu. Your pages will then be
+<p>scanned for their title directive and the glossary will be rebuilt in
+<p>the new format.
+<p><b>10 - Update your pages.</b>
+<p>Maybe you used Phil Suh's useful
+<p>glossRename and glossTarget macros. A new macro called
+<p>glossSub now fills both these functions. It takes three parameters:
+<p>whatGlossEntry, whatText, and the optional whatTarget. So you may have
+<p>to replace glossRename and glossTarget with glossSub.
+<p>
+<p>Also, the imageRef macros can now take a new parameter, glossRef, that
+<p>allows you to make clickable images. So if you used to use Phil Suh's
+<p>glossImageRef macro, you can replace its calls with imageRef calls.
+<p>
+<p>If you use renderObject (), you'll have to change your object's
+<p>address, by removing "user" from them. If you want your site to be sharable,
+<p>you may prefer not to use hardcoded addresses.
+<p>
+<p>If your included object is in your #tools table, you would write:
+<p><pre>
+{renderObject (@html.data.adrPageTable^.tools^.objectName)}
+</pre>
+<p>
+<p>If your included objects is outside the #tools table but begins with a # character,
+<p>you would write:
+<p><pre>
+{renderObject (@objectName^)}
+</pre>
+<p>
+<p>Just remember that there is no such table as user.websites anymore, so all
+<p>references to that table must be modified.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$131"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="nirvanaFilterSource.html" title="Nirvana Filter Plugin Source Release">Prev</a> | Next | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">macintosh</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

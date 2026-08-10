@@ -1,0 +1,177 @@
+<html>
+  <head><title>Converting Websites to Run behind mainResponder</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Converting Websites to Run behind mainResponder</h2>
+                    <p><p><b>Overview</b>
+<p>Suppose you've been using Frontier 5.1 to serve dynamic websites using coreResponder or the websiteFramework responder. 
+<p>How do you change the website in order to run it from the Guest Databases folder?
+<p><b>Use a guest database</b>
+<p>The first thing to do is to move your website into a guest database.
+<p>Open the File menu/New sub-menu. Choose the last item, Object Database.
+<p>Create the file in the www sub-folder of the Guest Databases folder. 
+<p>The file's name must end with .root if it's going to be opened by mainResponder.
+<p>Copy/paste your website table into the new database and Save.
+<p><b>In #prefs, add flRender, set to true.</b>
+<p>This is the clue to mainResponder that this site is to be rendered thru the website framework. If this boolean weren't there, it would serve the objects without rendering them thru a template, evaluating macros and glossary refs, etc.
+<p><b>In #ftpSite, delete the folder item</b>
+<p>It's not necessary to have a folder entry in the #ftpSite.
+<p><b>In #ftpSite, set url to the correct URL for the site.</b>
+<p>If your server is running on www.myserver.com, and the database is at the top level of the www folder, in a file called helloWorld.root, and the website table is named mySite, then the URL would be: http://www.myserver.com/helloWorld/mySite/. (Note you can also refer to it as http://www.myserver.com/helloWorld.root/mySite/, but that exposes a detail you may not want to reveal, and it make the URL longer, and adds no extra information.)
+<p><b>In #prefs, add fileExtension, set to the empty string.</b>
+<p>mainResponder works most naturally if the URLs don't have file extensions. It knows what type to serve based on the type of the object. If your URLs must have extensions, you don't have to set this to the empty string, but many of our sites do.
+<p><b>In #prefs, add imageExtensions, set to false</b>
+<p>This tells the imageRef macro not to generate an extension, .gif or .jpg, for each image it processes.
+<p><b>Empty out #glossary. (The entries have extensions in them.)</b>
+<p>Open the #glossary table, Select-All and choose Clear from the Edit menu.
+<p><b>Rebuild the glossary.</b>
+<p>Put the table cursor on #glossary and choose Build Glossary from the Web menu.
+<p><b>Next steps</b>
+<p>You may want to connect to this database from <a href="../reference/mainResponder/mainResponderPrefs/domains.html">config.mainResponder.domains</a>.
+<p>You may want to automatically open it at startup by including it in <a href="../reference/environment/guestDatabases/userDatabases.html">user.databases</a>. If you do so, you can put a #startup script at the top level of the database and that script will run when the database opens.
+<p><b>Troubleshooting</b>
+<p>Depending on your setup you might start getting the following error message:
+<p>"Sorry! There was an error: Semaphore timer expired after 3600 sixtieths of a second."
+<p>Usually, this indicates that you haven't switched to no-semaphores rendering yet. This is a two-step process:
+<p>&nbsp;&nbsp;&nbsp;&nbsp;1) Make sure that all your dynamic sites use html.getPageTableAddress () rather than html.data.adrPageTable.
+<p>&nbsp;&nbsp;&nbsp;&nbsp;2) Once that's done, jump to user.html.prefs.useSemaphores and set it to false.
+<p>There's <a href="http://discuss.userland.com/msgReader$2338">more information</a> available about this on our Discussion Group.
+<p><b>Running behind other servers</b>
+<p>If you want to run Nirvana behind IIS or a Mac server such as WebSTAR, you can.
+<p>If IIS: get the latest copy of the <a href="http://www.scripting.com/frontier5/howtos/iisWsfPages.html">IIS Frontier DLLs</a>. Install the FrontierGetsEverything.dll filter DLL, so that Frontier handles all requests.
+<p>If a Mac server: download the latest copy of the <a href="http://208.208.207.81/frontierMirror/nirvanaFilter1.0b2.sit.hqx">W*API Nirvana Filter</a>. This filter causes all requests to get handled by Frontier.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$205"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

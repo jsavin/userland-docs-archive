@@ -1,0 +1,186 @@
+<html>
+  <head><title>mainResponder and Time</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="../siteHierarchy/index.html" title="siteHierarchy">Prev</a> | <a href="../serverStaticFilesWithMainResponder.html" title="How to Serve Static Files with mainResponder">Next</a> | <a href="../index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponder</a></font></td></tr></table></p>
+                    <h2>mainResponder and Time</h2>
+                    <p><p><b>Overview</b>
+<p>Along with searching, time is one of the two primary interfaces for accessing web-based information. Think about it. News pages are based on time, we show the stories for a given day and archive them on a monthly basis. Same with discussion groups and electronic mail. 
+<p>Time is implemented in mainResponder by providing a standard way of organizing temporal information, and by providing a central routine for navigation thru time. In the compatibility between these two components there's a lot of built-in power.
+<p><b>The standard data structure</b>
+<p>A calendar is stored in Frontier's object database in a nested structure of tables and sub-tables. At the top level are tables for each year. Nested under each year is a table for each month and any kind of data for a single day. So it's a set of tables containing tables containing a collection of any kind of data that represents days. 
+<p>Each year's table is represented by the four-digit number of the year, 1997, 1998, 1999, 2000, 2001, etc. Each month's table is represented by a two-digit zero-padded month number: 01, 02.. 10, 11, 12. Each day's table is represented by a two-digit zero-padded day number: 01, 02.. 30, 31.
+<p><b>We deal in days</b>
+<p>mainResponder's view of time, as it is currently implemented, goes no deeper than days. It is possible however, to implement any view of a day that makes sense, and create reusable routines for managing those structures. 
+<p>We do exactly that both in Scripting News and the Discussion Group. Each has a different view of what a day is. Scripting News thinks of a day as an outline, and the DG thinks of a day as a table containing links to all the messages for that day. 
+<p>These are very different approaches, but both are compatible with the structure required by mainResponder.calendar.draw.
+<p><b>mainResponder.calendar.draw</b>
+<p>We've implemented a single highly-configurable routine that knows how to display an HTML table representing one of these calendar database structures.
+<p>mainResponder.calendar.draw takes a lot of parameters, all of which have default values. In each of the sections below we explain one of those parameters.
+<p><b><hr>adrcalendar</b>
+<p>The address of the calendar in the database. To browse the calendar for the discussion group, set this to @discuss.calendar. Default: nil.
+<p><b>urlprefix</b>
+<p>A string, it's used in constructing the URLs that each day points to. It will generally point to a page that knows how to display the data stored for a single day. Default: "".
+<p><b>colwidth</b>
+<p>The width, in pixels, of a calendar column. Default: 32.
+<p><b>rowheight</b>
+<p>The height, in pixels, of a calendar row. Default: 22.
+<p><b>tableborder</b>
+<p>The border attribute for the &lt;table> we generate. Default: 0.
+<p><b>bgcolor</b>
+<p>The background color for each cell. If no background color is desired (for example, if you're using a background graphic for the page) set this to nil. Default: nil.
+<p><b>monthYearTemplate</b>
+<p>The string of text that will enclose the month and year in the calendar display. The month and year (e.g. November 1998) will replace the three asterisks. If you don't want the month and year to display, it's OK to enclose it in an HTML comment.
+<p>Default: "&lt;font size=\"+2" face="helvetica,arial" color="black">&lt;b>&lt;center>***&lt;/center>&lt;/b>&lt;/font>".
+<p><b>dayNameTemplate</b>
+<p>The string of text that will enclose each day name in the rendered table.
+<p>Default: "&lt;font size=\"-1" color="gray">&lt;center>****&lt;/center>&lt;/font>".
+<p><b>dayTemplate</b>
+<p>The string of text that will enclose each day number.
+<p>Default: "&lt;font size=\"+0" color="black">&lt;center>&lt;b>****&lt;/b>&lt;/center>&lt;/font>".
+<p><b>curdate</b>
+<p>This value determines which month will be displayed and which day will be highlighted in the display. The assumption is that this is the day that is being displayed elsewhere on the page. No link is generated to this day. It appears in &lt;b>bold&lt;/b>.
+<p>Default: clock.now ().
+<p><b><hr>Demo</b>
+<p>Here's a call to mainResponder.calendar.draw that displays this calendar using most of the defaults:
+<p>{mainResponder.calendar.draw (@discuss.calendar, urlprefix:"http://discuss.userland.com/$")}
+<p>The full source code for a calendar application is in htmlInterfaces.root, in the discussionGroup table. Also look in mainResponder.discuss for calls into mainResponder.calendar.
+<p><b><hr>Other mainResponder.calendar routines</b>
+<p>mainResponder.calendar.getAddressDay (adr) -- Given the address of an object in a calendar structure, return the date that the address corresponds to.
+<p>mainResponder.calendar.getDayAddress (adrcalendar, d, flcreate=true, objtype=tabletype) -- Given a date, return the address of the object, in the indicated calendar structure, for that day. If flcreate is true, then it will create as many tables as needed to represent the date. objtype is the type of the object that you're storing to represent each day.
+<p>mainresponder.calendar.getMostRecentDay (adrcalendar) -- Returns the date of the most recent element in the calendar.
+<p>mainresponder.calendar.getLinks (adrcalendar, theDay, url, startTime) -- Get next month and prev month links for a calendar for this day. startTime is the first valid date for which a link can be generated.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$256"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="../siteHierarchy/index.html" title="siteHierarchy">Prev</a> | <a href="../serverStaticFilesWithMainResponder.html" title="How to Serve Static Files with mainResponder">Next</a> | <a href="../index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponder</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

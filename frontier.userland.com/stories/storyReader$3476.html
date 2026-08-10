@@ -1,0 +1,383 @@
+<html>
+  <head><title>Frontier 6.2 Kernel Change Notes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Frontier 6.2 Kernel Change Notes</h2>
+                    <p>Frontier 6.2 is currently in beta. Registered Frontier users can obtain a copy of the most recent beta version from our support site.<p>
+
+<b>Frontier 6.2b18 change notes</b><p>
+
+<ul>
+<li>Fixed a scoping bug related to the one fixed in 6.2b16.</li><p>
+
+<li>Fixed a bug that would crash Frontier if you tried to access a non-existant table item or record item with a name or key longer than 127 characters.</li>
+</ul><p>
+
+<b>Frontier 6.2b17 change notes</b><p>
+
+<ul>
+<li>A bug in the TCP code of the Mac version was fixed. It was responsible for the "-3155 -- Call issued in wrong state" error sometimes returned by several of the TCP read/write kernel verbs.</li>
+</ul><p>
+
+Note: The Windows version of 6.2b17 is identical to 6.2b16 except for the version number.<p>
+
+<b>Frontier 6.2b16 change notes</b><p>
+
+<ul>
+<li>If you attempt to close the top-level table window of a guest database by clicking the window's close box or selecting the Close command from the File menu, the window will actually be hidden and the database will not be closed. Note: To really close the database (without saving changes), hold down the shift key while clicking the close box.</li><p>
+
+<li>When editing tables through Frontier's GUI, item names are no longer limited to 32 characters. The general limit on table item names of 255 characters is still in place.</li><p>
+
+<li>The kernel versions of mainResponder.calendar.getFirstDay and mainResponder.calendar.getLastDay didn't work properly with calendar entries that weren't tables. This bug has been fixed.</li><p>
+
+<li>Mac version: In some cases, TCP connections would not get shut down properly, slowly eating up resources and possibly stopping the webserver from accepting connections.</li><p>
+
+<li>Mac version: Fixed a bug in tcp.openStream where a refused connection would return a bogus error message about a passed buffer not being big enough.</li><p>
+
+<li>Fixed a scoping bug related to assignments inside local() statements.</li><p>
+
+<li>Windows version: Eliminated a possible source for threading-related crashes in the code that manages the scripterror window.</li>
+</ul><p>
+
+<b>Frontier 6.2b15 change notes</b><p>
+
+<ul>
+<li>Two bugs in the new TCP code for the Mac version were fixed: The tcp.openStream and tcp.listenStream kernel verbs would sometimes report bogus error messages.</li><p>
+
+<li>The mainResponder.calendar.draw verb got a new optional string parameter, cssPrefix. If it's non-nil, class attributes will be added to several elements of the calendar HTML. The class names are prefixed with the string specified by cssPrefix.</li><p>
+
+<li>The following mainResponder.calendar verbs were kernelized: mainResponder.calendar.getAddressDay, mainResponder.calendar.getDayAddress, mainResponder.calendar.getFirstAddress, mainResponder.calendar.getFirstDay, mainResponder.calendar.getLastAddress, mainResponder.calendar.getLastDay, mainResponder.calendar.getMostRecentAddress, mainResponder.calendar.getMostRecentDay, mainResponder.calendar.getNextAddress, mainResponder.calendar.getNextDay, and mainResponder.calendar.navigate.</li><p>
+
+<li>If the expression governing the branching of the "if" statement or one of the operands of the "and" or "or" operators can not be coerced to a boolean, an error will be generated. Due to a bug, fixed in this release, the error message could not be properly captured with a "try" statement: Accessing "tryerror" in the "else" branch would yield a "tryerror not defined" error.</li>
+</ul><p>
+
+<b>Frontier 6.2b14 change notes</b><p>
+
+<ul>
+<li>
+Fixed a bug in the database code that would lead to excessive growth of databases that get saved a lot. The bug was originally introduced in 6.2a9, but it did not have a noticeable long-term effect until the database optimizations in 6.2b13 were made.</li>
+</ul><p>
+
+<b>Frontier 6.2b13 change notes</b><p>
+
+<ul>
+<li>Another optimization was made to the new database code introduced in 6.2a9. The result is that even when relaunching Frontier after a crash, opening of databases should be just as fast as during a normal launch.</li><p>
+
+<li>On Windows, threads would sometimes hang for no apparent reason. A related bug had been fixed in 6.2b9. This version fixes another bug. The problem should now be solved completely.</li><p>
+
+<li>Mac TCP bug: The Open Transport version of tcp.openStream would never return if you tried to connect to a port where nobody was listening. Now the kernel verb generates the appropriate error message.</li><p>
+
+<li>A bug in non-case-sensitive string comparisons was fixed: They did not work properly if you were looking for a string that contained high-ascii characters.</li><p>
+
+<li>Fixed a crashing bug in the html.neuterMacros verb.</li>
+</ul><p>
+
+Note: Versions 6.2b11 and 6.2b12 were internal releases only. <p>
+
+<b>Frontier 6.2b10 change notes</b><p>
+
+<ul>
+<li>A threading bug was fixed that was introduced in 6.2b9. It broke the script debugger. If you clicked the Debug button of a script window, the bar cursor would behave roughly as if you had clicked the Follow button.</li><p>
+
+<li>Frontier's XML compiler now consistently decodes &amp;gt; to &gt; in content sections as required by the XML 1.0 spec. It's theoretically possible that existing scripts may have relied on this bug, so that they will need to be fixed, too.</li><p>
+
+<li>When encoding XML-RPC requests, Frontier emitted &lt;i2&gt; tags for the 'short' datatype even though this tag never made it into the official XML-RPC spec. We now use the &lt;i4&gt; tag instead.</li><p>
+
+<li>A new kernel verb named <a href="http://docserver.userland.com/tcp/writeFileToStream">tcp.writeFileToStream</a> was added for optimized sending of files over a TCP connection. This verb eliminates the requirement to read the whole file into memory before serving it. In a future version, the kernel implementation of this verb will be used to improve Frontier's performance when serving static disk-based content.</li><p>
+
+<li>Several bugs resulting in error messages or even crashes were fixed in the new TCP layer of the Mac version. Affected kernel verbs include tcp.readStream, tcp.writeStream, tcp.statusStream, tcp.myAddress, and inetd.supervisor. Also, tcp.addressToName now strips trailing dots from the returned domain name for better backward compatibility with previous versions.</li><p>
+
+<li>Fixed a rare crashing bug related to the detection of invalid outlines.</li>
+</ul><p>
+
+<b>Frontier 6.2b9 change notes</b><p>
+
+<ul>
+<li>On Windows, threads including the agent thread would sometimes hang for no apparent reason. This was due to a timing bug which has been fixed in this version.</li><p>
+
+<li>The PowerPC Mac version has a new TCP layer, rewritten from scratch in Open Transport native code. We are no longer relying on the GUSI socket library or the ancient MacTCP APIs. This should take care of most if not all TCP-related stability problems in the Mac version of Frontier. The new TCP code requires Open Transport 1.1.1 or later. All existing scripts should continue to work as is -- if not, it's a bug and should be reported as such. (If you are running this version on a 68k Mac, the old networking code will be used.)</li><p>
+
+<li>IP address control on PowerPC Macs. If you wish to use this new feature, add an item to user.inetd.config.http called ip, a string containing the dotted IP address that you want Frontier to listen on (something like 102.20.78.207). Restart Frontier for the change to take effect. Two built-in verbs were updated to support the new kernel feature, tcp.listenStream and inetd.startOne, included in the Required Glue Scripts folder.</li>
+</ul><p>
+
+Note: Version 6.2b8 was an internal release only.<p>
+
+<b>Frontier 6.2b7 change notes</b><p>
+
+<ul>
+<li>In mainResponder.calendar.draw, fixed a HTML 4.0 Transitional validation problem: The &lt;tr&gt; tags no longer have a height attribute. Instead, the height is now specified in the first &lt;td&gt; tag of every row. The generation of HTML code was slightly streamlined to make the output a little more compact.</li><p>
+
+<li>Three new parameters were added to mainResponder.calendar.draw for easier localization of the calendar: firstDayOfWeek is an optional number between 1 and 7 (inclusive) that determines which day of week will be displayed in the first column of the calendar. The default is 1, i.e. Sunday.  adrMonthNamesList is the optional address of a list of month names. The default is nil, meaning the kernel should call date.monthToString instead of trying to access the list. 
+adrAbbrevDayOfWeekNamesList is the optional address of a list of abbreviated names of week days. The default is nil, meaning the kernel should call date.dayOfWeekToString instead of trying to access the list. If none of these parameters are used, the verb behaves as before.</li><p>
+
+<li>Re-enabled the COM server in the Windows version. It was accidentally turned off during the early 6.2 alpha phase.</li><p>
+
+<li>Thread scheduling: When the system tick count wraps around (about every 16.5 days on Windows), some threads would never be awakened again by Frontier's process scheduler. Frontier now handles the wrap-around correctly.</li><p>
+
+<li>A likely cause for random crashes during quitting was eliminated from the kernelized webserver code.</li>
+</ul><p>
+
+<b>Frontier 6.2b6 change notes</b><p>
+
+<ul>
+<li>Closed a security hole in the html.neuterMacros kernel verb that was introduced in 6.2a9. It was possible for unauthorized parties to obtain read access to the object database. Also, floating point numbers have been added to the set of legal constants for safe macros and a bug was fixed that would trigger an assertion failure when trying to include unary operators (such as "not" or "-") in a safe macro.</li><p>
+
+<li>Fixed bug in the code for the scripterror window that would sometimes crash Frontier if multiple threads tried to manipulate the window simultaneously.</li><p>
+
+<li>Fixed bug in the code that executes website framework macros that would sometimes crash Frontier while quitting.</li><p>
+
+<li>Fixed possible cause for hung threads in the Win32-specific part of the tcp.writeStringToStream kernel verb.</li>
+</ul><p>
+
+<b>Frontier 6.2b5 change notes</b><p>
+
+<ul>
+<li>Fixed a few long-standing bugs that may have been responsible for database corruption.</li><p>
+
+<li>Improved detection and prevention of database corruption.</li>
+</ul><p>
+
+Note: Versions 6.2b2, b3, and b4 were internal releases only.<p>
+
+<b>Frontier 6.2b1 change notes</b><p>
+
+<ul>
+<li>After disabling some debugging code, opening of highly fragmented databases should now be much faster.</li><p>
+
+<li>Improved database reliability by flushing the system file buffers after changing the database headers.</li><p>
+
+<li>Optimized packing of database objects, which should also speed up saving of databases.</li><p>
+
+<li>On Windows, we slightly changed our strategy for accepting incoming connections to eliminate a racing condition that would sometimes crash Frontier. This also solves the problem introduced in 6.2a13 where Windows95 systems would complain about a missing ws2_32.lib when trying to launch Frontier.</li><p>
+
+<li>Fixed a bug in the webserver.util.parseHeaders kernel verb: We would try to create a cell in the header table using the empty string as the name, if the HTTP request consisted of just the request line.</li>
+</ul><p>
+
+<b>Frontier 6.2a15 change notes</b><p>
+
+<ul>
+<li>Saving of databases has been optimized. We believe there's room for further improvements in this area.</li><p>
+
+<li>Fixed a bug in the html.neuterMacros parser: Macros that consist of nothing but whitespace aren't neutered anymore, restoring the behavior defined in Frontier 6.1.</li><p>
+
+<li>Fixed two potential crashing bugs in the improved code for handling incoming TCP/IP connections (mentioned in the 6.2a13 change notes).</li><p>
+
+<li>Disabled some of the debugging code for optimized opening of databases with the result that closing of databases should no longer be slower than it was in previous release versions.</li>
+</ul><p>
+
+<b>Frontier 6.2a14 change notes</b><p>
+
+<ul>
+<li>Windows version: Fixed bugs introduced in 6.2a13 that would sometimes crash Frontier if we received a new webserver request while quitting.</li><p>
+
+<li>Windows version: The changes for improved management of incoming TCP/IP connections in 6.2a13 contained a bug that would sometimes lead to Frontier's built-in webserver failing to process requests after a while.</li><p>
+
+<li>Windows version: Assertion failures should now always be properly reported in a message box. Previously, Frontier would sometimes just beep at you and seemingly lock up.</li>
+</ul><p>
+
+<b>Frontier 6.2a13 change notes</b><p>
+
+<ul>
+<li>Version 6.2a9 had new code to speed up opening of highly fragmented databases, but it turned out that the new code contained a fatal bug. The bug has been fixed and we re-enabled the optimized code in this version. Since we still include a lot of debugging checks to better detect database corruption, opening of databases won't actually be any faster in this version. In fact, closing databases will actually be slower than in previous versions due to the debugging code.</li><p>
+
+<li>Handling of incoming TCP/IP connections has been improved. Especially on Windows, this should reduce the number of refused connections under high system load.</li><p>
+
+<li>Fixed a bug in the callScript kernel verb: If the parameter list for the script to be called contained addresses, these wouldn't resolve properly in some cases.</li>
+</ul><p>
+
+Note: Versions 6.2a11 and 6.2a12 were internal releases only.<p>
+
+<b>Frontier 6.2a10 change notes</b><p>
+
+<ul>
+<li>An attempt at installing 6.2a9 on one of our servers revealed a problem in the the new database management logic. We removed 6.2a9 from this site and replaced it with 6.2a10. While this version still includes the improved error detection and reporting for corrupt databases, it does not include the changes that will eventually speed up opening of databases.</li>
+</ul><p>
+
+<b>Frontier 6.2a9 change notes</b><p>
+
+Note: This version was only available for a couple of hours. It was not publicly announced.
+<ul>
+<li>This version is the first one in a long time that contains fundamental changes to the low-level database code. Opening large and highly fragmented databases becomes very slow over time. We have added code that greatly speeds up this operation, however this version still includes extensive debugging checks in order to more easily detect database corruption. Therefore, opening databases will not actually be any faster until we disable the debugging code in one of the next alpha versions when we have sufficient confirmation that the new code works in the real world. This optimization required a minor change to the database format, but previous versions will still be able to read databases that have been used with 6.2a9. This version also comes with improved detection and reporting of corrupt databases.</li><p>
+
+<li>The parser in the html.neuterMacros routine has been greatly improved. It's now possible to include much more complicated macros in Manila pages. See <a href="storyReader$3281.html">Extended Safe Macros in Frontier 6.2</a> for the details.</li><p>
+
+<li>Five new kernel verbs:  <a href="http://docserver.userland.com/op/getExpansionState">op.getExpansionState</a>, <a href="http://docserver.userland.com/op/setExpansionState">op.setExpansionState</a>, <a href="http://docserver.userland.com/op/getScrollState">op.getScrollState</a>, <a href="http://docserver.userland.com/op/setScrollState">op.setScrollState</a>, and <a href="http://docserver.userland.com/table/getSortOrder">table.getSortOrder</a>.</li><p>
+
+<li>Webserver bug fixes: Fixed a cross-platform multi-threading bug that was a likely cause for the webserver to stop responding after operating normally for some time. Made a few Windows-specific changes to the TCP/IP layer that should reduce the number of refused connections during periods of high load. Frontier no longer crashes if you try to manage more than 255 concurrent TCP/IP connections. Fixed a bug in the webserver.server kernel verb so that it handles future-style request lines of the form "POST http://localhost/RPC2 HTTP/1.0" correctly.</li><p>
+
+<li>Fixed two bugs in the XML parser: We now decode &amp;lt; before &amp;amp; in CDATA sections. The whitespace characters between an attribute name and the following equal sign are no longer interpreted to be part of the attribute name.</li><p>
+
+<li>Fixed two crashing bugs in Frontier's MacBird runtime environment.</li><p>
+
+<li>Fixed a crashing bug in the low-level code for UserTalk error handling. It was usually triggered when processing website framework macros.</li><p>
+
+<li>The string.padWithZeros kernel verb is no longer limited to result strings of no more than 255 characters. If you tried to create longer result strings, it would sometimes crash.</li><p>
+
+<li>Miscellaneous minor optimizations.</li>
+</ul><p>
+
+Note: Versions 6.2a7 and 6.2a8 were internal releases only.<p>
+
+<b>Frontier 6.2a6 change notes</b><p>
+
+<ul>
+<li>A new outliner verb, <a href="http://docserver.userland.com/op/getSubOutline">op.getSubOutline</a>, gets the current headline and its subheads as a string.</li>
+</ul><p>
+
+<b>Frontier 6.2a5 change notes</b><p>
+
+<ul>
+<li>user.callbacks.opReturnKey. This table contains scripts that are called when the user hits the Return key in an outline to start a new line. In contrast to the scripts in user.callbacks.opStruct2Click, these scripts can not consume the event.</li><p>
+
+<li>system.environment.isPike. This boolean value is always false in Frontier. It was added in 6.2a5 to support a forthcoming UserLand product.</li>
+</ul><p>
+
+<b>Frontier 6.2a4 change notes</b><p>
+
+<ul>
+<li>In-memory object database rewrite. We ran Frontier under a profiling tool and found that for servers with large amounts of content it was spending up to 40 percent of its time in a single routine. On digging in a bit deeper, we understood why. We then did an overhaul of how Frontier stores object database structures in memory, eliminating the need to loop to find the parent table. In 6.2a4 there's a pointer from every in-memory object to the table that contains it. For computer science buffs, this changed an N-log-N search (where N is the number of nodes in memory) to a constant operation. That's a substantial improvement. The problem was that as N was getting large, Frontier was spending more and more of its time finding things. Now the performance in this area is uniform, it does not degrade as the in-memory content structure gets larger.</li><p>
+
+<li>Other performance enhancements. Our analysis tool also pointed to some easy-to-optimize routines that are critical to the performance of Frontier. These improvements will be felt in all aspects of Frontier usage, but are not as significant as the one explained above.</li><p>
+
+<li>IP address control on Windows NT. If you wish to use this new feature, add an item to user.inetd.config.http called ip, a string containing the dotted IP address that you want Frontier to listen on (something like 102.20.78.207). Restart Frontier for the change to take effect. Two built-in verbs were updated to support the new kernel feature, tcp.listenStream and inetd.startOne.</li><p>
+
+<li>user.callbacks.opStruct2Click. This table contains scripts that are called when the user double-clicks in an outline to expand or collapse. The script could fill in virtual sub-items just prior to expanding, or de-allocate resources on collapsing. The scripts in the opStruct2Click table must return true to consume the 2click operation, or return false to allow other scripts, and the kernel to have a shot at it. Here's an example of a simple callback script that displays the text of the line being expanded or collapsed in Frontier's About window:
+<pre>
+msg (op.getlinetext ());
+return (false) //don't consume
+</pre></li>
+</ul>
+<p><a href="http://frontier.userland.com/discuss/msgReader$3476"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, June 22, 2000 at 1:52:12 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

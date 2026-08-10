@@ -1,0 +1,173 @@
+<html>
+  <head><title>xml.aggregator</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="directory/7708.html" class="navigatorLink">Directory</a><p><a href="searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>xml.aggregator</h2>
+                    <p><b>Overview<a name="overview">&nbsp;</a><a href="xmlAggregator.html#overview" title="Permanent link to 'Overview' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The aggregator that appeared in the initial release of Radio UserLand has been brought into builtins.xml. This will allow us to include aggregation functions in other software, not just Radio.<br><br>
+	The new table is at system.verbs.builtins.xml.aggregator, and it's part of Frontier 8.0 and Radio 8.0.<br><br>
+	This page is also the page pointed to by the Referer attribute of all the HTTP requests the aggregator makes. It's a preference, of course, at aggregatorData.prefs.appSignatureUrl, you can change it.<br><br>
+<b>What the aggregator does<a name="whatTheAggregatorDoes">&nbsp;</a><a href="xmlAggregator.html#whatTheAggregatorDoes" title="Permanent link to 'What the aggregator does' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	It reads syndication files in RSS and scriptingNews2 formats and adds each story to a stories table. By default, data is stored in aggregatorData.root (which is created for you when you first use the aggregator). A top-level table named aggregatorData contains a sub-table named stories. This is where stories are stored.<br><br>
+	Each story table contains four items: channeltitle, storytext, time, and url.<br><br>
+	Radio presents a browser-based interface for reading stories, deleting them, subscribing and unsubscribing, and so on -- but other interfaces are possible. This page describes the scripting interfaces to the aggregator.<br><br>
+<b>Getting set up to run the aggregator<a name="gettingSetUpToRunTheAggregator">&nbsp;</a><a href="xmlAggregator.html#gettingSetUpToRunTheAggregator" title="Permanent link to 'Getting set up to run the aggregator' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	To initialize the aggregator, call xml.aggregator.init. This will create a file named aggregatorData.root and set up your default preferences.<br><br>
+	It will also install an everyMinute task that calls xml.aggregator.everyMinute. The aggregator reads the services you've subscribed to once an hour. (It's considered poor etiquette to read syndication files more than once an hour.)<br><br>
+	You can turn the aggregator off any time by setting aggregatorData.prefs.enabled to false.<br><br>
+	You can set which minute to run the hourly scan by setting aggregatorData.prefs.minuteToRead.<br><br>
+	Of course, at first you're not subscribed to any services (unless you're running Radio, which has a default set of services).<br><br>
+<b>How to subscribe and unsubscribe<a name="howToSubscribeAndUnsubscribe">&nbsp;</a><a href="xmlAggregator.html#howToSubscribeAndUnsubscribe" title="Permanent link to 'How to subscribe and unsubscribe' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Call <a href="http://docserver.userland.com/xml/aggregator/subscribeService">xml.aggregator.subscribeService</a> with the URL of a syndication file to subscribe to a service.<br><br>
+	To unsubscribe, call <a href="http://docserver.userland.com/xml/aggregator/unsubscribeService">xml.aggregator.unsubscribeService</a> with the URL of the service you want to unsubscribe from.<br><br>
+	Your current subscriptions are stored at aggregatorData.services. Each service table contains compilation, a table of information about the service; ctChanges; ctConsecutiveErrors, which is used to automatically unsubscribe from services that can't be read; ctReads; timeLastChange; timeLastError; timeLastRead; timeLastSubscribe; xmlStruct, which is an XML-compiled table of the content of the syndication file; and xmltext, the raw XML text of the file.<br><br>
+	xml.aggregator.unsubscribeErrantServices is called every time an hourly scan is run. This script automatically unsubscribes you from services that generate errors, that can't be read. You can set a pref at aggregatorData.prefs.maxErrorsBeforeAutoUnsubscribe to specify how many consecutive errors should occur before you're unsubscribed from a service automatically.<br><br>
+<b>Archiving<a name="archiving">&nbsp;</a><a href="xmlAggregator.html#archiving" title="Permanent link to 'Archiving' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Instead of allowing aggregatorData.root to just get larger every day, stories are deleted and may be archived. Set aggregatorData.prefs.hoursBeforeArchive to change how many hours before a story is deleted and/or archived.<br><br>
+	Archiving happens once an hour: you can control when by setting aggregatorData.prefs.minuteToArchive.<br><br>
+	At that time, old stories are deleted from the stories table. You can save archived stories to disk as XML files by setting aggregatorData.prefs.flSaveArchiveXmlFiles to true. Otherwise old stories are just deleted, not saved in any way.<br><br>
+	The script which does the archiving and deleting is at xml.aggregator.updateArchives.<br><br>
+<b>Running a scan manually<a name="runningAScanManually">&nbsp;</a><a href="xmlAggregator.html#runningAScanManually" title="Permanent link to 'Running a scan manually' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Scans happen once an hour automatically. However, you can run a scan manually by calling <a href="http://docserver.userland.com/xml/aggregator/readAllServices">xml.aggregator.readAllServices</a>.<br><br>
+	It bears repeating that reading syndication files more than once an hour is considered bad etiquette.<br><br>
+	You can also read just one service by calling <a href="http://docserver.userland.com/xml/aggregator/readService">xml.aggregator.readService</a>.<br><br>
+<b>Customizing via callbacks<a name="customizingViaCallbacks">&nbsp;</a><a href="xmlAggregator.html#customizingViaCallbacks" title="Permanent link to 'Customizing via callbacks' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	There are three types of callbacks you can write: preScan, postScan, and storyArrived. These go in the aggregatorData.callbacks table.<br><br>
+	preScan callbacks are called right before a scan is run. They're called from xml.aggregator.readAllServices. These callbacks take no parameters, but of course may look in aggregatorData.root.<br><br>
+	postScan callbacks are just like preScan callbacks, but they're called after a scan is run.<br><br>
+	storyArrived callbacks are called whenever a new story has been found. They're called from xml.aggregator.storyArrivedCallback. Each storyArrived callback takes two parameters: adrService is the address of the service's table in aggregatorData.services; adrItem is the address of the new story in aggregatorData.stories.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$7637"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, August 11, 2002 at 11:04:31 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

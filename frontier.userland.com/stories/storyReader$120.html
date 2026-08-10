@@ -1,0 +1,474 @@
+<html>
+  <head><title>The Object Database</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>The Object Database</h2>
+                    <p>This chapter describes the Frontier Object Database in detail, including:<p>
+
+<ul>
+<li>how it's organized 
+<li>how to address objects stored in it 
+<li>how to find objects stored in it 
+<li>variables and the Object Database 
+<li>how to export information from it and import information into it 
+<li>how to use it for personal information and make it your own
+</ul><p>
+
+<b>Introduction</b><p>
+
+Few scripting or programming environments have anything like the Object Database. It stores data permanently, can contain scripts and data, is hierarchic, is easily accessed interactively and thru scripts, can store huge amounts of data, and it's fast. <p>
+
+The object database is at the heart of the Frontier enviroment.<p>
+
+<b>It's a table</b><p>
+
+The Object Database is a table that can hold many different types of information, including other tables. Here's a picture of the top-level table in Frontier as we ship it:<p>
+
+<center>
+[[missing image]]
+</center><p>
+
+<b>Object types</b><p>
+
+The most common and important datatypes are defined on the "Kind" popup menu in the lower left corner of each table window. They are: <p>
+
+<pre>
+Boolean, Character, Number, Float, Date, Direction, String,
+String4, Enumerator, File Specifier, Alias, Object Specifier,
+Address, Table, WP-Text, Picture, Outline, Script,
+MenuBar, List, Record and Binary.
+</pre><p>
+
+This list is actually incomplete. Frontier can create other types, they are accessible thru the Table menu, which is in Frontier's menu bar when a table window is frontmost.<p>
+
+<b>Organization of the database</b><p>
+
+<img alt="" height="648" width="211" src="http://209.181.141.42/userLand/frontierImages/tablemap.gif" align="right" hspace="7">
+The outline at the right shows you the top part of the hierarchy that makes up the Frontier Object Database as delivered by UserLand. <p>
+
+When you use this database, import scripts and other objects into it, and otherwise customize it, this organization changes, of course.<p>
+
+The base table in the Object Database is called root, like the root of an upside-down tree. It contains seven sub-tables. Each of the tables, in turn, has one or more elements, some of which may be tables. This nesting of sub-tables can continue up to 25 levels deep in the database.<p>
+
+In the following sections we highlight the most important places for newcomers. If you want to view any of these tables, choose the Jump command from the Open menu, and enter the address of the table.<p>
+
+<b>scratchpad</b><p>
+
+This table is intended as a temporary storage area, although like all Frontier table entries, it is saved to disk and remembered from session to session. You'll probably find frequent use for the scratchpad table, particularly during development and testing of reasonably complex Frontier scripts and suites. It's an easy place for scripts to store preferences. We use this location in some of the example scripts in the documentation as well. Another location for temporary data is the system.temp table, described below.<p>
+
+<b>workspace</b><p>
+
+This table belongs to you. Put your personal scripts and data here. You can build out structures of tables and sub-tables to organize your work, much as you would use the file system to store your programs and data. Many of the examples in this manual build sample scripts in the workspace table.<p>
+
+<b>suites</b><p>
+
+Suites are collections of related scripts and data, usually attached to one or more private menus. See <a href="../reference/environment/suites.html">Suites</a> for details.<p>
+
+<b>user</b><p>
+
+This top-level table stores information about you, and information for suites and other scripts. It's important that scripts store their data separately. By storing data in sub-tables of the user table, authors can update the scripts and not overwrite your personal data.<p>
+
+<b><a name="usercallbacks">user.callbacks</a></b><p>
+
+You can customize and extend the Frontier environment by adding scripts to the sub-tables in this table. These scripts are called when certain actions take place -- such as when Frontier starts up or shuts down, when a window is closed or opened, and so on.<p>
+
+All of these callbacks can return false to prevent other callbacks from running.<p>
+
+<ul>
+<li>user.callbacks.closeWindow<p>
+
+These scripts take one parameter, a title. The title parameter is the full path to window's file, or window name if unsaved. If this script returns false, Frontier does not close the window.<p>
+
+<li>user.callbacks.cmd2Click<p>
+
+These scripts take one parameter, a name. This is the callback for control-2Clicking in Windows or command-2Clicking on the Macintosh. Name is the string that was double-clicked.<p>
+
+<li>user.callbacks.compileChangedScript<p>
+
+These scripts take one parameter, the address of the script that is not compiled. This script is called by Frontier before closing a script window that has been edited. Return true to have Frontier compile the script before closing the window.<p>
+
+<li>user.callbacks.control2Click<p>
+
+These scripts take one parameter, the string that was selected. On Macintosh this is called when a control-double-click is performed. This isn't used on Windows -- use user.callbacks.cmd2Click instead.<p>
+
+<li>user.callbacks.openWindow<p>
+
+This script takes one parameter, the name of the window being opened. Unlike the closeWindow callback, openWindow is called for all opens, even when script generated. Also unlike closeWindow, an openWindow callback cannot prevent the window from opening. It can hide it to keep it invisible, or change its title before it's shown.<p>
+
+<li>user.callbacks.option2Click<p>
+
+Handles alt-2clicks on Windows and option-2clicks on Macs.<p>
+
+<li>user.callbacks.resume<p>
+
+Called when Frontier moves to the foreground. These scripts take no parameters.<p>
+
+<li>user.callbacks.saveWindow (path, runnable = false)<p>
+
+These scripts take two paramaters, the path to the window to save and a flag saying whether or not the window should be saved as a runnable desktop script. The path parameter is the full path to window's file, or window name if unsaved. Frontier calls this script to save file objects. The return value should be the (packed) data to be written to disk (by Frontier).<p>
+
+<li>user.callbacks.shutdown<p>
+
+Called when Frontier quits. These scripts take no parameters.<p>
+
+<li>user.callbacks.startup<p>
+
+Called when Frontier starts up. All of these scripts run to completion before agents start running. These scripts take no parameters.<p>
+
+<li>user.callbacks.suspend<p>
+
+Called when Frontier is moved from being the foreground application. These scripts take no parameters.
+</ul><p>
+
+<b>system</b><p>
+
+The system table is one of the most important sub-tables in Frontier. Like the System Folder in the Macintosh Operating System, it's where the Frontier system itself is defined. It has some things your OS might not have, like agents that run continuously in the background and outlines of scripts that appear in the menu bars of applications that support a special protocol.<p>
+
+<b>system.agents</b><p>
+
+Agent scripts are stored here. You can add your own agents to this table. See the <a href="../reference/environment/runtime/agents.html">Agents</a> page for more information.<p>
+
+<b>system.extensions</b><p>
+
+This is where glue scripts that call <a href="../reference/apis/dlls.html">DLLs</a> and <a href="http://www.ranchero.com/frontier/ucmds/">UCMDs</a> are usually stored.<p>
+
+<b>system.menus</b><p>
+
+Frontier's menus and their supporting scripts are stored in this table. <p>
+
+<b>system.menus.sharedMenus</b><p>
+
+On the Macintosh, many scriptable applications support menu-sharing. Their custom menus are stored in the system.menus.sharedMenus table. The names correspond to the 4 character application ID (also known as the application's "creator" code).<p>
+
+<b>system.temp</b><p>
+
+This table is a place for your scripts to store very temporary data. Unlike the scratchpad table, any data stored in this table is deleted between sessions.<p>
+
+<b>system.verbs</b><p>
+
+All of the verbs in Frontier are defined in system.verbs and its many sub-tables. If you peruse this sub-table, particularly the sub-table called builtins, you may be surprised to find that a great many Frontier verbs are defined in scripts that use other verbs in the language. Whenever you see a reference to the "kernel," you are looking at a direct call to the Frontier program.<p>
+
+<b>system.verbs.traps</b><p>
+
+This table is central to Frontier's role as a CGI scripting environment running behind web server software on Macintosh systems. It contains scripts that respond to Apple events sent to Frontier. <p>
+
+Each sub-table of system.verbs.traps has a four-character name, corresponding to a class of Apple events. Each sub-item is a script with a four-character name that corresponds to the "id" of the Apple event. The parameters to the script are the parameters to the Apple event, the returned value of the script is the value that Frontier returns to the Apple event caller.<p>
+
+<b>Changes to UserLand-supplied scripts</b><p>
+
+One word of caution: although sometimes there is no good alternative, we recommend that you do not edit Frontier's built-in verbs, suites, or application "glue" scripts. If you write other scripts that depend on the changes and then we release a new version, you must either make your changes again or stick with the old version and miss out on improvements. <p>
+
+Further, if you want to distribute your scripts, you would force everyone else to make the same changes. Instead of modifying the original, create your own version in a sub-table of the suites table. If you want to distribute your scripts to others, just include these extra scripts.<p>
+
+<b>Information for each object</b><p>
+
+Every object in the Frontier Object Database, regardless of type, has three pieces of information stored, corresponding to the three columns in the table: <p>
+
+<ul>
+<li>name 
+<li>value (or contents) 
+<li>kind (datatype) 
+</ul><p>
+
+Every object must have a name. You normally use the name of an object to access its contents, although as we will see in the next section you can use its relative position in the table when that information is known and useful. A Frontier object's name must not be longer than 32 characters. While most of the names you'll see in the Object Database are one word, this is not mandatory. Multi-word names are legal. As we'll see in the next section, they add special addressing requirements for scripts but nothing insurmountable.<p>
+
+What is displayed in an object's value column depends on two factors: the kind of data involved and, if it is non-scalar, whether it has been loaded from the disk during the present session. For example, take a look at Figure 6-1, which is part of the root.examples table as it is shipped by UserLand.<p>
+
+<center>
+<img alt="" height="178" width="359" src="http://209.181.141.42/userLand/frontierImages/odb53.gif"><p>
+
+<font size="-1">Figure 6-1. Partial Listing of examples Table</font>
+</center><p>
+
+Notice that the objects called list1 and list2 are outlines and are stored on disk. The object lunchReminder is a word processing text object that is also on disk. But mouseat is a scalar object, a point, and its value is reflected directly in its entry in the table. Similarly, name is a scalar object, a string, so its value is shown in the table. (Note that the item markers for scalar objects are gray.)<p>
+
+Double-click the item marker beside list1 to open it. Now look at its entry in the examples table. It indicates the contents of the outline as far as Frontier knows them at this point, namely that the outline has five lines.<p>
+
+<b>Accessing the object database from scripts</b><p>
+
+To retrieve or change the contents of the Frontier Object Database you need a means of addressing objects in the database. The basic approach is to specify the full name of the object, with each sub-table of which it is a member appearing in order from the root level down to the object, and each sub-table's name separated from the others by a period. (The "root" prefix is not required.)<p>
+
+When you want the value of an object, just use its name, e.g. <p>
+
+<pre>
+msg (user.prefs.initials)
+</pre><p>
+
+When a verb or script needs to act on the object itself, rather than just the value of the object, you specify the address by including the "@" character, e.g. <p>
+
+<pre>
+edit (@user.prefs.initials)
+</pre><p>
+
+<b>When you can use partial object names</b><p>
+
+Type the following line into the Quick Script window and execute it: <p>
+
+<pre>
+edit (@menus)
+</pre><p>
+
+How does Frontier know to open the menus table at system.menus?<p>
+
+For the answer, type the following line into the Quick Script window and execute it: <p>
+
+<pre>
+edit (@system.paths)
+</pre><p>
+
+The result should look something like Figure 6-2. Examine this table and you'll quickly discover that it is a series of pre-defined paths to tables in the Frontier Object Database. Any object whose full name begins with any of these paths will be found if you supply only the remainder of its name (i.e., the part that would be appended to the end of one of these known paths).<p>
+
+<center>
+<img alt="" height="311" width="420" src="http://209.181.141.42/userLand/frontierImages/odb57.gif"><p>
+
+<font size="-1">Figure 6-2. Table of Pre-Defined Object Database Partial Paths</font>
+</center><p>
+
+It is possible that two of these tables will contain an item that has the same name. Frontier searches this table from top to bottom, using the first match that it finds. For example, if there were two objects called menus, one at suites.menus and one at system.menus, the one in the suites table would essentially override the other unless a complete path to the latter was provided.<p>
+
+We recommend that you do not edit this table, ever. You may lose functionality in Frontier if you do. Even if not, if you change the table and your scripts depend on the change, they will be hard to share with others. This table is very central to Frontier's functionality.<p>
+
+<b>Names containing special characters</b><p>
+
+In the examples table, there are three sample outlines that are used in DocServer. They are called Sample Outline 1, Sample Outline 2, and Sample Outline 3. If you try to type the name of one of these objects into the Quick Script window, an error condition will result.<p>
+
+<pre>
+edit (@examples.Sample Outline 1)
+</pre><p>
+
+If you click on the "Go To" button in the Error Info, you'll find the cursor flashing after the word "Outline." Frontier sees this text as a script containing three consecutive table identifiers - "Sample", "Outline", and "1" - with no operators between them. This is an illegal script.<p>
+
+To access such objects in Frontier, you must enclose the multi-word name in quotation marks and then you must enclose the entire quoted string in square brackets: <p>
+
+<pre>
+edit (@examples.["sample outline 1"])
+</pre><p>
+
+This syntax is actually a special case of the use of square brackets to force Frontier to evaluate the expression contained between them and to use the result of that evaluation as an identifier (the name of a single table or cell). This somewhat advanced technique can be used to create generic scripts that would otherwise have to be customized for a particular user or configuration. <p>
+
+For example, if you want a general purpose script that performs some action on any given website table, you need to a way to include the name of the website. Say you've got a local variable, "websiteName," that contains the name of a website. You could open that website for editing like this:<p>
+
+<pre>
+edit (@websites.[websiteName])
+</pre><p>
+
+<b>Relative addressing</b><p>
+
+The objects in a Frontier Object Database table can be referenced by their relative positions in the table. This approach permits you to deal with a Frontier table exactly like an array in other programming languages. The first entry in the table can be addressed as:<p>
+
+<pre>
+table.name [1]
+</pre><p>
+
+All other entries are similarly addressed. The 12th item is addressable as:<p>
+
+<pre>
+table.name [12]
+</pre><p>
+
+Let's look at an example. Open the Examples table and sort by Kind (click on the "Kind" label at the top of the table so that it is underlined). Open the Quick Script window, type and run the following:<p>
+
+<pre>
+examples [1]
+</pre><p>
+
+Assuming the first entry in your Examples table is "nextchar" with a value "M," that's what you'll see in the result portion of Quick Script. <p>
+
+<b>The Jump Command</b><p>
+
+The fastest way to locate an object in Frontier is with the Jump command from the Main Menu, also accessible by control-J (command-J on Macs) from the keyboard. <p>
+
+<center>
+<img alt="" height="139" width="429" src="http://209.181.141.42/userLand/frontierImages/jumpdialog.gif">
+</center><p>
+
+<b>Control-double-click</b><p>
+
+If you are looking at some information in a script (or any other object), you can hold down the Control key and double-click on any Frontier term (object database address) and be taken directly to its definition (location) if it can be found. This technique is often the quickest way to navigate from a script to another script it calls.<p>
+
+On Macs, this keystroke is command-double-click.<p>
+
+<b>Find and Replace</b><p>
+
+Frontier includes built-in find-and-replace capability. You can use this feature to locate any piece of information you want to find in the Object Database -- though it may take some time.<p>
+
+Tip for Mac users working Windows: if you jump to user.prefs.search, and set winStandardFindCommand to false, the Find dialog will work more like the Mac Find command.<p>
+
+<b>Variables and the database</b><p>
+
+You can create new entries in the Object Database interactively, as described in <a href="storyReader$1045.html">Chapter 2</a> or from a script.<p>
+
+From the Quick Script window, you create a new variable in the Object Database simply by assigning it a value. For example, scratchpad.y does not exist when you installed Frontier. But if you type this line into the Quick Script window, you can then examine the scratchpad table and confirm that it now has an entry called y with a value of 13.04 and a type of double (floating point):<p>
+
+<pre>
+scratchpad.y = 13.04
+</pre><p>
+
+Objects that have their own editing window can be created with the "new" verb, e.g.<p>
+
+<pre>
+new (outlineType, @scratchpad.partyList)
+</pre><p>
+
+<b>Local variables</b><p>
+
+When you create local variables in your scripts, the variables only last as long as the script is running, they are not stored as a permanent part of the Object Database. <p>
+
+As noted in <a href="storyReader$1046.html">Chapter 3</a>, Frontier creates a temporary series of tables representing a dynamic "stack" while the script is running. <p>
+
+When you are debugging a script, this location is accessible through the Object Database structure at location system.compiler.stack.<p>
+
+<b>Exporting Objects</b><p>
+
+You can export any Frontier object to the desktop for import to another copy of Frontier or back into your original Frontier root file.<p>
+
+You can also copy Frontier objects and paste them into other applications via the Clipboard, just as you are used to doing with other applications. You can select text from a word processing text object, and paste it into a document in another application. You can do the same with individual headings of Frontier outline objects, with scalars, and with individual names of table entries.<p>
+
+<b>Importing Objects</b><p>
+
+You can import Frontier objects into any Frontier.root file. If the object was exported from Frontier to a file using the Export command from the Main menu, you can import it into a Frontier.root file one of two ways: by double-clicking on the file, with or without Frontier running (Frontier will be launched if it is not running); or from within Frontier, choosing Open... from the File menu and then choosing the file.<p>
+
+If the object you wish to import into Frontier is a desktop script, you can hold down the control key (command key on Macs) when you double-click its icon and continue to hold the control key down until the script's editing window opens in Frontier.<p>
+
+Using the Clipboard, you can bring text information from other applications into Frontier. Select some text in an application window, copy it, then switch to Frontier. Paste the text. <p>
+
+<b>Personal use of the database</b><p>
+
+Aside from its value and importance in scripting, the Frontier Object Database is a powerful storage system in its own right. Because it can search in the text of any item, it may be convenient storing notes to yourself, electronic mail messages, organized outlines of electronic mail accounts, records of users on a local area network, outlines of projects, reminders about appointments, and a host of other items that may or may not be related to a script.<p>
+
+Feel free to make extensive use of the database for such things. We recommend that you use your Workspace table as the storage starting point. You can build sub-tables, word processing text entries, and a host of other database entities in this table. <p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$120"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, June 20, 1999 at 12:15:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

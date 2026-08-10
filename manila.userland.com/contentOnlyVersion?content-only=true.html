@@ -1,0 +1,22 @@
+Manila supports a content-only rendering feature which allows you to request a version of the page with only the body of the page displayed.<br><br>
+Since the content-only version of a page does not include any content from the site's template, it's useful for including content from your site within other Manila sites using the includeHttp macro. For example you might create a page in one site to be used for a navigation element in multiple sites, or even in sites which reside on a different server.<br><br>
+You can also include content-only pages in non-Manila websites using a frame or iframe element.<br><br>
+<b>Viewing content-only pages</b><br><br>
+	To view the content-only version of any page in a Manila site, add ?content-only=true to the end of the URL for the page.<br><br>
+	For instance, a URL like http://www.server.com/ would become:<br><br>
+	http://www.server.com/?content-only=true.<br><br>
+	If there already are search args -- if there already is a ?xxx in the URL, add a &content-only=true to the end of the URL.<br><br>
+	For example, a URL like http://www.server.com/?a=6&b=true would become:<br><br>
+	http://www.server.com/?a=6&b=true&content-only=true.<br><br>
+	Here's the <a href="contentOnlyVersion%3Fcontent-only=true.html">content only version</a> of this page.<br><br>
+<b>Using with the includeHttp macro</b><br><br>
+	To include a content-only page within a page in another Manila site, use the includeHttp <a href="http://macros.userland.com/basic/includeHttp">macro</a>.<br><br>
+	For example here's a macro which includes the content of this page in a page on another Manila site:<br><br>
+	&#123;includeHttp (&quot;http://manila.userland.com/contentOnlyVersion?content-only=true&quot;)&#125;<br><br>
+<b>Notes</b><br><br>
+	Macros are rendered within content-only pages. You can use Manila's full set of macros within content to be included in other sites.<br><br>
+	If a content-only page is included in another website, the page must either be visible to non-members, or the person viewing the page must be logged into your Manila site.<br><br>
+<b>See also</b><br><br>
+	The <a href="http://macros.userland.com/basic/includeHttp">includeHttp macro</a>.<br><br>
+	The <a href="http://macros.userland.com/basic/includeMessage">includeMessage macro</a>.<br><br><p>
+

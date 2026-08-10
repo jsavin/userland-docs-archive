@@ -1,0 +1,607 @@
+<html>
+  <head><title>config.mainResponder.prefs</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="globals.html" title="config.mainResponder.globals">Prev</a> | <a href="search.html" title="config.mainResponder.search">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponderPrefs</a></font></td></tr></table></p>
+                    <h2>config.mainResponder.prefs</h2>
+                    <p><b>Overview</b><p>
+
+config.mainResponder.prefs is a table of preference settings for code running in mainResponder.root.<p>
+
+In each of the following sections we explain one of the preference settings.<p>
+
+<b>backupFolder</b><p>
+
+A string or a filespec, it points to the folder that receives nightly backups.<p>
+
+By default, it is initialized to the backups folder in the ops folder inside your Guest Databases folder.<p>
+
+<b>defaultDiscussRoot</b><p>
+
+A string, the name of a top-level table in discuss.root. If you only have one discussion group on your server, this is it.<p>
+
+Consider this an advanced pref, only if you're hosting multiple discussion roots do you have to worry about this setting.<p>
+
+It's initialized to "discuss" which is the name of the automatically created table at the top level of discuss.root.<p>
+
+If there is no #discussionRoot website framework attribute set, defaultDiscussRoot is used to reference DG messages.<p>
+
+<b>defaultNewsRoot</b><p>
+
+A string, the name of a top-level table in news.root. This setting is similar to defaultDiscussRoot.<p>
+
+If there is no #newsRoot website framework attribute set, defaultNewsRoot is used to reference daily news page entries.<p>
+
+<b>flAllowPublicSearchSubmissions</b><p>
+
+A boolean, if true, then machines other than this machine can submit pages to the Search Engine for indexing.<p>
+
+If false, then this server will index pages that reside on this server only.<p>
+
+Scripts in config.mainResponder.callbacks.searchEngineSecurity are called when an index request has been made and the server hasn't already rejected the request based on this preference.<p>
+
+<b>flBackupNightly</b><p>
+
+A boolean, if true, an overnight task backs up all the files in the www folder and discuss.root and members.root from the ops folder.<p>
+
+Scripts in config.mainResponder.callbacks.nightlyBackup are called after the backup happens. They receive parameters saying which files were copied, how large they are, and where the backup folder is.<p>
+
+See mainResponder.background.everyNight for the implementation.<p>
+
+<b>flBuildPagesInBackground</b><p>
+
+A boolean, if true, mainResponder checks the system.temp.mainresponder.backgroundPagesToBuild table every minute. This table contains addresses of static pages which will then be built in the background.<p>
+
+See mainResponder.background.everyMinute for the implementation.<p>
+
+<b>flDebug</b><p>
+
+A boolean, if true, mainResponder.respond logs each request in config.mainresponder.debugLog, keeping a copy of the param table on entry and exit and other information.<p>
+
+There are other techniques available for this level of debugging. If you open mainResponder.respond  and run it in the debugger (Debug-Go), you can enter a URL into a dialog. The request will be processed and the script will stop at any breakpoints you have set or the Error Info window will point to the location of an error. This always gets you right to the error, and it can be a very powerful way to work on the responder. This facility is one of the reasons the code works so well!<p>
+
+<b>flKeepParamTable</b><p>
+
+A boolean, if true, mainResponder.respond copies the incoming paramtable into scratchpad.paramtable. This can be useful for debugging purposes.<p>
+
+<b>flLog</b><p>
+
+A boolean, if true, mainResponder.respond logs each request in the daily log file.<p>
+
+<b>flLogDatabaseOpens</b><p>
+
+A boolean, if true, mainResponder.respond logs each database it opens in system.temp.mainResponder.databaseOpensLog.<p>
+
+The files recorded in this table may give you ideas for databases that should be in your <a href="../../environment/guestDatabases/userDatabases.html">user.databases</a> table.<p>
+
+<b>flLogMemAvail</b><p>
+
+A boolean, if true, mainResponder logs the amount of avacilable system memory in the daily log file every minute.<p>
+
+You almost always want to set this to false.<p>
+
+See mainResponder.background.everyMinute for the implementation.<p>
+
+<b>flMapFirstLevelOfUrlsToManilaSites</b><p>
+
+If false, then do not map the first level of the path in incoming requests to Manila sites. Default is to preserve existing behavior in existing installs, and to not map to Manila sites in new installs.<p>
+
+<b>flProfiling</b><p>
+
+A boolean, if true, mainResponder.respond profiles specified requests, using Frontier's built-in script profiling. It returns a web page showing the amount of time Frontier spent in each script and verb in processing the request.<p>
+
+Frontier's profiler is not thread-aware, so the numbers generated by the profiler in this context are only meaningful if you're processing one request at a time. In a controlled environment this feature can be invaluable for tuning up the performance of your application.<p>
+
+To view a profile for a certain page, turn this pref on, then go to a URL like http://myserver.com/profile/path/to/my/page. The profiler is triggered when it see "profile" at the beginning of the path.<p>
+
+<b>flSaveDatabasesEveryMinute</b><p>
+
+A boolean, if true, mainResponder saves all open databases once a minute.<p>
+
+See mainResponder.background.everyMinute for the implementation. <p>
+
+<b>flSearchEngine</b><p>
+
+A boolean, if true, then this server is a search engine server.<p>
+
+On a search engine server, pages are indexed and people can run searches over the web.<p>
+
+If false, then this server can still send pages to a search engine server to be indexed.<p>
+
+<b>flSubscriptions</b><p>
+
+A boolean, if true, subscriptions are enabled on the server.<p>
+
+<b>legalTags</b><p>
+
+A table of booleans and subtables.<p>
+
+The name of the item in the table is the name of a legal tag. The value must be true in order for the tag not to be neutered by mainResponder.neuterText.<p>
+
+If you don't want mainResponder to enforce a closing tag, make the item a subtable with two elements: flClose and flLegal. flClose should be false and flLegal should be true.<p>
+
+<b>Obsolete mainResponder prefs</b><p>
+
+flOpenAboutWindow (moved to user.prefs.openAboutWindow, it's supported in system.startup.startupScript)<p>
+
+flStats (stats are now part of builtins.webserver)<p>
+
+hitsBetweenLogSaves (moved to user.log.prefs.addsBetweenSaves<p>
+
+lastPath, lastUrl (strings used by commands in the mainResponder menu which is currently unsupported)<p>
+
+logFolder (moved to user.log.prefs.folder, it's used by log.getCurrentFile)<p>
+
+<hr><p>
+
+<b>Demo</b><p>
+
+Here's the contents of config.mainResponder.prefs on this server.<p>
+
+	<table border="1" cellpadding="3" cellspacing="0">
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">backupFolder:</td>
+			<td valign="top" align="left">
+				<font size="-1">D:\Frontier Backups\</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">defaultDiscussRoot:</td>
+			<td valign="top" align="left">
+				<font size="-1">discuss</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">defaultNewsRoot:</td>
+			<td valign="top" align="left">
+				<font size="-1">default</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flAllowPublicSearchSubmissions:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flBackupNightly:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flBuildPagesInBackground:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flConvertToMacText:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flDebug:</td>
+			<td valign="top" align="left">
+				<font size="-1">false</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flKeepParamTable:</td>
+			<td valign="top" align="left">
+				<font size="-1">false</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flLog:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flLogDatabaseOpens:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flLogMemavail:</td>
+			<td valign="top" align="left">
+				<font size="-1">false</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flOpenAboutWindow:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flProfiling:</td>
+			<td valign="top" align="left">
+				<font size="-1">false</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flSaveDatabasesEveryMinute:</td>
+			<td valign="top" align="left">
+				<font size="-1">false</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flSearchEngine:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flStats:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">flSubscriptions:</td>
+			<td valign="top" align="left">
+				<font size="-1">true</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">hitsBetweenLogSaves:</td>
+			<td valign="top" align="left">
+				<font size="-1">100</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">lastPath:</td>
+			<td valign="top" align="left">
+				<font size="-1">http://frontier.userland.com/</font>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">legalTags:</td>
+			<td valign="top" align="left">
+				<table width="100%"border="1" cellpadding="3" cellspacing="0">
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">a:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">b:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">blockquote:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">br:</td>
+						<td valign="top" align="left">
+							<table width="100%"border="1" cellpadding="3" cellspacing="0">
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flClose:</td>
+									<td valign="top" align="left">
+										<font size="-1">false</font>
+										</td>
+									</tr>
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flLegal:</td>
+									<td valign="top" align="left">
+										<font size="-1">true</font>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">center:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">code:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">font:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">form:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">hr:</td>
+						<td valign="top" align="left">
+							<table width="100%"border="1" cellpadding="3" cellspacing="0">
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flClose:</td>
+									<td valign="top" align="left">
+										<font size="-1">false</font>
+										</td>
+									</tr>
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flLegal:</td>
+									<td valign="top" align="left">
+										<font size="-1">true</font>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">i:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">img:</td>
+						<td valign="top" align="left">
+							<table width="100%"border="1" cellpadding="3" cellspacing="0">
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flClose:</td>
+									<td valign="top" align="left">
+										<font size="-1">false</font>
+										</td>
+									</tr>
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flLegal:</td>
+									<td valign="top" align="left">
+										<font size="-1">true</font>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">input:</td>
+						<td valign="top" align="left">
+							<table width="100%"border="1" cellpadding="3" cellspacing="0">
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flClose:</td>
+									<td valign="top" align="left">
+										<font size="-1">false</font>
+										</td>
+									</tr>
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flLegal:</td>
+									<td valign="top" align="left">
+										<font size="-1">true</font>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">li:</td>
+						<td valign="top" align="left">
+							<table width="100%"border="1" cellpadding="3" cellspacing="0">
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flClose:</td>
+									<td valign="top" align="left">
+										<font size="-1">false</font>
+										</td>
+									</tr>
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flLegal:</td>
+									<td valign="top" align="left">
+										<font size="-1">true</font>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">ol:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">p:</td>
+						<td valign="top" align="left">
+							<table width="100%"border="1" cellpadding="3" cellspacing="0">
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flClose:</td>
+									<td valign="top" align="left">
+										<font size="-1">false</font>
+										</td>
+									</tr>
+								<tr bgcolor="#FFFFFF">
+									<td valign="top">flLegal:</td>
+									<td valign="top" align="left">
+										<font size="-1">true</font>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">pre:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">table:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">td:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">tr:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					<tr bgcolor="#FFFFFF">
+						<td valign="top">ul:</td>
+						<td valign="top" align="left">
+							<font size="-1">true</font>
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		<tr bgcolor="#FFFFFF">
+			<td valign="top">logFolder:</td>
+			<td valign="top" align="left">
+				<font size="-1">C:\Frontier\Guest Databases\ops\logs\</font>
+				</td>
+			</tr>
+		</table><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$197"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="globals.html" title="config.mainResponder.globals">Prev</a> | <a href="search.html" title="config.mainResponder.search">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">mainResponderPrefs</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Sunday, May 15, 2005 at 7:34:57 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

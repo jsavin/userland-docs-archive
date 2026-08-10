@@ -1,0 +1,265 @@
+<html>
+  <head><title>Glossaries and Filters</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Glossaries and Filters</h2>
+                    <p><b>Stock phrases</b><p>
+
+One of the features of computer work, and this is very commonly true with Web pages and even more so when you have to deal with HTML, is that there is a lot of repetitive typing of the same fixed phrases over and over.<p>
+
+Frontier provides a way out of such annoying repetitive labor. (After all, what's a computer for if it doesn't save you from just this kind of busy work?) <p>
+
+This is the Glossary mechanism. You keep a table of text substitutions; when your page is rendered, the substitutions are performed. In effect, you get to make yourself a set of shorthand abbreviations for some stock phrases. The idea is utterly simple; yet it's such a handy tool that you'll use it all the time.<p>
+
+To see an example of the glossary at work, go into myFirstSite.default and, where it says "thanks to Frontier," surround the word "Frontier" with quotes. Now view the page in the browser. The word "Frontier" doesn't appear in quotes in the browser, but it has become a link, leading to the Frontier Web site at scripting.com.<p>
+
+The way this happens is that, at rendering time, Frontier searches for tables called "glossary," and it looks in these for entries whose name matches any quoted material in your Web page.<p>
+
+If it finds such an entry, it substitutes the value of the entry for the quoted material in the page. If it doesn't find such an entry, it just leaves the original quoted material alone. Before it gives up, it looks in user.html.glossary. That's where it found the entry for "Frontier" -- take a look at it.<p>
+
+You can see that user.html.glossary.Frontier has a value which is an &lt;a&gt; tag, the word "Frontier," and the closing &lt;/a&gt; tag; this is what eventually made its way into the rendered version of our default page.<p>
+
+You can prevent any particular quoted phrase in your page from being searched as a glossary item by putting a backslash before the first quotation mark. You can also turn off the whole glossary mechanism, for one page or a group of pages, by means of the #expandGlossaryItems directive; this is "true" by default, but you can set it to "false."<p>
+
+Things in angle-brackets (HTML tags) are normally protected from having their contents seen as possible glossary items; things could get pretty crazy otherwise.<p>
+
+<b>Creating glossary entries</b><p>
+
+Of course you can create glossary items manually; they're just table entries.<p>
+
+You also get a shortcut from within your browser to build glossary entries like "Frontier" and the others already in user.html.glossary.<p>
+
+On a Macintosh, when Frontier is running, the browser has an extra Scripts menu containing an item Add To Glossary, from which you can insert into user.html.glossary a reference to the page you're currently looking at in the browser. (User.html.glossary may not be where you ultimately want to keep the reference, but it is a good initial storage location; you can easily cut and paste the entry to another glossary table later if you like.) You can also use items in the Scripts menu to get quickly to user.html.glossary, and even to see user.html.glossary converted into an actual page of links in the browser.<p>
+
+You may want to add user.html.glossary to your Bookmarks menu, as that's a place you may go often. Jump to user.html, then select the glossary entry, then choose the Add Bookmark command from the Bookmarks menu.<p>
+
+<b>Using glossaries the way you want</b><p>
+
+You'll doubtless find many uses for the glossary mechanism, since many kinds of boilerplate or repetition are likely to occur throughout your pages. People's tastes and needs vary.<p>
+
+Personally, although I like to use the glossary for link references, I don't always use the mechanism quite the way it's illustrated by the entries at user.html.glossary, because I don't like being restricted to one fixed phrase which is going to appear between the &lt;a&gt; and the &lt;/a&gt; tags.<p>
+
+For example, right now the glossary item "Frontier" resolves to a link emanating from the word "Frontier." It would be nice to have more flexibility about what text the link emanates from.<p>
+
+One solution I used to use is to have a glossary entry for "Frontier" which consists of just the &lt;a&gt; tag, like this:<p>
+
+<pre>
+&lt;a href="http://www.scripting.com/frontier5/"&gt;
+</pre><p>
+
+That way, I can have any phrase I want become a link to the Frontier Web site; of course I have to put in the final &lt;/a&gt; myself, but that's no trouble. So, for instance, I might write:<p>
+
+<pre>
+There is a "Frontier"really cool tool&lt;/a&gt; 
+you should know about.
+</pre><p>
+
+This ends up rendered as a good HTML link.<p>
+
+Now I mostly use a different solution: a macro. I call it glossSub. Here's what it does. Suppose our Frontier glossary entry is the one in user.html.glossary.Frontier. In my page, instead of putting a glossary item (a phrase in quotes), I put a macro. Like this:<p>
+
+<pre>
+There is a {glossSub("Frontier", "really cool tool")} 
+you should know about.
+</pre><p>
+
+That ends up saying: "There is a really cool tool you should know about.", with the link to the Frontier site emanating from the words "really cool tool." The first thing in parentheses is the name of the glossary table entry; the second is the text we want the link to emanate from. (This assumes, of course, that the glossary item's value is a link.)
+You really ought to try this, it's fun!<p>
+
+Go into myFirstSite.default, and where you previously had "Frontier," take it out (including the quotes around it) and in its place put:<p>
+
+<pre>
+{glossSub("Frontier", "a really cool tool")}
+</pre><p>
+
+Preview the page. Getting the idea now?<p>
+
+<b>Where are the glossaries?</b><p>
+
+The behavior of the glossary mechanism, in the way it searches for each quoted phrase as a glossary entry, is really special -- nothing else in the Web site management tools acts quite like this. So let's be clear about it, so you can take full advantage of it!<p>
+
+First, your page can have a special glossary of its own. This can be anywhere in the database. Just use a #glossary directive in the page:<p>
+
+<pre>
+#glossary "workspace.mySpecialGlossary"
+</pre><p>
+
+Next, we look for a glossary table in the same table as the page we're rendering. Then in the table that contains that, and so on. And we always look in user.html.glossary last.
+So, if myFirstSite has a sub-table called someFolder, and you're rendering a page in it called myPage, which has the #glossary directive above, then for each glossary item in myPage:<p>
+
+<ul>
+<li>First we look in workspace.mySpecialGlossary
+<li>Then we look in websites.myFirstSite.someFolder.#glossary (if there is one)
+<li>Then we look in websites.myFirstSite.#glossary (if there is one)
+<li>Then we look in websites.#glossary (if there is one)
+<li>Ultimately we look in user.html.glossary
+</ul>
+As soon as we find the item we're looking for, we stop looking and perform the substitution. You can use this to give glossaries the same hierarchical object-oriented power as directives and images.<p>
+
+<b>Glossaries and macros</b><p>
+
+At this point a word is in order about the relationship between glossary items and macros.<p>
+
+Perhaps you noticed while doing the Images exercise that typing the imageRef call was rather a pain. If you wanted to include the same imageRef call at several places in your page or site, things might become particularly trying.<p>
+
+This comes up for me all the time, such as when I have a list of items and some of them are marked with a little GIF that says "new" or "cool." I don't want to have to write a whole imageRef call for every occurrence of this GIF; I want to just put "new" or "cool" and have the glossary put the imageRef call in for me.<p>
+
+Fortunately, you can put macros in glossaries. Glossary entries are evaluated first, then macros.<p>
+
+You'll have to see this for yourself. Go into the template, and select the entire imageRef call, including the curly braces at both ends.<p>
+
+Cut, and now type "ourLogo," <i>including</i> the quotes, thus replacing the call with the quoted phrase. Open myFirstSite.glossary (ignoring anything that may be in there; I'll explain all that later), and from the Table menu use New Scalar to create a new String.<p>
+
+Call the string "ourLogo" (without the quotes), tab into its value, and Paste (and hit Enter to set it). Now go to any page, such as myFirstSite.default, and view it in the browser. Voila! The logo appears.<p>
+
+<b>Filters</b><p>
+
+You probably didn't know you had any Filters, but you do; look in myFirstSite.#filters and you'll see there are three. They're all scripts. <p>
+
+FirstFilter is called first, before much happens. The page table has been built, but no other parts of the rendering process have yet happened.<p>
+
+PageFilter is so that you can do things to your page before it has been embedded into its template; it is called after directives in your page have been processed but before anything else has happened, and you are expected to modify an object called html.data.adrPageTable^.bodytext as desired.<p>
+
+FinalFilter is called at the end of the rendering process, and you are expected to modify an object called html.data.adrPageTable^.renderedtext.<p>
+
+By default, firstFilter doesn't do much: it just returns. Pagefilter makes the first letter of your page larger than all the others, and helps build your glossary to prepare it for use of the glossPatch mechanism (that's how all those entries got into your glossary; I'll explain about the glossPatch mechanism later). Finalfilter doesn't do anything. But that's just the defaults: you can modify your filters as you choose.<p>
+
+<b>Another filters thing</b><p>
+
+You might want to modify pagefilter so that it doesn't make the first character of every page large any more. To do so, just select the third line, the one that starts "try," and choose Toggle Comment from the Outliner menu. (And hit the Compile button.)<p>
+
+Don't worry; making the first character of every page larger was just put there as an example of the kind of thing Frontier's pagefilter can do. You're expected to customize this routine.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1152"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Friday, July 4, 1997 at 7:26:14 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

@@ -1,0 +1,191 @@
+<html>
+  <head><title>How to Make a Discussion Group Searchable</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>How to Make a Discussion Group Searchable</h2>
+                    <p><p><b>Overview</b>
+<p>This article assumes you've already set up a discussion group, and you want to make it searchable.
+<p>This article also assumes you're using the sample discussion group website in htmlInterfaces.root -- so if you've placed your discussion group elsewhere, you'll need to adjust paths to fit.
+<p><b>Create a #search table</b>
+<p>In your discussion group website, first create a #search table.
+<p>Open htmlInterfaces.root, expand the discussionGroup table, and create a #search table if one doesn't exist.
+<p>Set #search.indexOnCheckIn to true -- this means that new and edited discussion group messages will get indexed.
+<p>Set #search.siteName to the name of your discussion group, such as "My Discussion Group."
+<p>Set #search.siteUrl to the URL of the home page of this site, such as http://myServer.com/htmlInterfaces/discussionGroup/
+<p><b>Set up the #ftpSite table</b>
+<p>Make sure the #ftpSite table for your discussion group website is correct. Folder should point to a real folder, isLocal should be false, method should be file (even though this is a dynamic page), and url should point to the base URL of the site.
+<p><b>Set up the user.databases table</b>
+<p>In the user.databases table, add a table called htmlInterfaces.root.
+<p>In that table, set f to the path on disk to htmlInterfaces.root.
+<p>Set openOnStartup to true, because you want htmlInterfaces.root opened when Frontier starts up.
+<p>Set runStartupScript to false, because htmlInterfaces.root doesn't have a startup script. (Unless you've added one, that is.)
+<p>Set supportsSubscribe to false, unless you're allowing people to subscribe to your htmlInterfaces.root. (You're probably not.)
+<p>Set supportsIndexing to true -- this means that websites in htmlInterfaces.root can be searchable.
+<p><b>Set up config.mainResponder.search</b>
+<p>This table contains your global searching preferences.
+<p>Set addToIndex to mainResponder.search.index -- this is the name of the search engine XML-RPC handler.
+<p>Set domain to the domain name or IP address of the search engine server. (This may or may not be the same machine that's running the discussion group.)
+<p>Set port to the port the search engine server is listening on, usually 80.
+<p>Set restartIndex to mainResponder.search.restartIndex -- this is the name of the search engine XML-RPC handler for restarting (clearing) an index.
+<p><b>config.mainResponder.callbacks</b>
+<p>Make sure your server has the two necessary callbacks.
+<p>config.mainResponder.callbacks.addMessage.index should be a one line script that reads:
+<p><pre>mainResponder.search.client.addMessageCallback (adrNewMsg)</pre>
+<p>config.mainResponder.callbacks.editMessage.index should be a one line script that reads:
+<p><pre>mainResponder.search.client.addMessageCallback (adrEditedMsg)</pre>
+<p><b>Set up prefs in discuss.root</b>
+<p>In discuss.root, open the table containing the messages, calendar, and prefs for your discussion group. This table is probably called discuss.
+<p>In the prefs table, set adrMsgReader to the address of the msgReader page for your discussion group. If your discussion group is in htmlInterfaces.root, this address would be something like @discussionGroup.msgReader.
+<p>Set url to the URL of your msgReader page, such as http://myServer.com/htmlInterfaces/discussionGroup/msgReader$
+<p><b>Fix a bug in the search engine</b>
+<p>At this writing -- April 12, 1999 -- there's a bug in mainResponder that will prevent the search engine from figuring out the URL properly. Here's how to fix it:
+<p>Jump to mainResponder.search.client.indexPage.
+<p>Collapse the script to one one line, then expand it one level.
+<p>Scroll to the bottom.
+<p>Below the block <code>if searchTable.title == nil</code> and above the line <code>mainResponder.search.client.sendPageToServer (@searchTable)</code>, insert this block:
+<p><pre>if flMsgReader //add the number of the msg<br>&nbsp;&nbsp;local (msgNum = number (nameOf (adrDgMsg^)))<br>&nbsp;&nbsp;searchTable.url = searchTable.url + "$" + msgNum</pre>
+<p>(You should be able to copy and paste from your web browser.)
+<p>Click the Compile button, then choose Save Database from the File menu.
+<p>Note: This bug fix has been available thru the mainResponder.root updates process since May 25, 1999, but it's a good idea to check that the version of mainResponder.search.client.indexPage running on your machine has the fix.
+<p><b>Set up the search engine server</b>
+<p>You've finished the client setup -- now make sure your search engine server is set up. This may or may not be the same machine running the discussion group.
+<p>If you haven't already set up the search engine server, see <a href="../titleSearch$howToSetUpASearchEngineServer.html">How To Set Up a Search Engine Server</a>.
+<p><b>Try it out</b>
+<p>Edit or create a new page in your discussion group. Then go to the server machine -- look in config.mainResponder.data.searchQueue. You should see a table containing information about a message to index.
+<p>Every hour on the hour the pages in the searchQueue are indexed.
+<p>If you want your search engine to index more often, move the user.scheduler.hourly.searchEngine task item to the user.scheduler.everyMinute table -- then the search engine will check every minute for new pages to index.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$214"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

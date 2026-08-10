@@ -1,0 +1,165 @@
+<html>
+  <head><title>Server maintenance</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="backups.html" title="Backups">Prev</a> | <a href="membership.html" title="Membership">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">serverAdministration</a></font></td></tr></table></p>
+                    <h2>Server maintenance</h2>
+                    <p><br><br>There are a few maintenance tasks that you should follow with your Frontier/Manila server.<br><br>
+<b>Compacting root files<a name="compactingRootFiles">&nbsp;</a><a href="serverMaintenance.html#compactingRootFiles" title="Permanent link to 'Compacting root files' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	As a Frontier object database file, Frontier.root, gets older, freed disk blocks are added to an internal list called the "avail list." As this list gets long, disk-based operations can slow down significantly.<br><br>
+	You can periodically freshen your database with the Save A Copy command in the <a href="../../reference/environment/menus/file.html">File Menu</a> on a regular basis or when you notice a guest database is quite large (a few hundred MB).<br><br>
+	First, shut down the Web server by choosing Web->Web Server->Stop while you compact the root files.<br><br>
+	Make sure Frontier.root is the front most window by choosing Window->Frontier.root.<br><br>
+	Then choose File->Save A Copy and save Frontier.fresh.root to the Frontier folder. Take a short break. When it's finished, quit Frontier, move Frontier.root to a safe place as a backup. Rename Frontier.fresh.root to Frontier.root. Relaunch Frontier and turn the Web server back on. Things should run faster now.<br><br>
+	You can delete the original Frontier.root. The new one contains all the information in the old one. But if you have the drive space, you can just keep the compacted root as a backup.<br><br>
+	To compact other root files in the Guest Databases folder, like the config.root file in the apps sub-folder. Follow the same instructions as compacting the Frontier.root file, but first choose Window->config.root.<br><br>
+	Other common files that you should compact are aggregatorData.root in the /ops/datafiles/ folder, members.root and discuss.root in the /ops/ folder and any manilaWebsites.root files in the /www/ folder.<br><br>
+<b>Tip<a name="tip">&nbsp;</a><a href="serverMaintenance.html#tip" title="Permanent link to 'Tip' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You can use this <a href="http://samples.userland.com/stories/storyReader$51">sample script</a> to compact all open root files in the Guest Databases folder and save them to a sub-folder of the Frontier folder called "Saved Databases". Remember to turn off the Web server when compacting the root files.<br><br>
+	You can then exit Frontier and replace the root files in the Guest Databases folders with the compacted root files. It also might be a good idea to make a backup of the existing Guest Databases folder before copying over the compacted root files.<br><br>
+	If you want to get an idea of the condition of your object database, enter window.dbStats () into the Quick Script window. A report appears in a separate window. The third line in the stats window tells you how many nodes are on the avail list. The fewer the better.<br><br>
+	Save A Copy will also compact the file, squeezing out all the unused space between disk blocks. The resulting file will be smaller than the original file.<br><br>
+<b>Log and backup files<a name="logAndBackupFiles">&nbsp;</a><a href="serverMaintenance.html#logAndBackupFiles" title="Permanent link to 'Log and backup files' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	It's recommended that you leave enough free drive space on the drive Frontier is installed.<br><br>
+	If you have enabled any of the logging and statistics or nightly backup of guest databases on your server and you have limited hard drive space where Frontier is installed, you may need to delete or move these files periodically.<br><br>
+	Log files are by default saved to the Guest Databases\ops\logs folder. And backup of guest databases are saved to Guest Databases\ops\backups.<br><br>
+<b>Backups<a name="backups">&nbsp;</a><a href="serverMaintenance.html#backups" title="Permanent link to 'Backups' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	You should make periodic backups of your Frontier folder to save your server and Manila site data to another machine or other media. If you want to backup the entire Frontier folder, turn off the Frontier while you copy the contents of the folder.<br><br>
+	If you have enabled the option to backup your guest databases nightly in the Frontier Admin site, Frontier will backup the databases in the Guest Databases folder (except for the Data Files sub-folder) to the Guest Databases\ops\backups folder. You can leave Frontier running, while backing up the contents of this folder.<br><br>
+	You can also enable the Manila site level backup from the site-level administrative pages, which provides another layer of backups that saves the contents of a Manila site to a different folder. It exports the contents of the Manila site table to individual files for each object in the table. You can either have this happen nightly or just on a one-time basis.<br><br>
+<b>Flipping the Manila Sites Database<a name="flippingTheManilaSitesDatabase">&nbsp;</a><a href="serverMaintenance.html#flippingTheManilaSitesDatabase" title="Permanent link to 'Flipping the Manila Sites Database' in archive."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Covered in the User's Guide, you should flip the Manila site database file periodically so your sites have room to grow (adding new stories, pictures etc.) before the file reaches the 2GB database size limit.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$11108"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="backups.html" title="Backups">Prev</a> | <a href="membership.html" title="Membership">Next</a> | <a href="index.html" onmouseover="window.status='http://frontier.userland.com//';" onmouseout="window.status='';">serverAdministration</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, July 10, 2006 at 4:43:35 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

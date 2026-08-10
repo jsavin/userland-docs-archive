@@ -1,0 +1,162 @@
+<html>
+  <head><title>RFC: betty.smtp</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>RFC: betty.smtp</h2>
+                    <p><b>One thing leads to another<a name="oneThingLeadsToAnother">&nbsp;</a><a href="storyReader$7243.html#oneThingLeadsToAnother" title="Permanent link to 'One thing leads to another' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	<a href="http://www.xmlrpc.com/stories/storyReader$1401">Yesterday</a> I tried an experiment in sending XML-RPC messages across SMTP, and it worked well, and perhaps will be useful for some workgroup applications. It's important enough functionality so that it should be included with Frontier and Radio, and this is the beginning of that process. I've posted it for review and comment, if you see any problems please report them here. <br><br>
+<b>How to install<a name="howToInstall">&nbsp;</a><a href="storyReader$7243.html#howToInstall" title="Permanent link to 'How to install' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	First, download builtins.betty.smtp, and load it into Frontier.root (or Radio.root).<br><br>
+	<a href="http://static2.userland.com/gems/Frontier/betty.smtp.fttb">http://static2.userland.com/gems/Frontier/betty.smtp.fttb</a><br><br>
+	Run betty.smtp.init. It installs a thread, and initializes user.betty.smtp. The next section explains how to set this up.<br><br>
+<b>user.betty.smtp<a name="userbettysmtp">&nbsp;</a><a href="storyReader$7243.html#userbettysmtp" title="Permanent link to 'user.betty.smtp' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	user.betty.smtp is split into two branches, one that configures your server, and one that configures the client. Both have "enabled" booleans, if you don't want to receive messages, set user.betty.smtp.server.enabled to false; if you don't want to send messages, set user.betty.smtp.client.enabled to false.<br><br>
+	First the server prefs, user.betty.smtp.server.account, server and password identify a mail account that will be checked periodically for incoming messages. sender is the mail address used as the sender in the call to tcp.sendMail in response to an incoming message. ccResponsesTo, if non-empty, is added to the cc parameter to tcp.sendMail, it allows you to receive copies of all responses. secsBetweenChecks, which defaults to 10, allows you to increase or decrease the frequency of server checks.<br><br>
+	The client prefs, in user.betty.smtp.client, work much like the server prefs. account, server and password identify a mail account that will be checked periodically for responses. sender is the mail address used in the call to tcp.sendMail. <br><br>
+<b>How it works<a name="howItWorks">&nbsp;</a><a href="storyReader$7243.html#howItWorks" title="Permanent link to 'How it works' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	When you send a message using betty.smtp.client, an email message is sent, and an entry added to betty.smtp.client.queue. It can contain the address of a completion routine and data that's available to the completion routine. When a response comes back, it matches the subject with the subject of the message it sent, derived from user.betty.smtp.client.serialnum, copies the response into the queue element, and calls the completion routine. <br><br>
+<b>An example<a name="anExample">&nbsp;</a><a href="storyReader$7243.html#anExample" title="Permanent link to 'An example' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	There's a test script at betty.smtp.testing.generateCall that shows you how to call betty.smtp.client with a completion routine. <br><br>
+<b>Why it's cool<a name="whyItsCool">&nbsp;</a><a href="storyReader$7243.html#whyItsCool" title="Permanent link to 'Why it's cool' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	Key benefits of using SMTP to transport procedure calls:<br><br>
+	1. I don't need to know your IP address, all I need to know is the email address I wish to communicate with. You can move and I still find you.<br><br>
+	2. The mail server stores your messages until you come online. So you don't have to be online for me to shoot something at you. You'll get it when you get back online.<br><br>
+	3. The mail server also allows me to shoot something at hundreds of servers at once. They might all respond, or only some, or none.<br><br>
+	4. Mail servers are old technology, meaning they usually work, and when they don't there's often someone to ask for help and advice.<br><br>
+<b>Caveat<a name="caveat">&nbsp;</a><a href="storyReader$7243.html#caveat" title="Permanent link to 'Caveat' in archives."><img src="http://www.scripting.com/images/leftArrow.gif" height="9" width="11" border="0"></a></b><br><br>
+	The interfaces may change before this is formally released.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$7243"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, March 26, 2001 at 6:58:13 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

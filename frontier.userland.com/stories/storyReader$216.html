@@ -1,0 +1,172 @@
+<html>
+  <head><title>How to Make a Website Searchable</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>How to Make a Website Searchable</h2>
+                    <p><p><b>Overview</b>
+<p>The mainResponder search engine can automatically index your websites for you.
+<p>Whenever a page has been checked in via WebEdit, the search engine client sends the page to your search engine server for indexing.
+<p>This HowTo assumes you've set up your search engine server: see <a href="../titleSearch$howToSetUpASearchEngineServer.html">How to Set Up a Search Engine Server</a> if you haven't already.
+<p><b>Create a #search table</b>
+<p>Every searchable website needs a #search table at the top level of the website.
+<p>Inside this table, set indexOnCheckIn to true. This means to index pages when they've been checked in.
+<p>Set siteName to the name of this website.
+<p>Set siteUrl to the URL of the home page of this website.
+<p><b>Check your #ftpSite</b>
+<p>Your #ftpSite should be set up as if you're rendering pages to disk. The folder should point to a real folder on your machine, and the URL should be accurate, it should be the base URL of this website.
+<p><b>supportsIndexing</b>
+<p>The guest database this website is in should have a table in user.databases.
+<p>Only one setting is relevant to the search engine: supportsIndexing. This should be set to true, which means that websites in this guest database that have a #search table can be indexed.
+<p><b>config.mainResponder.search</b>
+<p>This table contains your global search engine client preferences.
+<p>Set addToIndex to mainResponder.search.index -- this is the name of the search engine XML-RPC handler.
+<p>Set domain to the domain name or IP address of the search engine server. (This may or may not be the same machine that contains the website you want to make searchable.)
+<p>Set port to the port the search engine server is listening on, usually 80.
+<p>Set restartIndex to mainResponder.search.restartIndex -- this is the name of the search engine XML-RPC handler for restarting (clearing) an index.
+<p><b>WebEditServer</b>
+<p>Make sure suites.webEditServer is initialized and working. For more information, see the page on <a href="storyReader$97.html">Setting up the WebEdit Server</a>.
+<p>Make sure there's an item at user.webEditServer.callbacks.checkIn.searchEngineClient that's an address pointing to mainResponder.search.client.webEditCallback.
+<p>If you're using the new version of WebEdit, also be sure there's an item at user.webEditServer.callbacks.sendToServer.searchEngineClient that's an address pointing to mainResponder.search.client.webEditCallback.
+<p><b>Try it out</b>
+<p>You can try it out -- just use WebEdit to check in a page to your website.
+<p>A table of information about the page should appear on the search engine server, at config.mainResponder.data.searchQueue. The search engine indexes pages every hour on the hour, by default, so that should be when this page is added to the index.
+<p><b>Running an initial index</b>
+<p>You might want to index your entire site at once, the first time. Use WebEdit to check in all tables and top-level pages in your website -- when a table's checked in, all the pages in the table are sent to the search engine server for indexing.
+<p><b>Common problems</b>
+<p>The search engine client keeps a log of what happens. If an item checked in via WebEdit can't be indexed for some reasons, it's noted in the log. This is a useful tool for trouble-shooting your search engine client setup.
+<p>The search engine client log is stored in your daily guest database log.<p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$216"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Monday, June 21, 1999 at 12:01:22 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

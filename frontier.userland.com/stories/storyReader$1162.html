@@ -1,0 +1,215 @@
+<html>
+  <head><title>Starting Up</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Starting Up</h2>
+                    <p><b>Open the box</b><p>
+
+Before we start building a Web site with Frontier, let's get some acquaintance with the Frontier package and the program itself. Before starting up Frontier, notice what's inside the Frontier folder. You should see both the Frontier application and it's database:<p>
+
+<ul>
+<li><b>The Frontier application</b>: The Windows version is called "Frontier.exe." The Mac version is called "UserLand Frontier."<p>
+
+<li><b>Frontier.root</b>: That's Frontier's database. The database is not just some secondary appendage; it's integral to Frontier's operations.<p>
+
+The database contains programming information that Frontier uses in order to interpret its own scripting language, UserTalk. It contains lots and lots of UserTalk scripts that give Frontier its actual functionality, and which Frontier executes in response to your commands. It contains anything else you choose to store in it -- including the contents of your Web site.<p>
+
+Frontier always opens Frontier.root automatically when it starts up.
+</ul><p>
+
+Other parts of the package, while valuable and interesting, don't have much bearing on the present discussion, so we'll leave them for another time.<p>
+
+<b>The Main Window</b><p>
+
+Now start up Frontier. The first time you do this, you may be asked a few questions about yourself, which you should answer carefully because they'll become part of the database and determine some things about how it's structured.<p>
+
+You'll then see Frontier's Main Window, also called Frontier.root in the Window menu; it should look something like this:<p>
+
+<center>
+<img src="../frontierImages/frontierrootwindow.gif" height="418" width="308" border=0>
+</center><p>
+
+That's the top level of Frontier's object database.<p>
+
+The first thing you will want to do is open Frontier's About Window. In Windows, choose "About Frontier" from the Help menu. On a Mac, choose "About Frontier" from the About menu.<p>
+
+<center>
+<img src="../frontierImages/aboutwindow.gif" height="118" width="367" border=0>
+</center><p>
+
+If you don't see the icon in the upper left, but instead just a thin window like this:<p>
+
+<center>
+<img src="../frontierImages/smallaboutwindow.gif" height="53" width="340" border=0>
+</center><p>
+
+Click on the Windows Maximize button or the Mac zoom box to get the larger version with the icon.<p>
+
+If you don't see a message like the one shown here, telling you the time and the amount of free memory Frontier has available (and how many "threads" Frontier presently has running), press on the triangle towards the left of the window to get a popup menu and choose StatusMessage. (If you still don't see the message, try choosing Enable/Disable Agents from the Main menu's Misc submenu.)<p>
+
+You can drag and resize the About Window just like any other window. You can also dismiss it by clicking in its go-away box.<p>
+
+Also it's a good idea to park the About Window where you can see it most of the time, because scripts often use it to send you messages, as you can convince yourself by choosing scripts such as Hello World or Count to 10 from your custom menu. (Your custom menu is the one with your initials, which you set when you first started up Frontier.)<p>
+
+Whenever you are sent a message in this way, you can dismiss the message and go back to seeing the clock and the free memory by clicking on the message area of the About Window.<p>
+
+<b>The database</b><p>
+
+Back to the object database...<p>
+
+If the font and size you see aren't like the picture, you can change them with Font and Size in the Edit menu, or use the Common Styles submenu in the Main menu.<p>
+
+This window is referred to in the Window menu by "Frontier.root." It is the gateway to Frontier's database.<p>
+
+<b>Care and feeding of the database</b><p>
+
+At this point, at the risk of making you a trifle nervous, I must inject a word of warning. This is your database to store things in as you like, and soon we're going to begin storing Web page elements inside it. You are also free to explore the database, and doing so is one of the classic ways of learning about Frontier.<p>
+
+Nevertheless, it is also Frontier's database, and you can bring the program completely to its knees by making wanton changes. For example, note the "system" entry. If you were to change this name, or, worse, if you to press the delete key and remove the line altogether, Frontier would stop working, and you might have to download a clean version of the database to get it going again.<p>
+
+To minimize risks, I suggest you follow two simple rules.<p>
+
+<ul>
+<li> Make a backup of the database often!<p>
+
+You do this with Backup in the Main menu. As a safety feature, Frontier does not overwrite earlier backups when you make a new backup, so after a while you will probably want to throw away some older backups manually, as they are rather large.<p>
+
+<li> Keep repeating to yourself the words my father impressed upon me when he first taught me to use power tools: "Never stop being careful."
+</ul>
+If, despite your best efforts, you think you've screwed something up, you may want to return to a previously backed up version of the database. Quit Frontier, rename Frontier.root to something else (or even throw it away), bring out the most recent backup from the Backups folder so that it is in the same folder as Frontier, and rename it Frontier.root.<p>
+
+I'm sorry if this little lecture has made you edgy; if so you can relax now. The point is simply that Frontier, unlike most other programs, exposes its inner workings to you. That gives you a lot of power, which is the whole point of giving you this freedom, but with that power comes a lot of responsibility.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1162"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Friday, July 4, 1997 at 7:25:12 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

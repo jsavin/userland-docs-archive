@@ -1,0 +1,165 @@
+<html>
+  <head><title>How to Manage Themes</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="../staticRendering/index.html" title="What Is Static Rendering?">Prev</a> | <a href="../callbacks/index.html" title="callbacks">Next</a> | <a href="../index.html" onmouseover="window.status='http://frontier.userland.com/./';" onmouseout="window.status='';">manila</a></font></td></tr></table></p>
+                    <h2>How to Manage Themes</h2>
+                    <p><b>Overview</b><br><br>
+	When you've found a Manila site with a theme you want to install on your server, first download the theme file, then put it in the /Guest Databases/ops/themes/ folder. If the folder doesn't exist, create it.<br><br>
+	At the beginning of every minute, Frontier checks for new and updated themes in the themes folder and installs any that it finds.<br><br>
+	That's it: that's all it takes to install a theme.<br><br>
+<b>About theme files</b><br><br>
+	Theme files are Frontier files, they're exported tables. You can open a theme in Frontier manually.<br><br>
+	However, it's better to let the themes loader do the installing.<br><br>
+	The themes loader first validates the table structure of the file to make sure it's a valid theme file.<br><br>
+	Then it performs security checks. It makes sure there are no script objects in the theme file. It makes sure that all the macros called in the various templates are legal macros on your server. Any illegal macros are neutered.<br><br>
+<b>config.manila.themes</b><br><br>
+	Themes are stored in config.manila.themes. The name of the theme file matches the name of a table in config.manila.themes. (Minus the .fttb suffix.)<br><br>
+	The name of a theme's table is usually similar to the name that's displayed in the themes site prefs page. However, it may not be the same. The theme's display name is stored at [theme].info.displayName.<br><br>
+	You can edit your installed themes directly: config.manila.themes is your space.<br><br>
+<b>Uninstalling a theme</b><br><br>
+	You can make a theme non-public by going to its table in config.manila.themes and setting flPublic to false. Then the theme won't appear on the Themes switcher pages on Manila sites on your server.<br><br>
+	You can disable a theme entirely by setting flEnabled to false.<br><br>
+	You can delete a theme entirely by deleting its table from config.manila.themes. However: make sure you don't still have it as a file in the /Guest Databases/ops/themes/ folder -- because it will be re-imported at the top of the next minute.<br><br>
+<b>The Default theme</b><br><br>
+	A theme named Default is required. If you want only one theme enabled, make it the Default theme. As with other themes, you're free to edit it. If you want every site on your server to start with the same theme, this is how you do it.<br><br>
+<b>manilaData.themes</b><br><br>
+	This table contains UserLand-supplied themes. Themes in this table are automatically copied to config.manila.themes.<br><br>
+	Don't make changes to manilaData.themes, make changes in config.manila.themes. If you want to disable a UserLand-supplied theme, set flEnable to false for that theme's table in config.manila.themes.<br><br>
+<b>See Also</b><br><br>
+	<a href="http://manilanewbies.userland.com/stories/storyReader$3373">What Are Themes</a>? introduces themes and explains how to use them from the Manila user's point of view.<br><br>
+	<a href="http://manilanewbies.userland.com/stories/storyReader$3375">How to Create a Theme</a> explains how to create a theme and make it available for downloading.<br><br><p>
+
+<p><a href="http://frontier.userland.com/discuss/msgReader$4301"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p><table border="0" cellpadding="2" cellspacing="1" bgcolor="#CCCCCC"><tr><td bgcolor="#DCDCDC" align="left"><font size="-1"><a href="../staticRendering/index.html" title="What Is Static Rendering?">Prev</a> | <a href="../callbacks/index.html" title="callbacks">Next</a> | <a href="../index.html" onmouseover="window.status='http://frontier.userland.com/./';" onmouseout="window.status='';">manila</a></font></td></tr></table> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Thursday, September 26, 2002 at 5:13:58 PM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>

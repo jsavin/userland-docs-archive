@@ -1,0 +1,363 @@
+<html>
+  <head><title>Defines and Custom Directives</title>
+ <style type="text/css">
+   .ulDocsTable {
+      width:95%;
+      background-color: #CD3201;
+      color: #ffffff;
+      font-size : 100%;
+      }
+   .ulDocsTable caption {
+      text-align: left;
+      color: black;
+      font-weight: bold;
+      }
+   .ulDocsTable th {
+      text-align: center;
+      }
+   .ulDocsTable td {
+      background-color: #fcfccc; color: black;
+      }
+  </style> <script language="JavaScript">
+  <!-- Begin hiding from older browsers
+
+  //End hiding-->
+  </script> </head> <body bgcolor="#DCDCDC" alink="FF0000" vlink="800080" link="0000FF" text="000000"> <div align="center"></div> 
+<center>
+  <table width="741" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/leftBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topLeftCorner.jpg" width="11" height="163"></td>
+      <td valign="top" bgcolor="#FFFFFF">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg">
+          <tr background="http://static.userland.com/weblogsCom/images/uservilleweblogscom/frontierHeaderBG.jpg"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/frontierHeader.jpg" width="718" height="163" usemap="#Map" border="0"></td>
+          </tr>
+        </table>
+        <map name="Map"><area shape="rect" coords="9,98,440,163" href="../news/2004/06/14.html"><area shape="rect" coords="3,12,135,33" href="http://www.userland.com"></map> 
+        <table width="718" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+          <tr>
+            <td width="100%" valign="top">
+              <table border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td><i>&nbsp;&nbsp;&nbsp;</i></td>
+                  <td><i><font size="-1">Web CMS, object database, scripting, tools, HTTP server, Windows & Mac.</font></i> </td>
+                </tr>
+              </table>
+              
+              <br>
+            </td>
+            <td align="right" width="212" valign="top"><img src="../weblogsCom/images/uservilleweblogscom/frontierCactusBase.jpg" width="212" height="12"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr align="right"> 
+            <td><img src="../weblogsCom/images/uservilleweblogscom/shadow.jpg" width="718" height="14"></td>
+          </tr>
+        </table>
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr> 
+            <td width="100" valign="top"> 
+              <table width="100" border="0" cellspacing="0" cellpadding="7">
+                <tr align="right"> 
+                  <td><font size="-1"><a href="../news/2004/06/14.html" class="navigatorLink">Home</a><p><a href="http://manila.userland.com/" class="navigatorLink">UserLand Manila</a><p><a href="http://frontierkernel.org/" class="navigatorLink">Open Source Site</a><p><a href="http://frontier.userland.com/discuss/" class="navigatorLink">Discussion Forum</a><p><a href="../directory/7708/usersGuideTableOfContents.html" class="navigatorLink">User's Guide</a><p><a href="http://manila.userland.com/support" class="navigatorLink">Support</a><p><a href="../directory/7708.html" class="navigatorLink">Directory</a><p><a href="../searchPage.html" class="navigatorLink">Search</a></font><br>
+                    <br><br>
+                    <table border="0" cellpadding="0" cellspacing="0" bgcolor="#000000">
+	<tr bgcolor="black">
+		<td>
+			<table border="0" cellpadding="3" cellspacing="1" bgcolor="black">
+				<tr>
+					<td valign="top" align="right" bgcolor="black">
+						<font color="FFFFF0" size="-1"><b>Members</b></font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/signUp">Join Now</a><br>
+							</font>
+						</td>
+					</tr>
+				<tr>
+					<td valign="top" align="right" bgcolor="ivory">
+						<font size="-1">
+							<a href="http://login.userland.com/">Login</a><br>
+							</font>
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+ 
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <td bgcolor="#DDDDDD" width="1"><img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+            </td>
+            <td width="100%" valign="top"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="7">
+                <tr> 
+                  <td>
+                    <p></p>
+                    <h2>Defines and Custom Directives</h2>
+                    <p><b>The #define directive</b><p>
+
+If your page is an outline, including the situation where it is an outline being Included in another page, it can have a different sort of "private" glossary. This is accomplished by means of the #define directive.<p>
+
+It is easiest to explain this simply by giving an example. Suppose, at the start of your outline, you have lines that go:<p>
+
+<pre>
+#define "jefferson"
+   The God who gave us life gave us liberty at the same time.
+   The hand of force may destroy but cannot disjoin them.
+</pre><p>
+
+Then, every time in that outline you use what looks like a macro call, "{jefferson}" (without the quotes), the entire phrase will be substituted: "The God who gave us life gave us liberty at the same time. The hand of force may destroy but cannot disjoin them."<p>
+
+What the #define evaluates to is everything subordinate to its definition line. This can be as many lines of material as you like, which will all be run together into a single string without any HTML formatting being introduced into it.<p>
+
+(Putting it another way, lineation may be meaningful in an outline, depending on what renderer you're using, but the material in a #define is not considered to have any lineation.)<p>
+
+But of course the main part of the outline does have lineation, and this lineation generates HTML (depending on our renderer). So, if we are using the default renderer, which puts the appropriate &lt;li&gt; tag before every line, a line consisting of<p>
+
+<pre>
+{jefferson}
+</pre><p>
+
+will end up bulleted, at the appropriate level, a single item consisting of the entire phrase.<p>
+
+One use of this is to circumvent restrictions imposed by outlines and the outline renderers. Suppose, for example, we are rendering our outline with the default renderer, and we wish to have a bulleted item of considerable length: say, 600 characters.<p>
+
+However, Frontier outline lines are limited to 255 characters. What are we to do? If we split our material into several outline lines, Frontier will render that as several different bulleted items.<p>
+
+Okay, you could write your own renderer. But another way is to use the #define mechanism as a workaround.<p>
+
+A similar trick allows you to use the default outline renderer, yet have a bulleted item consisting of multiple paragraphs. (Do you see how to do it? It's left as an exercise for the reader!)<p>
+
+<b>Passing information up and down the hierarchy</b><p>
+
+Although a #define call can appear only in an outline, it may be referenced in any type of document. That's right: you can use the #define call to send information from one document to another!<p>
+
+For instance, let's suppose your template is an outline. Then that outline could contain a #define directive. If what is defined is called "jefferson," then a {jefferson} call will work in <i>any</i> page which uses that template, even if the page itself is not an outline!<p>
+
+So we've used a #define to pass information down the hierarchy.<p>
+
+More common in practical usage is to take advantage of the #define mechanism to pass information <i>up</i> the hierarchy. In particular, it is often used to hand a template a piece of information which will change for every page rendered with that template.<p>
+
+Let us suppose, for example, that every page is to have a title, possibly different from its titlebar #title, which is to appear in large colored letters at the beginning of the page -- that is, before the {bodytext}.<p>
+
+Since this is to be true of every page, and since it happens outside the {bodytext}, it makes sense to give the job of inserting this large colored title to the template. That way, if we later decide we want a small non-colored title instead, we have but to change the HTML in the template, once, and render our pages again.<p>
+
+So, we might have a line in the template just before the {bodytext} call, that looks like this:<p>
+
+<pre>
+&lt;center&gt;
+&lt;h1&gt;&lt;font size="7" color="#cc9900"&gt;{myTitle}&lt;/font&gt;&lt;/h1&gt;
+&lt;/center&gt;
+</pre><p>
+
+Then, in every (outline) page that is to be rendered with that template, we have a line<p>
+
+<pre>
+#define "myTitle"
+</pre><p>
+
+to which is subordinated a line with the desired title (not in quotes). For instance, it might be:<p>
+
+<pre>
+#define "myTitle"
+   This Is A Cool Title
+</pre><p>
+
+As each page is rendered, the {myTitle} call in the template is replaced by its value as given in the body of the page. We have handed the value upwards from the page to the template that contains it. Try this yourself with fourthPage, if you like.<p>
+
+<b>Custom directives</b><p>
+
+Now, you might say: "But the #define mechanism works only for outlines! What if I want to use this method when my pages are not outlines?" The solution is to use a custom directive.<p>
+
+It turns out that you are always free to make up your own directive. If you have a line in your page that says:<p>
+
+<pre>
+#myTitle "This Is A Cool Title"
+</pre><p>
+
+then Frontier will not complain on the grounds that it knows of no directive "#myTitle." On the contrary, it will do with "#myTitle" what it does with every directive.<p>
+
+Just what does Frontier do with directives? As it prepares to render a page, it sucks out the directives in the site table and in the page itself and stores them in a special table. We don't necessarily know the location of this special table, but when macros are being rendered we have a pointer to this special table at html.data.adrPageTable.<p>
+
+Often, this table will be at websites.#data. (In proper Frontier notation, that's written as websites.["#data"] -- since # is an otherwise illegal character, the table name needs to be enclosed in square braces and quotes.) After you preview or publish a page you can look at websites.["#data"] to see exactly what Frontier put in this special page table.<p>
+
+So, in this case, Frontier will just create an entry in the page table called "myTitle" and give it the value you said to give it, in this case the string "This Is A Cool Title."<p>
+
+The only difference between this directive and one of the pre-defined directives is that Frontier is not set up to <i>do</i> anything with this information -- that's up to you.<p>
+
+One way to do something with the value of a custom directive is to call it with the same macro-like syntax we used with #define. In this case, any occurrence of {myTitle} in your page would be replaced by "This Is A Cool Title" (without the quotes).<p>
+
+Why does this work? It's because (take a deep breath, now) a macro call is just a line of UserTalk, and a line of UserTalk can be the name of a database entry, and one of the places Frontier searches for database entries mentioned in macro calls is in the page table (we talked about this under <a href="storyReader$1155.html">Includes and Macros</a>, remember?). So Frontier finds "myTitle" as an entry in the page table, and substitutes its value, which is "This Is A Cool Title."
+It would also be possible to say {html.data.adrPageTable^.myTitle} -- but why bother?<p>
+
+And #define works the same way: it, too, places an entry into the page table, which will be available to these macro-like calls up and down the hierarchy as the page is rendered.<p>
+
+Indeed, you could just as well use a custom directive in your outline instead of a #define, except that since outline lines are limited to 255 characters you wouldn't be able to define a longer string that way.<p>
+
+<b>Custom directives and HTML tags</b><p>
+
+At this point I can picture you drooling at the thought of how you'll use custom directives to help generate HTML. But watch out! HTML tags (things in angle brackets) are protected from macro processing, remember? So you have to be clever to get the HTML you want.<p>
+
+One reader wrote me describing a problem along these lines. His Web pages are tables. There are a few cells at the top and bottom of each table that are common to each page, so obviously that's template material. The start and end of the table HTML is in the template; just the middle of the table is in each individual page.<p>
+
+But there's a problem. Different pages have different numbers of columns. The stuff in the template needs to span all those columns, with a tag like this:<p>
+
+<pre>
+&lt;td colspan=??? height=36&gt;
+</pre><p>
+
+The question is: how will the template know what to put for ??? for any particular page?<p>
+
+The answer: a custom directive! In each page, he can say how many columns its table has, like this:<p>
+
+<pre>
+#numColumns "3"
+</pre><p>
+
+That information is handed up to the template, which can use it to generate the HTML, like this, right?<p>
+
+<pre>
+&lt;td colspan={numColumns} height=36&gt;
+</pre><p>
+
+Wrong! A macro call inside angle brackets won't be seen.<p>
+
+Fortunately there are lots of solutions. Here's one; just remove the protection:<p>
+
+<pre>
+\&lt;td colspan={numColumns} height=36&gt;
+</pre><p>
+
+Here's another; generate the whole tag:<p>
+
+<pre>
+{"&lt;td colspan=" + numColumns + " height=36&gt;"}
+</pre><p>
+
+Or, generate each piece of the tag separately:<p>
+
+<pre>
+{"&lt;td colspan="}\{numColumns} \{"height=36&gt;"}
+</pre><p>
+
+<b>Tricky stuff</b><p>
+
+This business of being able to get at the value of a directive by naming it in curly braces is very cool. But things can get rather complicated because of the way pages are embedded within one another: a page in a template, perhaps an Included page in that page, and so on.<p>
+
+A directive high up in the hierarchy, say in a template, is visible all the way down the hierarchy, into a page rendered with that template, then into an object rendered inside that page with {renderObject}, and so on. That's because all directives are gathered before any macro calls are interpreted.<p>
+
+But a custom directive inside an Included page is visible outside its own page only in what physically comes after the {renderObject} call that Includes it!<p>
+
+Suppose, for example, you have no definition of #myTitle in mySecondPage, but you do have a definition for it in myThirdPage, which is Included in mySecondPage. And suppose, in your template, you have the phrase "{myTitle}" (without the quotes) somewhere before the {bodytext} call and also somewhere after the {bodytext} call.<p>
+
+What do you think will happen when you view mySecondPage in the browser? Try it! The instance of "{myTitle}" at the top has generated an error, but the instance of "{myTitle}" at the bottom has been successfully replaced by your value for #myTitle!<p>
+
+This happened because {renderObject} is a macro call, and so is {myTitle}. When the first {myTitle} was first evaluated, we hadn't come to {renderObject} yet, so no entry for "myTitle" had gone into the page table, and this gave an error.<p>
+
+But when {renderObject} was encountered, Frontier started working on myThirdPage, and added its directives to the page table -- where they remained, so that when the later instance of {myTitle} was reached, there was a value to replace it with.<p>
+
+You're probably thinking about now: "I bet this is a problem that can be solved by asking for a second round of macro processing." But no: when we do the second round, the first {myTitle} is gone -- it's been replaced by the error message!<p>
+
+But there is a solution...<p>
+
+<b>Getting Directives from Another Page</b><p>
+
+We're going to use a macro script to get us out of this jam. There is a solution that involves a default directive (and a second round of macro processing after all) but that second round of macro processing can cause headaches: URLs may be made active twice, etc. So it's always best to avoid a second round of macro processing.<p>
+
+Here's a macro script that will get all the directives from an object other than the page being rendered. You don't necessarily have to include that remote page, but most of the time you're probably going to.<p>
+
+Remember: this macro is not needed unless you will be referring to directives in the remote page before your renderObject macro call.<p>
+
+You don't have to understand the script, just be able to type it as it appears. It should go in your websites.myFirstSite.#tools table. The #tools table is a great place to put macros. You can also put them in user.html.macros when you expect to use a macro in several different sites.<p>
+
+<center>
+<img src="../frontierImages/getdirectivesmacro.gif" height="554" width="376" border=0>
+</center><p>
+
+(One thing to watch out for in typing this: there should be no spaces after the backslash in the highlighted line. That backslash is a line-continuation character, and it must be the last character in that line. You won't be able to compile the script if that backslash isn't the last character in the line.)<p>
+
+Put a line near the top of your template:<p>
+
+<pre>
+{getDirectives (includedPage)}
+</pre><p>
+
+That tells the page to get the directives from the remote page before doing any other macro processing.<p>
+
+After that line, you can refer to any of the directives in the included page anywhere in your template or page text.<p>
+
+Include a directive in mySecondPage:<p>
+
+<pre>
+#includedPage "websites.myFirstSite.thirdPage"
+</pre><p>
+
+That tells the template which is the page to get the directives from.<p>
+
+And later in mySecondPage you'll have your renderObject call. It could look like this:<p>
+
+<pre>
+{renderObject (@websites.myFirstSite.thirdPage)}
+</pre><p>
+
+Or it could look like this:<p>
+
+<pre>
+{renderObject (includedPage)}
+</pre><p>
+
+You might not want to get directives from another object for every page on your site. In that case, you may want to modify the getDirectives macro to do nothing when the includedPage is empty.<p>
+
+To do this, put a default #includedPage directive at websites.myFirstSite.#prefs.includedPage. It should be "", the empty string.<p>
+
+Then, in the getDirectives macro, place a line right below the local statement (near the top) like this:<p>
+
+<pre>
+if adrObject == ""
+   return ("")
+</pre><p>
+
+The variable adrObject contains what the includedPage directive contains. If it's "", then just return "" right away, don't do anything special.
+<p><a href="http://frontier.userland.com/discuss/msgReader$1149"><img src="http://www.scripting.com/gifs/cowskull.gif" height="18" width="22" border="0"></a>
+ </p>
+                    <p>
+                    <p> 
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+      <td valign="top" background="../weblogsCom/images/scripting2weblogscom/rightBG.jpg"><img src="../weblogsCom/images/scripting2weblogscom/topRightCorner.jpg" width="12" height="163"></td>
+    </tr>
+    <tr>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomLeftCorner.jpg" width="11" height="35"></td>
+      <td> 
+        <table width="100%" border="0" cellspacing="0" cellpadding="0" background="../weblogsCom/images/scripting2weblogscom/tableBaseBG.jpg">
+          <tr> 
+            <td><img src="../weblogsCom/images/scripting2weblogscom/tableBaseLeft.jpg" width="457" height="35"></td>
+            <td align="right"><img src="../weblogsCom/images/uservilleweblogscom/tableBaseRight.jpg" width="261" height="35"></td>
+          </tr>
+        </table>
+      </td>
+      <td><img src="../weblogsCom/images/scripting2weblogscom/bottomRightBG.jpg" width="12" height="35"></td>
+    </tr>
+  </table>
+  <img src="../weblogsCom/images/scripting2weblogscom/shim.gif" width="1" height="1"> 
+  &#169; Copyright 1992-2026 <a href="http://www.userland.com/">UserLand Software, 
+  Inc.</a>.<br>
+  Last update: Friday, July 4, 1997 at 7:26:19 AM Pacific.<br>
+  Email: <a href="mailto:webmaster@userland.com"><a href="mailto:webmaster@userland.com">webmaster@userland.com</a></a> <br><br>
+<a href="http://www.manilasites.com/" title="Manila is an Internet server application that allows groups of writers, designers and graphics people to manage full-featured, high performance web sites through an easy-to-use browser interface."><img src="../mainResponderResources/userlandIcons/thisIsAManilaSite2" width="88" height="31" border="0" alt="This is a Manila site."></a>
+</center>
+  </body>
+  </html>
